@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,24 +15,24 @@ module.exports = class Shield extends WeaponInterface {
 		this.name = "Defender's Aegis";
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cshield:546552025828163585>',
-			'<:ushield:546552083348848641>',
-			'<:rshield:546552083600506900>',
-			'<:eshield:546552026088210434>',
-			'<:mshield:546552083621609482>',
-			'<:lshield:546552083353174026>',
-			'<:fshield:546552026084016149>',
+			'<:cshield:1584600371307741276>',
+			'<:ushield:1584601633998905395>',
+			'<:rshield:1584601525068759151>',
+			'<:eshield:1584600456892522656>',
+			'<:mshield:1584600740012228648>',
+			'<:lshield:1584600655811706992>',
+			'<:fshield:1584600549981163540>',
 		];
 		this.pristineEmojis = [
-			'<:pcshield:1132227958027849788>',
-			'<:pushield:1132229533857239151>',
-			'<:prshield:1132229388964986950>',
-			'<:peshield:1132228206284525568>',
-			'<:pmshield:1132229130675568640>',
-			'<:plshield:1132228939109109791>',
-			'<:pfshield:1132228367110918226>',
+			'<:pcshield:1584600830261338214>',
+			'<:pushield:1584601427349602486>',
+			'<:prshield:1584601311788269708>',
+			'<:peshield:1584600924926644294>',
+			'<:pmshield:1584601213171671091>',
+			'<:plshield:1584601098495459349>',
+			'<:pfshield:1584601009374761043>',
 		];
-		this.defaultEmoji = '<:shield:546552900986601493>';
+		this.defaultEmoji = '<:shield:1584601552985915412>';
 		this.statDesc = 'Adds a **taunt** buff to your animal for 2 turns';
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

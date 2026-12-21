@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,8 +7,8 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const loveEmoji = '<a:love:894485245448040459>';
-const heartMasterEmoji = '<:heartmaster:894485245854875678>';
+const loveEmoji = '<a:love:1584599670162857984>';
+const heartMasterEmoji = '<:heartmaster:1584599557264908378>';
 const owner = '557615023703195659';
 
 module.exports = new CommandInterface({

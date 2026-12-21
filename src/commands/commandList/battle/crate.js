@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,8 +7,8 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const crateShake = '<a:crateshake:523771259172028420>';
-const crateOpen = '<a:crateopen:523771437408845852>';
+const crateShake = '<a:crateshake:1584595793397030912>';
+const crateOpen = '<a:crateopen:1584595789987188877>';
 const weaponUtil = require('./util/weaponUtil.js');
 const maxBoxes = 20;
 
@@ -21,7 +21,7 @@ module.exports = new CommandInterface({
 
 	example: [],
 
-	related: ['owo weapon', 'owo battle'],
+	related: ['umu weapon', 'umu battle'],
 
 	permissions: ['sendMessages'],
 

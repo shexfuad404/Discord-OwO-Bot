@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -33,7 +33,7 @@ module.exports = new CommandInterface({
 
 async function banList(p) {
 	if (p.args[0] != 'ban') {
-		p.errorMsg(', Invalid syntax! The correct use is `owo prayto ban {id} {minPrayCount}`', 4000);
+		p.errorMsg(', Invalid syntax! The correct use is `umu prayto ban {id} {minPrayCount}`', 4000);
 		return;
 	}
 	let userid = p.args[1];

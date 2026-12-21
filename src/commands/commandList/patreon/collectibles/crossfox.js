@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Crossfox extends Collectible {
 		super();
 
 		this.key = 'crossfox';
-		this.emoji = '<:crossfox:1171388724639178782>';
+		this.emoji = '<:crossfox:1584599352515493938>';
 		this.alias = ['crossfox', 'melanisticfox'];
 		this.owners = ['384202884553768961', '778204442411008021'];
 		this.fullControl = true;

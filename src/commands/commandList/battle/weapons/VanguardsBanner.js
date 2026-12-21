@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,24 +15,24 @@ module.exports = class VanguardsBanner extends WeaponInterface {
 		this.name = "Vanguard's Banner";
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cvban:618001307411677195>',
-			'<:uvban:618001308355395584>',
-			'<:rvban:618001308192079873>',
-			'<:evban:618001307814461453>',
-			'<:mvban:618001308682551306>',
-			'<:lvban:618001308284354561>',
-			'<:fvban:618001308544270337>',
+			'<:cvban:1584600389280604211>',
+			'<:uvban:1584601652189462548>',
+			'<:rvban:1584601549127164066>',
+			'<:evban:1584600474844266679>',
+			'<:mvban:1584600758568091798>',
+			'<:lvban:1584600673226330323>',
+			'<:fvban:1584600572705906768>',
 		];
 		this.pristineEmojis = [
-			'<:pcvban:1132239723478405180>',
-			'<:puvban:1132239735180513394>',
-			'<:prvban:1132239732777160754>',
-			'<:pevban:1132239724807999540>',
-			'<:pmvban:1132239730965229619>',
-			'<:plvban:1132239728519938120>',
-			'<:pfvban:1132239727236485302>',
+			'<:pcvban:1584600844517511240>',
+			'<:puvban:1584601443539746888>',
+			'<:prvban:1584601341714505850>',
+			'<:pevban:1584600940181328055>',
+			'<:pmvban:1584601228229476415>',
+			'<:plvban:1584601117650591754>',
+			'<:pfvban:1584601025644593182>',
 		];
-		this.defaultEmoji = '<:vban:618001308837740545>';
+		this.defaultEmoji = '<:vban:1584601659852591144>';
 		this.statDesc =
 			'Apply **Attack Up** to all allies for 2 turns. If the user has enough WP when the buff expires, the buff will be recasted with a stronger version.';
 		this.availablePassives = 'all';

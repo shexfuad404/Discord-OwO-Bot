@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -19,7 +19,7 @@ module.exports = new CommandInterface({
 
 	example: [''],
 
-	related: ['owo zoo', 'owo pet', 'owo team', 'owo weapon'],
+	related: ['umu zoo', 'umu pet', 'umu team', 'umu weapon'],
 
 	permissions: ['sendMessages', 'embedLinks', 'addReactions'],
 
@@ -70,7 +70,7 @@ async function isFriendlyBattle() {
 			return true;
 		}
 		if (!id) {
-			await this.errorMsg(', The correct command is `owo battle @user`!', 3000);
+			await this.errorMsg(', The correct command is `umu battle @user`!', 3000);
 		} else if (id == this.msg.author.id) {
 			battleFriendUtil.challenge(this, this.msg.author);
 		} else {

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const mathEmoji = '<a:naruhodo:593971680737624065>';
+const mathEmoji = '<a:naruhodo:1584600272783544490>';
 
 const workerpool = require('workerpool');
 const pool = workerpool.pool(__dirname + '/mathWorker.js');
@@ -19,7 +19,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Let me do your math homework! Add an expression for me to solve! More in-depth syntax can be found here: https://mathjs.org/docs/expressions/syntax.html',
 
-	example: ['owo math 2 + 2'],
+	example: ['umu math 2 + 2'],
 
 	related: [],
 

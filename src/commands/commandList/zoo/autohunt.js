@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -25,9 +25,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Use autohunt to hunt for animals automatically! Upgrade huntbot for more efficient hunts!',
 
-	example: ['owo autohunt', 'owo autohunt 1000', 'owo autohunt 10h'],
+	example: ['umu autohunt', 'umu autohunt 1000', 'umu autohunt 10h'],
 
-	related: ['owo sacrifice', 'owo upgrade'],
+	related: ['umu sacrifice', 'umu upgrade'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -102,7 +102,7 @@ async function claim(p, msg, con, query, bot) {
 		bot +
 		' |** `BEEP BOOP. I AM BACK WITH ' +
 		query.huntcount +
-		' ANIMALS,`\n**<:blank:427371936482328596> |** `' +
+		' ANIMALS,`\n**<:blank:1584595081044689029> |** `' +
 		totalGain +
 		' ESSENCE, AND ' +
 		totalExp +
@@ -190,11 +190,11 @@ async function autohunt(p, msg, con, args, global, send) {
 				bot +
 				' |** `BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN ' +
 				hunting.time +
-				'`\n**<:blank:427371936482328596> |** `' +
+				'`\n**<:blank:1584595081044689029> |** `' +
 				hunting.percent +
 				'% DONE | ' +
 				hunting.count +
-				' ANIMALS CAPTURED`\n**<:blank:427371936482328596> |** ' +
+				' ANIMALS CAPTURED`\n**<:blank:1584595081044689029> |** ' +
 				hunting.bar;
 			text = alterhb(msg.author.id, text, 'progress');
 			send(text);
@@ -240,7 +240,7 @@ async function autohunt(p, msg, con, args, global, send) {
 			bot +
 			' | ' +
 			p.getName() +
-			'**, Here is your password!\n**<:blank:427371936482328596> |** Use the command `owo autohunt ' +
+			'**, Here is your password!\n**<:blank:1584595081044689029> |** Use the command `umu autohunt ' +
 			cowoncy +
 			' {password}`';
 		text = alterhb(msg.author.id, text, 'password');
@@ -253,9 +253,9 @@ async function autohunt(p, msg, con, args, global, send) {
 			send(
 				'**🚫 | ' +
 					p.getName() +
-					'**, Please include your password! The command is `owo autohunt ' +
+					'**, Please include your password! The command is `umu autohunt ' +
 					cowoncy +
-					' {password}`!\n**<:blank:427371936482328596> |** Password will reset in ' +
+					' {password}`!\n**<:blank:1584595081044689029> |** Password will reset in ' +
 					(10 - result[0][0].pwtime) +
 					' minutes'
 			);
@@ -263,9 +263,9 @@ async function autohunt(p, msg, con, args, global, send) {
 			send(
 				'**🚫 | ' +
 					p.getName() +
-					'**, Wrong password! The command is `owo autohunt ' +
+					'**, Wrong password! The command is `umu autohunt ' +
 					cowoncy +
-					' {password}`!\n**<:blank:427371936482328596> |** Password will reset in ' +
+					' {password}`!\n**<:blank:1584595081044689029> |** Password will reset in ' +
 					(10 - result[0][0].pwtime) +
 					' minutes'
 			);
@@ -328,11 +328,11 @@ async function autohunt(p, msg, con, args, global, send) {
 		p.getName() +
 		'`**`, YOU SPENT ' +
 		global.toFancyNum(cowoncy) +
-		' cowoncy`\n**<:blank:427371936482328596> |** `I WILL BE BACK IN ' +
+		' cowoncy`\n**<:blank:1584595081044689029> |** `I WILL BE BACK IN ' +
 		timer +
 		' WITH ' +
 		huntcount +
-		' ANIMALS,`\n**<:blank:427371936482328596> |** `' +
+		' ANIMALS,`\n**<:blank:1584595081044689029> |** `' +
 		huntgain +
 		' ESSENCE, AND ' +
 		huntexp +
@@ -411,7 +411,7 @@ async function display(p, msg, con) {
 			{
 				name: `\`BEEP. BOOP. I AM HUNTBOT. I WILL HUNT FOR YOU MASTER.\``,
 				value:
-					'Use the command `owo autohunt {cowoncy}` to get started.\nYou can use `owo upgrade {trait} {count}` to upgrade the traits below.\nTo obtain more essence, use `owo sacrifice {animal} {count}`.\n\n',
+					'Use the command `umu autohunt {cowoncy}` to get started.\nYou can use `umu upgrade {trait} {count}` to upgrade the traits below.\nTo obtain more essence, use `umu sacrifice {animal} {count}`.\n\n',
 				inline: false,
 			},
 			{
@@ -425,7 +425,7 @@ async function display(p, msg, con) {
 				inline: true,
 			},
 			{
-				name: '<:cowoncy:416043450337853441> Cost - `' + cost.stat + cost.prefix + '`',
+				name: '<:cowoncy_3441:1584596423515709624> Cost - `' + cost.stat + cost.prefix + '`',
 				value: cost.value,
 				inline: true,
 			},
@@ -446,7 +446,7 @@ async function display(p, msg, con) {
 			},
 			{
 				name:
-					'<a:essence:451638978299428875> Animal Essence - `' + global.toFancyNum(essence) + '`',
+					'<a:essence_8875:1584596427869524142> Animal Essence - `' + global.toFancyNum(essence) + '`',
 				value:
 					'`Current Max Autohunt: ' +
 					global.toFancyNum(maxhunt) +

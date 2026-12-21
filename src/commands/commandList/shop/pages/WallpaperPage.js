@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -25,9 +25,9 @@ module.exports = class WallpaperPage extends PageClass {
 	}
 
 	async getPage(page, embed) {
-		embed.author.name = 'OwO Shop: Wallpapers';
+		embed.author.name = 'UmU Shop: Wallpapers';
 		embed.description =
-			'Purchase a wallpaper for your profile!\n- **`owo shop wp {page}`** to view the wallpaper as images\n- **`owo buy {id}`** to buy an item\n- **`owo wallpaper`** to view your wallpapers\n- **`owo profile set wallpaper {id}`** to use it\n' +
+			'Purchase a wallpaper for your profile!\n- **`umu shop wp {page}`** to view the wallpaper as images\n- **`umu buy {id}`** to buy an item\n- **`umu wallpaper`** to view your wallpapers\n- **`umu profile set wallpaper {id}`** to use it\n' +
 			'═'.repeat(this.charLen + 2) +
 			'\n';
 		let sql = `SELECT b.*,user_backgrounds.uid  FROM backgrounds b LEFT JOIN (user INNER JOIN user_backgrounds ON user.uid = user_backgrounds.uid AND id = ${
@@ -44,7 +44,7 @@ module.exports = class WallpaperPage extends PageClass {
 				name: wallpaper.bname,
 				url: `${process.env.GEN_HOST}/background/${wallpaper.bid}.png`,
 				price: this.p.global.toShortNum(wallpaper.price),
-				priceEmoji: '<:cowoncy:416043450337853441>',
+				priceEmoji: '<:cowoncy_3441:1584596423515709624>',
 				lineThrough: !!wallpaper.uid,
 			});
 		}

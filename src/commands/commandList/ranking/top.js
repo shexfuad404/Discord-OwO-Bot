@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -25,9 +25,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Displays the top ranking of each category!',
 
-	example: ['owo top zoo', 'owo top cowoncy global', 'owo top p g'],
+	example: ['umu top zoo', 'umu top cowoncy global', 'umu top p g'],
 
-	related: ['owo my'],
+	related: ['umu my'],
 
 	permissions: ['sendMessages'],
 
@@ -164,11 +164,11 @@ function displayRanking(con, msg, count, globalRank, sql, title, subText, p) {
 		}
 		let rank = 1;
 		let embed = '```md\n< ' + title + ' >\n';
-		if (rows[1][0] !== undefined && rows[1][0] !== null) {
+		if (rows?.[1]?.[0] !== undefined && rows[1][0] !== null && rows[1][0].rank !== undefined) {
 			embed += '> Your Rank: ' + rows[1][0].rank + '\n';
 			embed += subText(rows[1][0], 0);
 		}
-		for (let ele of rows[0]) {
+		for (let ele of rows?.[0] || []) {
 			let id = String(ele.id);
 			let name = '';
 
@@ -195,7 +195,7 @@ function displayRanking(con, msg, count, globalRank, sql, title, subText, p) {
 }
 
 /**
- * Top OwO Rankings
+ * Top UmU Rankings
  * @param {boolean}		globalRank	- Global rankings
  * @param {mysql.Connection}	con 	- Mysql.createConnection()
  * @param {discord.Message}	msg	- User's message
@@ -230,10 +230,10 @@ function getRanking(globalRank, con, msg, count, p) {
 		'Top ' +
 			count +
 			' ' +
-			(globalRank ? 'Global OwO Rankings' : 'OwO Rankings for ' + msg.channel.guild.name),
+			(globalRank ? 'Global UmU Rankings' : 'UmU Rankings for ' + msg.channel.guild.name),
 		function (query, rank) {
-			if (rank == 0) return '>\t\tyou said owo ' + global.toFancyNum(query.count) + ' times!\n\n';
-			else return '\n\t\tsaid owo ' + global.toFancyNum(query.count) + ' times!\n';
+			if (rank == 0) return '>\t\tyou said umu ' + global.toFancyNum(query.count) + ' times!\n\n';
+			else return '\n\t\tsaid umu ' + global.toFancyNum(query.count) + ' times!\n';
 		},
 		p
 	);
@@ -563,10 +563,10 @@ function getGuildRanking(con, msg, count, p) {
 			return;
 		}
 		let rank = 1;
-		let embed = '```md\n< Top ' + count + ' Guild OwO Rankings >\n';
+		let embed = '```md\n< Top ' + count + ' Guild UmU Rankings >\n';
 		if (rows[1][0] !== undefined && rows[1][0] !== null) {
 			embed += '> Your Guild Rank: ' + rows[1][0].rank + '\n';
-			embed += '>\t\tcollectively said owo ' + global.toFancyNum(rows[1][0].count) + ' times!\n\n';
+			embed += '>\t\tcollectively said umu ' + global.toFancyNum(rows[1][0].count) + ' times!\n\n';
 		}
 		for (let ele of rows[0]) {
 			let id = String(ele.id);
@@ -579,14 +579,14 @@ function getGuildRanking(con, msg, count, p) {
 				rank +
 				'\t' +
 				name +
-				'\n\t\tcollectively said owo ' +
+				'\n\t\tcollectively said umu ' +
 				global.toFancyNum(ele.count) +
 				' times!\n';
 			rank++;
 		}
 		let date = new Date();
 		embed +=
-			'\n*Spamming owo will not count!!!* | ' +
+			'\n*Spamming umu will not count!!!* | ' +
 			date.toLocaleString('en-US', {
 				month: '2-digit',
 				day: '2-digit',

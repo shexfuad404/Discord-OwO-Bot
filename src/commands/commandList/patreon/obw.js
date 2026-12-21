@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:obw:828405334145761310>';
+const emoji = '<a:obw:1584599772147351713>';
 const owner = '443015921968349184';
 const data = 'obw';
 
@@ -16,7 +16,7 @@ module.exports = new CommandInterface({
 
 	args: '{@user}',
 
-	desc: 'These collectables are only given out by ?443015921968349184?. This command was created by ?443015921968349184?\n\nhttps://owobot.fandom.com',
+	desc: 'These collectables are only given out by ?443015921968349184?. This command was created by ?443015921968349184?\n\nhttps://umu bot.fandom.com',
 
 	example: [],
 
@@ -66,5 +66,5 @@ async function display(p) {
 
 async function give(p, user) {
 	await p.redis.hincrby('data_' + user.id, data, 1);
-	p.send(`${emoji} **| ${user.username}**, The OwO Bot Wiki bestows its knowledge to you.`);
+	p.send(`${emoji} **| ${user.username}**, The UmU Bot Wiki bestows its knowledge to you.`);
 }

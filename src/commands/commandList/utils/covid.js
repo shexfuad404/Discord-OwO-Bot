@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -19,7 +19,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Shows the current coronavirus cases. You can specify a country in the arguments. Stay safe out there and please remember to wash your hands. The information is pulled from this github https://www.worldometers.info/coronavirus/',
 
-	example: ['owo covid', 'owo coronavirus usa'],
+	example: ['umu covid', 'umu coronavirus usa'],
 
 	related: [],
 
@@ -161,6 +161,7 @@ function showStats(p, name) {
 }
 
 async function fetchCases() {
+	if (!process.env.SHARDER_HOST) return;
 	request(
 		{
 			method: 'GET',

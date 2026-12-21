@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -18,7 +18,7 @@ module.exports = new CommandInterface({
 
 	example: [''],
 
-	related: ['owo battle'],
+	related: ['umu battle'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -59,7 +59,7 @@ async function changeSettings(p) {
 	args = args.toLowerCase();
 	args = args.split('=');
 	if (args.length != 2) {
-		p.errorMsg(', The correct command is `owo battlesetting {settingName=setting}`');
+		p.errorMsg(', The correct command is `umu battlesetting {settingName=setting}`');
 		return;
 	}
 

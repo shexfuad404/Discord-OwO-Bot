@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,7 +8,7 @@
 const CommandInterface = require('../../CommandInterface.js');
 const config = require('../../../data/config.json');
 
-const emoji = '<a:rain:975313415637708840>';
+const emoji = '<a:rain:1584599886165184634>';
 const owners = ['578335497793961993'];
 const data = 'rain';
 const ownerOnly = true;
@@ -22,12 +22,12 @@ const giveMsg = `, you have been given 1 ${emoji} raindrop!`;
 
 const hasMerge = true;
 const mergeNeeded = 8;
-const mergeEmoji = '<a:rainbow:975313415218266153>';
+const mergeEmoji = '<a:rainbow_6153:1584599889814495335>';
 const mergeMsg = `, you have been given 1 ${emoji} raindrop!\n${config.emoji.blank} **|** Your 8 raindrops merged into one ${mergeEmoji} rainbow!`;
 
 function getDisplay(count, mergeCount) {
 	if (mergeCount) {
-		return ', you currently have ?count? raindrop?plural? <a:rainbow:975313415218266153> and ?mergeCount? rainbow?mergePlural?! <a:rainbow:1035472481563181057> Sometimes, If You Want The Rainbow, You Gotta Put Up With The Rain!';
+		return ', you currently have ?count? raindrop?plural? <a:rainbow_6153:1584599889814495335> and ?mergeCount? rainbow?mergePlural?! <a:rainbow_1057:1584599893354483845> Sometimes, If You Want The Rainbow, You Gotta Put Up With The Rain!';
 	} else {
 		return ', you currently have ?count? raindrop?plural?! May Happiness Rain On You!';
 	}

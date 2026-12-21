@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class PStaff extends WeaponInterface {
 		this.name = 'Staff of Purity';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cpstaff:1082882866461028372>',
-			'<:upstaff:1082882883171123330>',
-			'<:rpstaff:1082882880386105394>',
-			'<:epstaff:1082882871439655054>',
-			'<:mpstaff:1082882877462687744>',
-			'<:lpstaff:1082882875495546900>',
-			'<:fpstaff:1082882873738145862>',
+			'<:cpstaff:1584600354312429570>',
+			'<:upstaff:1584601622242398353>',
+			'<:rpstaff:1584601512233935059>',
+			'<:epstaff:1584600446574788638>',
+			'<:mpstaff:1584600730637959371>',
+			'<:lpstaff:1584600641651605574>',
+			'<:fpstaff:1584600536903192607>',
 		];
 		this.pristineEmojis = [
-			'<:pcpstaff:1132227782299103292>',
-			'<:pupstaff:1132229450512203828>',
-			'<:prpstaff:1132229193195860009>',
-			'<:pepstaff:1132228079599759381>',
-			'<:pmpstaff:1132229020625416302>',
-			'<:plpstaff:1132228551765135380>',
-			'<:pfpstaff:1132228350560190476>',
+			'<:pcpstaff:1584600818240454806>',
+			'<:pupstaff:1584601412786987050>',
+			'<:prpstaff:1584601295581356203>',
+			'<:pepstaff:1584600914293956921>',
+			'<:pmpstaff:1584601186491699281>',
+			'<:plpstaff:1584601084788343007>',
+			'<:pfpstaff:1584600998771556412>',
 		];
-		this.defaultEmoji = '<:pstaff:1082882869459947520>';
+		this.defaultEmoji = '<:pstaff:1584601349507518564>';
 		this.statDesc = `Remove a buff from an enemy. If successful, deal **?%** of your ${WeaponInterface.magEmoji}MAG to them. Remove a debuff from an ally. If successful, heal **?%** of your ${WeaponInterface.strEmoji}STR to them.`;
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

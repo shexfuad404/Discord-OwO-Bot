@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,11 +14,11 @@ module.exports = new CommandInterface({
 
 	args: '{msg} -{language}',
 
-	desc: "Translates a message to a specific language. The default language will be english.\nUse 'owo listlang to list all the languages",
+	desc: "Translates a message to a specific language. The default language will be english.\nUse 'umu listlang to list all the languages",
 
-	example: ['owo translate Hello -ja', 'owo translate no hablo espanol -en'],
+	example: ['umu translate Hello -ja', 'umu translate no hablo espanol -en'],
 
-	related: ['owo listlang'],
+	related: ['umu listlang'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -67,7 +67,7 @@ function translate(p) {
 			p.send({ embed });
 		})
 		.catch(() => {
-			p.errorMsg(', Could not find that language! Use `owo listlang` to see available languages');
+			p.errorMsg(', Could not find that language! Use `umu listlang` to see available languages');
 		});
 }
 

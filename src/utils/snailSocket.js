@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -10,6 +10,10 @@ const io = require('socket.io-client');
 class SnailSocket {
 	constructor(main) {
 		this.main = main;
+		if (!process.env.SNAIL_SOCKET) {
+			this.socket = { emit: () => {}, on: () => {} };
+			return;
+		}
 		this.socket = io(process.env.SNAIL_SOCKET, {
 			auth: {
 				token: process.env.SNAIL_TOKEN,

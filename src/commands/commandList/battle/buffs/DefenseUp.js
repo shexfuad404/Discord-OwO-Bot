@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ module.exports = class defenseUp extends BuffInterface {
 		this.id = 4;
 		this.name = 'Defense Up';
 		this.debuff = false;
-		this.emoji = '<:dfup:572988965838258176>';
+		this.emoji = '<:dfup:1584596396323897454>';
 		this.statDesc = 'Reduces incoming damage by **?%**. Cannot stack with other Defense Up buffs';
 		this.qualityList = [[20, 30]];
 	}

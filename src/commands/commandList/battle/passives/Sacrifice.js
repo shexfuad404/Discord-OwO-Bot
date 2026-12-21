@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Sacrifice extends PassiveInterface {
 		this.name = 'Sacrifice';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csac:1107928491527249980>',
-			'<:usac:1107928527300460545>',
-			'<:rsac:1107928523110367253>',
-			'<:esac:1107928494329040968>',
-			'<:msac:1107928502893826098>',
-			'<:lsac:1107928500230426654>',
-			'<:fsac:1107928498103930901>',
+			'<:csac:1584596680487993528>',
+			'<:usac:1584597108395086006>',
+			'<:rsac:1584597032709136404>',
+			'<:esac:1584596747777216602>',
+			'<:msac:1584596960499994675>',
+			'<:lsac:1584596890236747866>',
+			'<:fsac:1584596818673799259>',
 		];
 		this.statDesc = `When this animal dies, heal your teammates for **?%** of its Max ${WeaponInterface.hpEmoji}HP and replenish for **?%** of its Max ${WeaponInterface.wpEmoji}WP`;
 

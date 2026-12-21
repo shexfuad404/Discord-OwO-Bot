@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -23,15 +23,22 @@ function randAnimal(opts = {}) {
 	const rarities = getRarities(opts);
 
 	const rankName = getRandomRank(rarities);
-	const rank = animals.getRank(rankName);
+	let rank = animals.getRank(rankName);
+	if (!rank || !Array.isArray(rank.animals) || rank.animals.length === 0) {
+		rank = Object.values(animals.getRanks()).find(
+			(r) => Array.isArray(r.animals) && r.animals.length > 0 && !r.conditional
+		);
+	}
+	if (!rank) return undefined;
+
 	let animalName;
-	if (rankName !== 'special') {
+	if (rank.id !== 'special') {
 		animalName = rank.animals[Math.floor(Math.random() * rank.animals.length)];
 	} else {
 		animalName = getRandomEventAnimal(event);
 	}
 
-	return animals.getAnimal(animalName);
+	return animalName ? animals.getAnimal(animalName) : undefined;
 }
 
 function getRandomEventAnimal(event) {
@@ -65,7 +72,7 @@ function getRarities(opts) {
 	const ranks = animals.getRanks();
 	for (let key in ranks) {
 		const rank = ranks[key];
-		if (!rank.conditional) {
+		if (!rank.conditional && Array.isArray(rank.animals) && rank.animals.length > 0) {
 			rarity[key] = rank.rarity;
 		} else {
 			rarity[key] = 0;
@@ -74,36 +81,46 @@ function getRarities(opts) {
 
 	if (opts.patreon) {
 		const patreon = animals.getRank('patreon');
-		rarity[patreon.id] = patreon.rarity;
-		rarity['common'] -= patreon.rarity;
+		if (patreon && patreon.animals?.length > 0) {
+			rarity[patreon.id] = patreon.rarity;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - patreon.rarity);
+		}
 		const cpatreon = animals.getRank('cpatreon');
-		rarity[cpatreon.id] = cpatreon.rarity;
-		rarity['common'] -= cpatreon.rarity;
+		if (cpatreon && cpatreon.animals?.length > 0) {
+			rarity[cpatreon.id] = cpatreon.rarity;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - cpatreon.rarity);
+		}
 	}
 
 	if (opts.gem) {
 		const gem = animals.getRank('gem');
-		let gemRarity = gem.rarity;
-		if (opts.lucky) {
-			gemRarity *= opts.lucky.amount;
+		if (gem && gem.animals?.length > 0) {
+			let gemRarity = gem.rarity;
+			if (opts.lucky) {
+				gemRarity *= opts.lucky.amount;
+			}
+			rarity[gem.id] = gemRarity;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - gemRarity);
 		}
-		rarity[gem.id] = gemRarity;
-		rarity['common'] -= gemRarity;
 	}
 
 	if (enableDistortedTier && opts.manual) {
 		const distorted = animals.getRank('distorted');
-		rarity[distorted.id] = distorted.rarity;
-		rarity['common'] -= distorted.rarity;
+		if (distorted && distorted.animals?.length > 0) {
+			rarity[distorted.id] = distorted.rarity;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - distorted.rarity);
+		}
 	}
 
 	if (opts.huntbot) {
 		const bot = animals.getRank('bot');
-		rarity[bot.id] = opts.huntbot;
-		rarity['common'] -= opts.huntbot;
+		if (bot && bot.animals?.length > 0) {
+			rarity[bot.id] = opts.huntbot;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - opts.huntbot);
+		}
 	}
 
-	if (opts.event) {
+	if (opts.event && opts.event.length > 0) {
 		let specialRarity = opts.event.reduce((sum, val) => sum + val.rarity, 0);
 		if (opts.special) {
 			specialRarity *= 2;
@@ -112,8 +129,10 @@ function getRarities(opts) {
 			specialRarity /= 4;
 		}
 		const special = animals.getRank('special');
-		rarity[special.id] = specialRarity;
-		rarity['common'] -= specialRarity;
+		if (special && specialRarity > 0) {
+			rarity[special.id] = specialRarity;
+			rarity['common'] = Math.max(0, (rarity['common'] || 0) - specialRarity);
+		}
 	}
 
 	return rarity;
@@ -157,7 +176,9 @@ exports.getMultipleAnimals = async function (count, user, opt) {
 	let xp = 0;
 	for (let i = 0; i < count; i++) {
 		let animal = randAnimal(opt);
+		if (!animal) continue;
 		let rank = animals.getRank(animal.rank);
+		if (!rank) continue;
 		xp += rank.xp;
 		if (total[animal.value]) {
 			total[animal.value].count++;
@@ -176,6 +197,15 @@ exports.getMultipleAnimals = async function (count, user, opt) {
 	}
 
 	const ordered = sortAnimals(total);
+	if (ordered.length === 0) {
+		return {
+			animals: {},
+			ordered: [],
+			animalSql: '',
+			xp: 0,
+			typeCount: [],
+		};
+	}
 	const { sql, typeCount } = await createSql(ordered, user);
 
 	return {
@@ -188,21 +218,22 @@ exports.getMultipleAnimals = async function (count, user, opt) {
 };
 
 exports.zooScore = function (zoo) {
+	const data = zoo || {};
 	let text = '';
-	if (zoo.hidden > 0) text += 'H-' + zoo.hidden + ', ';
-	if (zoo.fabled > 0) text += 'F-' + zoo.fabled + ', ';
-	if (zoo.cpatreon > 0) text += 'CP-' + zoo.cpatreon + ', ';
-	if (zoo.distorted > 0) text += 'D-' + zoo.distorted + ', ';
-	if (zoo.bot > 0) text += 'B-' + zoo.bot + ', ';
-	if (zoo.gem > 0) text += 'G-' + zoo.gem + ', ';
-	if (zoo.legendary > 0) text += 'L-' + zoo.legendary + ', ';
-	if (zoo.patreon > 0 || zoo.cpatreon > 0) text += 'P-' + zoo.patreon + ', ';
-	text += 'M-' + zoo.mythical + ', ';
-	if (zoo.special > 0) text += 'S-' + zoo.special + ', ';
-	text += 'E-' + zoo.epic + ', ';
-	text += 'R-' + zoo.rare + ', ';
-	text += 'U-' + zoo.uncommon + ', ';
-	text += 'C-' + zoo.common;
+	if (data.hidden > 0) text += 'H-' + data.hidden + ', ';
+	if (data.fabled > 0) text += 'F-' + data.fabled + ', ';
+	if (data.cpatreon > 0) text += 'CP-' + data.cpatreon + ', ';
+	if (data.distorted > 0) text += 'D-' + data.distorted + ', ';
+	if (data.bot > 0) text += 'B-' + data.bot + ', ';
+	if (data.gem > 0) text += 'G-' + data.gem + ', ';
+	if (data.legendary > 0) text += 'L-' + data.legendary + ', ';
+	if (data.patreon > 0 || data.cpatreon > 0) text += 'P-' + (data.patreon || 0) + ', ';
+	text += 'M-' + (data.mythical || 0) + ', ';
+	if (data.special > 0) text += 'S-' + data.special + ', ';
+	text += 'E-' + (data.epic || 0) + ', ';
+	text += 'R-' + (data.rare || 0) + ', ';
+	text += 'U-' + (data.uncommon || 0) + ', ';
+	text += 'C-' + (data.common || 0);
 	return text;
 };
 

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -18,15 +18,15 @@ module.exports = new CommandInterface({
 	desc: 'Sell animals from your zoo! Selling animals will NOT affect your zoo score!\nYou can also sell weapons by their unique weaponID!\nSelling animals will not prevent you from using them in battle!',
 
 	example: [
-		'owo sell dog',
-		'owo sell cat 1',
-		'owo sell ladybug all',
-		'owo sell uncommon',
-		'owo sell all',
-		'owo sell rareweapons',
+		'umu sell dog',
+		'umu sell cat 1',
+		'umu sell ladybug all',
+		'umu sell uncommon',
+		'umu sell all',
+		'umu sell rareweapons',
 	],
 
-	related: ['owo hunt'],
+	related: ['umu hunt'],
 
 	permissions: ['sendMessages'],
 
@@ -98,7 +98,7 @@ module.exports = new CommandInterface({
 				p.send(
 					'**🚫 | ' +
 						p.getName() +
-						'**, The correct syntax for selling ranks is `owo sell {animal} {count}`!',
+						'**, The correct syntax for selling ranks is `umu sell {animal} {count}`!',
 					3000
 				);
 
@@ -108,7 +108,7 @@ module.exports = new CommandInterface({
 				p.send(
 					'**🚫 | ' +
 						p.getName() +
-						'**, The correct syntax for selling ranks is `owo sell {rank}`!',
+						'**, The correct syntax for selling ranks is `umu sell {rank}`!',
 					3000
 				);
 			else await sellRanks.bind(p)([rank]);
@@ -178,7 +178,7 @@ function sellAnimal(msg, con, animal, count, send, global, p) {
 						global.unicodeAnimal(animal.value) +
 						'x' +
 						count +
-						'** for a total of **<:cowoncy:416043450337853441> ' +
+						'** for a total of **<:cowoncy_3441:1584596423515709624> ' +
 						global.toFancyNum(count * animal.price) +
 						'**'
 				);
@@ -193,7 +193,7 @@ function sellAnimal(msg, con, animal, count, send, global, p) {
 					global.unicodeAnimal(animal.value) +
 					'x' +
 					count +
-					'** for a total of **<:cowoncy:416043450337853441> ' +
+					'** for a total of **<:cowoncy_3441:1584596423515709624> ' +
 					global.toFancyNum(count * animal.price) +
 					'**'
 			);
@@ -252,7 +252,7 @@ async function sellRanks(ranks) {
 
 	sold = sold.slice(0, -1);
 	this.send(
-		`**🔪 | ${this.getName()}** sold **${sold}** for a total of **<:cowoncy:416043450337853441> ${this.global.toFancyNum(
+		`**🔪 | ${this.getName()}** sold **${sold}** for a total of **<:cowoncy_3441:1584596423515709624> ${this.global.toFancyNum(
 			total
 		)}**`
 	);

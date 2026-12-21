@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -34,7 +34,7 @@ async function checkDb(p, info) {
 }
 
 function rhine(p, info) {
-	const cashEmoji = '<a:blossom:1078625518817128448>';
+	const cashEmoji = '<a:blossom:1584597331959881809>';
 	const embed = {
 		color: 16762075,
 		image: {
@@ -46,15 +46,15 @@ function rhine(p, info) {
 }
 
 function estee(p, info) {
-	const pearl = '<:pearl:1079713076368121876>';
-	const dot = '<a:dot:1079713078033260544>';
-	const sparkle = '<a:sparkle:1079713078993760336>';
+	const pearl = '<:pearl_1876:1584598583905226793>';
+	const dot = '<a:dot:1584597544724332544>';
+	const sparkle = '<a:sparkle_0336:1584598813484777472>';
 	return `${pearl} **|** 𝚢𝚘𝚞𝚛 𝚘𝚌𝚎𝚊𝚗 𝚒𝚜 𝚏𝚒𝚕𝚕𝚎𝚍 𝚠𝚒𝚝𝚑 **${info.money}** 𝚙𝚎𝚊𝚛𝚕𝚜 ${dot} ${sparkle}`;
 }
 
 function leila(p, info) {
-	const star = '<:star:1079724334022676551>';
-	const moon = '<:moon:1079724332047151176>';
+	const star = '<:star_6551:1584598869378080965>';
+	const moon = '<:moon_1176:1584598097898635395>';
 	return (
 		`${star} **| ${info.user.username}**, your galaxy has **__${info.money}__** **stars!**` +
 		`\n${p.config.emoji.blank} **|** You're the star in my galaxy ${moon}`

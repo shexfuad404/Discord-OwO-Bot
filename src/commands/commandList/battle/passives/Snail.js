@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Snail extends PassiveInterface {
 		this.name = 'Snail';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csnail:1107928492668104734>',
-			'<:usnail:1107928528760094743>',
-			'<:rsnail:1107928524112805950>',
-			'<:esnail:1107928496187133992>',
-			'<:msnail:1107928521130643466>',
-			'<:lsnail:1107928501148975125>',
-			'<:fsnail:1107928499202818118>',
+			'<:csnail:1584596686930710619>',
+			'<:usnail:1584597118235189310>',
+			'<:rsnail:1584597040854335569>',
+			'<:esnail:1584596754513395832>',
+			'<:msnail:1584596966304911482>',
+			'<:lsnail:1584596895991595188>',
+			'<:fsnail:1584596824453283912>',
 		];
 		this.statDesc =
 			'Your pet snail fights with you. Whenever you attack an animal, snail will slap a random enemy for **?%** of the damage dealt.';

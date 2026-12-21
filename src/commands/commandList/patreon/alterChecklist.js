@@ -1,11 +1,11 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const _blank = '<:blank:427371936482328596>';
+const _blank = '<:blank:1584595081044689029>';
 const _check = '☑';
 const box = '⬛';
 const tada = '🎉';
@@ -33,7 +33,7 @@ function estee(opt) {
 		'♤|Death note sealed & burned!',
 	];
 	embed.description = '';
-	const check = '<a:check:993728851190485072>';
+	const check = '<a:check:1584597432476377120>';
 	for (let i = 0; i < opt.tasks.length; i++) {
 		const task = opt.tasks[i];
 		embed.description += `${task.done ? check : box} ${tasks[i]}\n`;

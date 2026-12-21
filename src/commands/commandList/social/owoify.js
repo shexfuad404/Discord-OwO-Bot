@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -11,13 +11,13 @@ const owo = require('@zuzak/owo');
 const alterOwo = require('../patreon/alterOwo.js');
 
 module.exports = new CommandInterface({
-	alias: ['owo', 'owoify', 'ify'],
+	alias: ['umu', 'umuify', 'ify'],
 
 	args: '{text}',
 
-	desc: "OwOify your text! You can also just type 'owo owoify' to OwOify the message above yours!",
+	desc: "UmUify your text! You can also just type 'umu umuify' to UmUify the message above yours!",
 
-	example: ['owo owoify Hello, I like OwO Bot!', 'owo owoify'],
+	example: ['umu umuify Hello, I like UmU Bot!', 'umu umuify'],
 
 	related: [],
 
@@ -46,7 +46,7 @@ module.exports = new CommandInterface({
 			text = p.args.join(' ');
 		}
 
-		// OwOify
+		// UmUify
 		const owofied = p.replaceMentions(owo(text));
 		text = owofied;
 		// If its from a previous msg

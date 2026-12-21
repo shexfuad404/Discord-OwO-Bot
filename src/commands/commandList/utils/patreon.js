@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,7 +16,7 @@ module.exports = new CommandInterface({
 
 	args: '',
 
-	desc: 'Donate to OwO Bot to help support its growth! Any donations will come with special benefits!',
+	desc: 'Support UmU Bot to unlock special benefits!',
 
 	example: [],
 
@@ -71,29 +71,29 @@ function createContent(supporter) {
 	const timestamp = this.global.toDiscordTimestamp(new Date(supporter.endTime), 'f');
 	if (supporter.benefitRank >= 3) {
 		stat = 'You are currently a **Supporter+**!';
-		stat += '\n**<:blank:427371936482328596> |** until: **' + timestamp + '**';
+		stat += '\n**<:blank:1584595081044689029> |** until: **' + timestamp + '**';
 	} else if (supporter.benefitRank >= 1) {
 		stat = 'You are currently a **Supporter**!';
-		stat += '\n**<:blank:427371936482328596> |** until: **' + timestamp + '**';
+		stat += '\n**<:blank:1584595081044689029> |** until: **' + timestamp + '**';
 	}
 
-	let content = `**${this.config.emoji.owo.woah} |** Donate to OwO Bot for special benefits!\n**${this.config.emoji.blank} |** ${stat}`;
-	content += `\n**${this.config.emoji.blank} |** Join by clicking my profile or one of the following choices below!`;
+	let content = `**${this.config.emoji.umu.woah} |** Support **UmU Bot** for special benefits!\n**${this.config.emoji.blank} |** ${stat}`;
+	content += `\n**${this.config.emoji.blank} |** Check your subscription status below.`;
 	const components = [
 		{
 			type: 1,
 			components: [
 				{
 					type: 2,
-					label: 'Patreon',
+					label: 'Invite UmU Bot',
 					style: 5,
-					url: 'https://www.patreon.com/OwOBot',
+					url: this.config.invitelink,
 				},
 				{
 					type: 2,
-					label: 'OwO Store',
+					label: 'UmU Help',
 					style: 5,
-					url: 'https://owobot.com/store',
+					url: this.config.guildlink,
 				},
 				{
 					type: 2,

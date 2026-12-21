@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class GlacialAxe extends WeaponInterface {
 		this.name = 'Glacial Axe';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cgaxe:618389128311996427>',
-			'<:ugaxe:618389128077377547>',
-			'<:rgaxe:618389128517648392>',
-			'<:egaxe:618389128064794646>',
-			'<:mgaxe:618389128949661716>',
-			'<:lgaxe:618389129817882625>',
-			'<:fgaxe:618389128396013598>',
+			'<:cgaxe:1584600326634471424>',
+			'<:ugaxe:1584601594559729865>',
+			'<:rgaxe:1584601480537833564>',
+			'<:egaxe:1584600416635593036>',
+			'<:mgaxe:1584600703408676884>',
+			'<:lgaxe:1584600614313263125>',
+			'<:fgaxe:1584600508079935619>',
 		];
 		this.pristineEmojis = [
-			'<:pcgaxe:1132239646789750885>',
-			'<:pugaxe:1132239658856751234>',
-			'<:prgaxe:1132239657665560616>',
-			'<:pegaxe:1132239649004335104>',
-			'<:pmgaxe:1132239655207718912>',
-			'<:plgaxe:1132239653743906837>',
-			'<:pfgaxe:1132239650505883718>',
+			'<:pcgaxe:1584600792386769096>',
+			'<:pugaxe:1584601382139207680>',
+			'<:prgaxe:1584601265940471808>',
+			'<:pegaxe:1584600883671597168>',
+			'<:pmgaxe:1584601162152153098>',
+			'<:plgaxe:1584601061405237249>',
+			'<:pfgaxe:1584600974616432781>',
 		];
-		this.defaultEmoji = '<:gaxe:618389128043692043>';
+		this.defaultEmoji = '<:gaxe:1584600576350617643>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.strEmoji +

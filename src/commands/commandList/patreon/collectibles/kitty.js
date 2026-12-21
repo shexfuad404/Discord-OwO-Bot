@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ class Kitty extends Collectible {
 		this.key = 'kitty';
 		this.dataOverride = 'kitty1';
 		this.data2 = 'kitty2';
-		this.emoji = '<:skitty:1056483633784963102>';
+		this.emoji = '<:skitty:1584600003656163378>';
 		this.owners = ['460987842961866762', '777641801212493826'];
 		this.pluralName = 'kitties';
 		this.singleName = 'kitty';
@@ -27,8 +27,8 @@ class Kitty extends Collectible {
 			'\nHermes & Estees pair of troublemakers.';
 		this.displayMsg =
 			'?emoji? **|** ?count? Estee ?pluralName?' +
-			'\n<:hkitty:1056483630790230076> **|** ?count2? Hermes ?pluralName2?' +
-			'\n<:hnekitty:1056483632144990249> **|** ?mergeCount? Hermestee ?mergePluralName?';
+			'\n<:hkitty:1584599564663656601> **|** ?count2? Hermes ?pluralName2?' +
+			'\n<:hnekitty:1584599568190804028> **|** ?mergeCount? Hermestee ?mergePluralName?';
 		this.brokeMsg = ', you do not have any kitties to give! >:c';
 		this.giveMsg = '?emoji? **| ?receiver?**, You have been given one kitty, meow';
 
@@ -38,7 +38,7 @@ class Kitty extends Collectible {
 		this.mergePluralName = 'kitties';
 		this.mergeSingleName = 'kitty';
 		this.mergeNeeded = 1;
-		this.mergeEmoji = '<:hnekitty:1056483632144990249>';
+		this.mergeEmoji = '<:hnekitty:1584599568190804028>';
 		this.mergeMsg =
 			'?mergeEmoji? | ?user?, your Estee and Hermes kitty merged to make an Hermestee kitty!';
 
@@ -70,7 +70,7 @@ class Kitty extends Collectible {
 				p,
 				result,
 				user,
-				this.giveMsg.replaceAll('?emoji?', '<:hkitty:1056483630790230076>')
+				this.giveMsg.replaceAll('?emoji?', '<:hkitty:1584599564663656601>')
 			);
 		}
 		return super.getGiveMsg(p, result, user);

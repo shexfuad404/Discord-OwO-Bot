@@ -1,12 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 const alterUtils = require('../../../utils/alterUtils.js');
 
-const blank = '<:blank:427371936482328596>';
+const blank = '<:blank:1584595081044689029>';
 const emoji = '🙏';
 const curseEmoji = '👻';
 
@@ -102,8 +102,8 @@ function dalu(text, info) {
 		'https://cdn.discordapp.com/attachments/630327294048600094/678523650739273728/foxsnow.gif';
 	const prayGif =
 		'https://cdn.discordapp.com/attachments/630327294048600094/678527424388005898/senkosan.gif';
-	const prayEmoji = '<a:foxxobless:687509034311483450>';
-	const curseEmoji = '<:foxxoeek:687509034726588445>';
+	const prayEmoji = '<a:foxxobless:1584597791357927495>';
+	const curseEmoji = '<:foxxoeek:1584597796605132972>';
 	if (info.command == 'pray') {
 		if (info.user) {
 			text = `${prayEmoji} **| Dalu** prays for **${info.user.username}**! The Fox Gods are in your favor!\n${blank} **|** you now have **${info.luck}**x more luck`;
@@ -186,14 +186,14 @@ function lexx(text, info) {
 }
 
 function sky(text, info) {
-	const flower1 = '<:flower1:832180800543260683>';
-	const flower2 = '<:flower2:832180800330006560>';
-	const sunflower1 = '<:sunflower1:832180800363167775>';
-	const sunflower2 = '<:sunflower2:832180800161316927>';
-	const star = '<a:star:832180800442728539>';
-	const spirit = '<a:spirit:832180799938756629>';
-	const butterfly = '<a:butterfly:832180799989612565>';
-	const potion = '<a:potion:832180800404717608>';
+	const flower1 = '<:flower1_0683:1584597716720418826>';
+	const flower2 = '<:flower2_6560:1584597723510865961>';
+	const sunflower1 = '<:sunflower1_7775:1584598906455728208>';
+	const sunflower2 = '<:sunflower2_6927:1584598909991526530>';
+	const star = '<a:star_8539:1584598875791163485>';
+	const spirit = '<a:spirit:1584598853133406290>';
+	const butterfly = '<a:butterfly_2565:1584597367662051338>';
+	const potion = '<a:potion:1584598630470520963>';
 	if (info.command == 'pray') {
 		if (info.user) {
 			text = `${butterfly} **|** ${flower1} Feeling awfully kind, **${info.author.username}** prays for **${info.user.username}**!\n`;
@@ -226,13 +226,13 @@ function dire(text, info) {
 		title = 'First Guild Master, Mavis, invokes Fairy Law!';
 		if (info.user) {
 			desc =
-				`<a:flame_white:901377312065482752> **| ${info.author.username}**, invokes **Fairy Law** - one of FairyTail's **Three Grand Spells**!\n` +
-				`<a:sparkle:901377312174510130> **| ${info.user.username}** envelops the entire area in light and inflicts massive damage to those who they perceive as foes in their heart...\n` +
-				`<a:luck:901377312493277214> **| ${info.author.username}** has **${info.luck} luck points**!`;
+				`<a:flame_white:1584597690245845023> **| ${info.author.username}**, invokes **Fairy Law** - one of FairyTail's **Three Grand Spells**!\n` +
+				`<a:sparkle_0130:1584598835542630412> **| ${info.user.username}** envelops the entire area in light and inflicts massive damage to those who they perceive as foes in their heart...\n` +
+				`<a:luck:1584598049769128098> **| ${info.author.username}** has **${info.luck} luck points**!`;
 		} else {
 			desc =
-				`<a:flame_white:901377312065482752> **| ${info.author.username}**, invokes **Fairy Law** - one of FairyTail's **Three Grand Spells**!\n` +
-				`<a:luck:901377312493277214> **| ${info.author.username}** has **${info.luck} luck points**!`;
+				`<a:flame_white:1584597690245845023> **| ${info.author.username}**, invokes **Fairy Law** - one of FairyTail's **Three Grand Spells**!\n` +
+				`<a:luck:1584598049769128098> **| ${info.author.username}** has **${info.luck} luck points**!`;
 		}
 	} else {
 		sideImg =
@@ -243,13 +243,13 @@ function dire(text, info) {
 		title = 'The Emperor Spriggan, Zeref, is inflicted with the Contradictory Curse!';
 		if (info.user) {
 			desc =
-				`<a:flame_black:901377311859957781> **| ${info.author.username}**, with the help of Ankhseram, inflicts the **Curse of Contradiction**!\n` +
-				`<a:flame_black2:901377312157736961> **| ${info.user.username}** exudes black miasma killing all life it comes into contact with and will live in despair forever...\n` +
-				`<a:luck:901377312493277214> **| ${info.author.username}** has **${info.luck} luck points**!`;
+				`<a:flame_black:1584597683543212143> **| ${info.author.username}**, with the help of Ankhseram, inflicts the **Curse of Contradiction**!\n` +
+				`<a:flame_black2:1584597686819098774> **| ${info.user.username}** exudes black miasma killing all life it comes into contact with and will live in despair forever...\n` +
+				`<a:luck:1584598049769128098> **| ${info.author.username}** has **${info.luck} luck points**!`;
 		} else {
 			desc =
-				`<a:flame_black:901377311859957781> **| ${info.author.username}**, with the help of Ankhseram, inflicts the **Curse of Contradiction**!\n` +
-				`<a:luck:901377312493277214> **| ${info.author.username}** has **${info.luck} luck points**!`;
+				`<a:flame_black:1584597683543212143> **| ${info.author.username}**, with the help of Ankhseram, inflicts the **Curse of Contradiction**!\n` +
+				`<a:luck:1584598049769128098> **| ${info.author.username}** has **${info.luck} luck points**!`;
 		}
 	}
 	return {
@@ -265,7 +265,7 @@ function dire(text, info) {
 
 function lapiis(text, info) {
 	if (info.command == 'pray') {
-		let desc = text.replace(emoji, '<a:heart:965019226228269086>');
+		let desc = text.replace(emoji, '<a:heart_9086:1584597909926711398>');
 		return {
 			embed: {
 				description: desc,
@@ -276,7 +276,7 @@ function lapiis(text, info) {
 			},
 		};
 	} else {
-		let desc = text.replace(curseEmoji, '<a:cry:993743688687681578>');
+		let desc = text.replace(curseEmoji, '<a:cry:1584597485987307711>');
 		return {
 			embed: {
 				description: desc,
@@ -293,9 +293,9 @@ function estee(text, info) {
 	if (info.command == 'pray') {
 		let desc;
 		if (info.user) {
-			desc = `<a:heart:976025908290924544> **| ${info.author.username}** Enchants a little love spell on **${info.user}**, sleep my love.\n${blank} **|** Angels have blessed you with ${info.luck} sweet dreams!`;
+			desc = `<a:heart_4544:1584597915442217063> **| ${info.author.username}** Enchants a little love spell on **${info.user}**, sleep my love.\n${blank} **|** Angels have blessed you with ${info.luck} sweet dreams!`;
 		} else {
-			desc = `<a:heart:976025908290924544> **| ${info.author.username}** Enchants a little love spell, sleep my love.\n${blank} **|** Angels have blessed you with ${info.luck} sweet dreams!`;
+			desc = `<a:heart_4544:1584597915442217063> **| ${info.author.username}** Enchants a little love spell, sleep my love.\n${blank} **|** Angels have blessed you with ${info.luck} sweet dreams!`;
 		}
 		return {
 			embed: {
@@ -314,9 +314,9 @@ function dadada(text, info) {
 	if (info.command == 'curse') {
 		let desc;
 		if (info.user) {
-			desc = `<a:curse1:993779469766623252> **| ${info.author.username}** puts a curse on **${info.user}**! You should be careful...<a:curse2:993779471230439504>\n<a:curse3:993779472140611655> **|** You have ${info.luck} luck point(s)! <a:curse4:993779473013026906>`;
+			desc = `<a:curse1:1584597493285523616> **| ${info.author.username}** puts a curse on **${info.user}**! You should be careful...<a:curse2:1584597496628256898>\n<a:curse3:1584597502445883444> **|** You have ${info.luck} luck point(s)! <a:curse4:1584597506367692883>`;
 		} else {
-			desc = `<a:curse1:993779469766623252> **| ${info.author.username}** puts a curse! You should be careful...<a:curse2:993779471230439504>\n<a:curse3:993779472140611655> **|** You have ${info.luck} luck point(s)! <a:curse4:993779473013026906>`;
+			desc = `<a:curse1:1584597493285523616> **| ${info.author.username}** puts a curse! You should be careful...<a:curse2:1584597496628256898>\n<a:curse3:1584597502445883444> **|** You have ${info.luck} luck point(s)! <a:curse4:1584597506367692883>`;
 		}
 		return {
 			embed: {

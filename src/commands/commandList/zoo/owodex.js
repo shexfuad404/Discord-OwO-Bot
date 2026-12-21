@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,15 +8,15 @@
 const CommandInterface = require('../../CommandInterface.js');
 
 module.exports = new CommandInterface({
-	alias: ['owodex', 'od', 'dex', 'd'],
+	alias: ['umudex', 'ud', 'dex', 'd'],
 
 	args: '{animal}',
 
-	desc: 'Use the owodex to get information on a pet!',
+	desc: 'Use the umudex to get information on a pet!',
 
-	example: ['owodex dog', 'owodex cat'],
+	example: ['umudex dog', 'umudex cat'],
 
-	related: ['owo zoo'],
+	related: ['umu zoo'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -34,7 +34,7 @@ module.exports = new CommandInterface({
 		let animal = args[0] ? global.validAnimal(args[0]) : undefined;
 
 		if (args.length > 1 || args.length == 0) {
-			p.errorMsg(', the correct command is `owo dex {animal}`!', 3000);
+			p.errorMsg(', the correct command is `umu dex {animal}`!', 3000);
 			return;
 		} else if (!animal) {
 			p.errorMsg(', I could not find that animal in your zoo!', 3000);
@@ -68,12 +68,12 @@ module.exports = new CommandInterface({
 			sac = animal.essence + ' Essence | ' + global.toFancyNum(result[0].saccount) + ' killed';
 		let alias = 'None';
 		if (animal.alt.length > 0) alias = animal.alt.slice(1).join(', ');
-		let phys = `<:hp:531620120410456064> \`${animal.hp}\` <:att:531616155450998794> \`${animal.att}\` <:pr:531616156222488606> \`${animal.pr}\` `;
-		let mag = `<:wp:531620120976687114> \`${animal.wp}\` <:mag:531616156231139338> \`${animal.mag}\` <:mr:531616156226945024> \`${animal.mr}\` `;
+		let phys = `<:hp:1584595805329694720> \`${animal.hp}\` <:att:1584595783834017873> \`${animal.att}\` <:pr:1584595819766743130> \`${animal.pr}\` `;
+		let mag = `<:wp:1584595954449907834> \`${animal.wp}\` <:mag:1584595810841133178> \`${animal.mag}\` <:mr:1584595813924077749> \`${animal.mr}\` `;
 		let rarity = global.toFancyNum(totalAnimals) + ' total caught';
 		let nickname = '';
 		if (result[0].nickname) nickname = '**Nickname:** ' + result[0].nickname + '\n';
-		let desc = "*No description created\nHave a fun/creative description?\nUse 'owo feedback'!*";
+		let desc = "*No description created\nHave a fun/creative description?\nUse 'umu feedback'!*";
 		if (animal.description) {
 			desc = '*' + animal.description.trim() + '*';
 			let ids = desc.match(/\?[0-9]+\?/g);

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -20,7 +20,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Trade an item with a user!',
 
-	example: ['owo trade 10 @user 10000 1'],
+	example: ['umu trade 10 @user 10000 1'],
 
 	related: [],
 

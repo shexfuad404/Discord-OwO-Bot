@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -11,13 +11,13 @@
 const numbers = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
 const request = require('request');
 const filter = new (require('bad-words'))({
-	placeHolder: 'OwO',
+	placeHolder: 'UmU',
 	replaceRegex: /\w+/g,
 });
 const { Profanity, ProfanityOptions } = require('@2toad/profanity');
 const options = new ProfanityOptions();
 options.wholeWord = false;
-options.grawlix = 'OwO';
+options.grawlix = 'UmU';
 const emojis = require('../data/emojis.json');
 const emojiRegex = new RegExp(Object.keys(emojis).join('|'), 'gi');
 const filter2 = new Profanity(options);

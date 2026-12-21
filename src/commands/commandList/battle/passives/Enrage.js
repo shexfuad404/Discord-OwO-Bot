@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,13 +14,13 @@ module.exports = class Enrage extends PassiveInterface {
 		this.name = 'Enrage';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cenrage:621558016927596577>',
-			'<:uenrage:621558017887830017>',
-			'<:renrage:621558018210922527>',
-			'<:eenrage:621558017933967360>',
-			'<:menrage:621558018034761758>',
-			'<:lenrage:621558017996881930>',
-			'<:fenrage:621558017569062933>',
+			'<:cenrage:1584596638440357929>',
+			'<:uenrage:1584597070747275344>',
+			'<:renrage:1584596995845394573>',
+			'<:eenrage:1584596715049066527>',
+			'<:menrage:1584596926815404193>',
+			'<:lenrage:1584596855105523804>',
+			'<:fenrage:1584596783487787118>',
 		];
 		this.statDesc = 'Every 10% of missing health gives +**?%** damage';
 		this.qualityList = [[1, 4]];

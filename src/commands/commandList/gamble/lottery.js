@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,9 +16,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Bet your money in the lottery! The more money you bet, the higher the chance to win!\nThe lottery ends at 12am PST everyday!',
 
-	example: ['owo lottery 1000'],
+	example: ['umu lottery 1000'],
 
-	related: ['owo money'],
+	related: ['umu money'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 

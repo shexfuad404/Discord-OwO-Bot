@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,7 +9,7 @@ const CommandInterface = require('../../CommandInterface.js');
 
 const config = require('./../../../data/config.json');
 const embed = {
-	content: 'This is an automated message. All responses should go to <@184587051943985152>.',
+	content: 'This is an automated message. All responses should go to <@294614958329561088>.',
 	embed: {
 		color: config.embed_color,
 		timestamp: new Date(),
@@ -39,7 +39,7 @@ embed.embed.description +=
 embed.embed.description += ' - Once the pet is created, there is no refund.\n';
 embed.embed.description += '\nIf you have any questions, please feel free to ask!\n';
 embed.embed.description +=
-	'\n⚠️**__DO NOT REPLY TO THIS DM. ALL MESSAGES SHOULD GO TO <@184587051943985152>__**⚠️';
+	'\n⚠️**__DO NOT REPLY TO THIS DM. ALL MESSAGES SHOULD GO TO <@294614958329561088>__**⚠️';
 
 const embedString = JSON.stringify(embed);
 

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -62,7 +62,7 @@ async function addPerk(p, id) {
 	// Send msgs
 	const user = await p.sender.msgUser(
 		id,
-		`${emoji} **|** You received the ability to customize a bunch of commands!\n${p.config.emoji.blank} **|** You can customize it in our website: https://owobot.com/user/customize`
+		`${emoji} **|** You received the ability to customize a bunch of commands!\n${p.config.emoji.blank} **|** You can customize it in our website: https://umu bot.com/user/customize`
 	);
 
 	if (user && !user.dmError) return { user };

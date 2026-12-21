@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,51 +12,51 @@ const data = 'zodiac';
 const keys = {
 	aquarius: {
 		name: 'aquarius',
-		emoji: '<:aquarius:798036174064975923>',
+		emoji: '<:aquarius:1584599159267401828>',
 	},
 	pisces: {
 		name: 'pisces',
-		emoji: '<:pisces:798036174345207839>',
+		emoji: '<:pisces:1584599841479332041>',
 	},
 	aries: {
 		name: 'aries',
-		emoji: '<:aries:798036174236549131>',
+		emoji: '<:aries:1584599162975162478>',
 	},
 	taurus: {
 		name: 'taurus',
-		emoji: '<:taurus:798036174874607617>',
+		emoji: '<:taurus:1584600099013660826>',
 	},
 	gemini: {
 		name: 'gemini',
-		emoji: '<:gemini:798036174643527680>',
+		emoji: '<:gemini:1584599512553361560>',
 	},
 	cancer: {
 		name: 'cancer',
-		emoji: '<:cancer:798036274493259817>',
+		emoji: '<:cancer:1584599248937422880>',
 	},
 	leo: {
 		name: 'leo',
-		emoji: '<:leo:798036174890860554>',
+		emoji: '<:leo:1584599648360865822>',
 	},
 	virgo: {
 		name: 'virgo',
-		emoji: '<:virgo:798036274359304263>',
+		emoji: '<:virgo:1584600171059224629>',
 	},
 	libra: {
 		name: 'libra',
-		emoji: '<:libra:798036175007776838>',
+		emoji: '<:libra:1584599651691266069>',
 	},
 	scorpio: {
 		name: 'scorpio',
-		emoji: '<:scorpio:798036174731083786>',
+		emoji: '<:scorpio:1584599983741476894>',
 	},
 	sagittarius: {
 		name: 'sagittarius',
-		emoji: '<:sagittarius:798036174006124606>',
+		emoji: '<:sagittarius:1584599960417210368>',
 	},
 	capricorn: {
 		name: 'capricorn',
-		emoji: '<:capricorn:798036174417297468>',
+		emoji: '<:capricorn:1584599256143241229>',
 	},
 };
 const dataNames = [];
@@ -71,7 +71,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Give a zodiac key to someone! You can only gain one if you receive it! There are 12 in total to collect: Aquarius, Pisces, Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius and Capricorn. This command was created by ?707939636835516457?',
 
-	example: ['owo zodiackey scorpio @Direwolf'],
+	example: ['umu zodiackey scorpio @Direwolf'],
 
 	related: [],
 

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -11,9 +11,9 @@ exports.alter = function (id, text) {
 };
 
 function geist(text) {
-	text = text.replace('<:tail:436677926398853120>', '<a:dtail:521261895395573760>');
-	text = text.replace('<:head:436677933977960478>', '<a:dhead:521261895643299850>');
-	text = text.replace('<a:coinflip:436677458339823636>', '<a:dcoin:521266344683896842>');
+	text = text.replace('<:tail:1584596472303718401>', '<a:dtail:1584597556640616580>');
+	text = text.replace('<:head:1584596457078390900>', '<a:dhead:1584597527364108339>');
+	text = text.replace('<a:coinflip:1584596441442160721>', '<a:dcoin:1584597517251645620>');
 	text = text.replace('The coin spins...', 'He flips the fabled coin...');
 	text = text.replace('you', 'he');
 	var embed = {

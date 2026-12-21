@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,13 +14,13 @@ module.exports = class Sprout extends PassiveInterface {
 		this.name = 'Sprout';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csprout:621558018492071936>',
-			'<:usprout:621558018643066910>',
-			'<:rsprout:621558018496004097>',
-			'<:esprout:621558018378825729>',
-			'<:msprout:621558018626289664>',
-			'<:lsprout:621558018546335754>',
-			'<:fsprout:621558018424832022>',
+			'<:csprout:1584596689598025881>',
+			'<:usprout:1584597121972310186>',
+			'<:rsprout:1584597044088143873>',
+			'<:esprout:1584596757927567510>',
+			'<:msprout:1584596969161228361>',
+			'<:lsprout:1584596899053179074>',
+			'<:fsprout:1584596827561402488>',
 		];
 		this.statDesc = 'Increase all incoming healing by **?%**';
 		this.qualityList = [[20, 40]];

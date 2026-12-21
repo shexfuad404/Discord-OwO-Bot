@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -19,72 +19,72 @@ const data = 'gemstones';
 
 const birthstones = {
 	garnet: {
-		emoji: '<:garnet:1288024404328058920>',
+		emoji: '<:garnet:1584599498200449126>',
 		name: 'Garnet',
 		text: 'You have been given  love, friendship and loyalty.',
 	},
 	amethyst: {
-		emoji: '<:amethyst:1288024398745567303>',
+		emoji: '<:amethyst:1584599149196746943>',
 		name: 'Amethyst',
 		text: 'You have been given peace, serenity and royalty.',
 	},
 	aquamarine: {
-		emoji: '<:aquamarine:1288024517175808000>',
+		emoji: '<:aquamarine:1584599155907764265>',
 		name: 'Aquamarine',
 		text: 'You have been given youth, honesty and truth.',
 	},
 	diamond: {
-		emoji: '<:diamond:1288024409185062922>',
+		emoji: '<:diamond:1584599423177068545>',
 		name: 'Diamond',
 		text: 'You have been given Stone of commitment, endless and promise.',
 	},
 	emerald: {
-		emoji: '<:emerald:1288024403137007670>',
+		emoji: '<:emerald:1584599468819349614>',
 		name: 'Emerald',
 		text: 'You have been given Signifies elegance, prosperity and health.',
 	},
 	pearl: {
-		emoji: '<:pearl:1288024396900077578>',
+		emoji: '<:pearl_7578:1584599799326580987>',
 		name: 'Pearl',
 		text: 'You have been given Stone of purity, beauty and growth.',
 	},
 	ruby: {
-		emoji: '<:ruby:1288024412855078952>',
+		emoji: '<:ruby:1584599942343819274>',
 		name: 'Ruby',
 		text: 'You have been given Stone of harmony, passion and power.',
 	},
 	peridot: {
-		emoji: '<:peridot:1288024518371311769>',
+		emoji: '<:peridot:1584599808268570856>',
 		name: 'Peridot',
 		text: 'You have been given Stone of protection, repels nighttime evil spirits.',
 	},
 	sapphire: {
-		emoji: '<:sapphire:1288024401677389856>',
+		emoji: '<:sapphire:1584599970965885099>',
 		name: 'Sapphire',
 		text: 'You have been given wisdom, nobility and royalty.',
 	},
 	opal: {
-		emoji: '<:opal:1288024395394060288>',
+		emoji: '<:opal:1584599779474931722>',
 		name: 'Opal',
 		text: 'You have been given Stone of healing, energy and hope.',
 	},
 	citrine: {
-		emoji: '<:citrine:1288024519944048702>',
+		emoji: '<:citrine:1584599311595995238>',
 		name: 'Citrine',
 		text: 'You have been given Stone of inspiration, strength and success.',
 	},
 	topaz: {
-		emoji: '<:topaz:1288024405624094804>',
+		emoji: '<:topaz:1584600129166385382>',
 		name: 'Topaz',
 		text: 'You have been given Stone of clarity, wealth and good fortune.',
 	},
 	moonstone: {
-		emoji: '<:moonstone:1288024400171503628>',
+		emoji: '<:moonstone:1584599745408540792>',
 		name: 'Moonstone',
 		text: 'You have been given Stone of night, divinity and calmness.',
 	},
 	sunstone: {
-		emoji: '<:sunstone:1288024393573990401>',
+		emoji: '<:sunstone:1584600091786747996>',
 		name: 'Sunstone',
 		text: 'You have been given Stone of day, blessing and brightness.',
 	},
@@ -178,7 +178,7 @@ async function display() {
 		msg = 'You do not have any birthstones.';
 	}
 	const header =
-		'<a:dot1:1288035451617415250> <a:heart:1288035454138191893> <a:arrow1:1288035456994508822> 𝔹𝕚𝕣𝕥𝕙𝕤𝕥𝕠𝕟𝕖𝕤 <a:arrow2:1288035459288666183> <a:heart:1288035454138191893> <a:dot1:1288035451617415250>\n<:dash:1288035452405944322> <a:dot2:1288035455761121300> <:arrow3:1288035458235895828> <a:dot2:1288035455761121300> <:arrow4:1288035450446942281> <a:dot2:1288035455761121300> <:dash:1288035452405944322> <a:dot2:1288035455761121300> <:arrow3:1288035458235895828> <a:dot2:1288035455761121300> <:arrow4:1288035450446942281> <:dash:1288035452405944322>\n';
+		'<a:dot1:1584599438440140951> <a:heart_1893:1584599553863192606> <a:arrow1:1584599167827706007> 𝔹𝕚𝕣𝕥𝕙𝕤𝕥𝕠𝕟𝕖𝕤 <a:arrow2:1584599171439136980> <a:heart_1893:1584599553863192606> <a:dot1:1584599438440140951>\n<:dash_4322:1584599380827308195> <a:dot2:1584599441527017608> <:arrow3:1584599175721648289> <a:dot2:1584599441527017608> <:arrow4:1584599181576638554> <a:dot2:1584599441527017608> <:dash_4322:1584599380827308195> <a:dot2:1584599441527017608> <:arrow3:1584599175721648289> <a:dot2:1584599441527017608> <:arrow4:1584599181576638554> <:dash_4322:1584599380827308195>\n';
 
 	this.send(header + msg);
 }

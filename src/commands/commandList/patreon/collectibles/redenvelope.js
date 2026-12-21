@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class RedEnvelope extends Collectible {
 
 		this.key = 'redenvelope';
 		this.alias = ['hongbao', 'angpow'];
-		this.emoji = '<a:red_envelope:1080076847053820014>';
+		this.emoji = '<a:red_envelope:1584599897007718441>';
 		this.owners = ['605994815317999635'];
 		this.fullControl = true;
 		this.ownerOnly = true;
@@ -27,7 +27,7 @@ class RedEnvelope extends Collectible {
 
 		this.hasMerge = true;
 		this.mergeNeeded = 8;
-		this.mergeEmoji = '<:gold:1080076845124427806>';
+		this.mergeEmoji = '<:gold:1584599535425167391>';
 		this.mergeMsg =
 			'?giveMsg?\n?mergeEmoji? **|** Your eight red envelopes combined and turned into a Gold!';
 

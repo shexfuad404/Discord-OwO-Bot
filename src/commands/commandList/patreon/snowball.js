@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const snowballEmoji = '<:snowball:945177831900581959>';
+const snowballEmoji = '<:snowball:1584600022719139911>';
 const snowmanEmoji = '☃️';
 const owner = '611567320552439808';
 

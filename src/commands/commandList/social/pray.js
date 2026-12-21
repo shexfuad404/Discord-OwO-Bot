@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -33,7 +33,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Pray or curse yourself or other users!!',
 
-	example: ['owo pray', 'owo pray @scuttler'],
+	example: ['umu pray', 'umu pray @scuttler'],
 
 	related: [],
 
@@ -132,7 +132,7 @@ module.exports = new CommandInterface({
 
 		result = await p.query(sql);
 		text +=
-			'\n**<:blank:427371936482328596> |** You have **' + result[1][0].lcount + '** luck point(s)!';
+			'\n**<:blank:1584595081044689029> |** You have **' + result[1][0].lcount + '** luck point(s)!';
 		const alterText = await alterPray.alter(p, text, {
 			command: p.command,
 			author: p.msg.author,

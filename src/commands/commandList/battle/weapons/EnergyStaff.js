@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class EnergyStaff extends WeaponInterface {
 		this.name = 'Energy Staff';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cestaff:572983469764902912>',
-			'<:uestaff:572984069370019850>',
-			'<:restaff:572984067432382485>',
-			'<:eestaff:572983470360363018>',
-			'<:mestaff:572984069915279380>',
-			'<:lestaff:572984070007423006>',
-			'<:festaff:572984069512757249>',
+			'<:cestaff:1584600315175501884>',
+			'<:uestaff:1584601578483097784>',
+			'<:restaff:1584601469565276272>',
+			'<:eestaff:1584600406011551866>',
+			'<:mestaff:1584600692864196739>',
+			'<:lestaff:1584600603403755690>',
+			'<:festaff:1584600493286490142>',
 		];
 		this.pristineEmojis = [
-			'<:pcestaff:1132227783427375145>',
-			'<:puestaff:1132229453020414002>',
-			'<:prestaff:1132229194617737286>',
-			'<:peestaff:1132228080715444245>',
-			'<:pmestaff:1132229022701604884>',
-			'<:plestaff:1132228553111523328>',
-			'<:pfestaff:1132228352380522657>',
+			'<:pcestaff:1584600781309485117>',
+			'<:puestaff:1584601369598234784>',
+			'<:prestaff:1584601247724478495>',
+			'<:peestaff:1584600871998591098>',
+			'<:pmestaff:1584601146532700210>',
+			'<:plestaff:1584601050302775416>',
+			'<:pfestaff:1584600962968850587>',
 		];
-		this.defaultEmoji = '<:estaff:572983470465220608>';
+		this.defaultEmoji = '<:estaff:1584600463121322156>';
 		this.statDesc =
 			'Sends a wave of energy and deals **?%** of your ' +
 			WeaponInterface.magEmoji +

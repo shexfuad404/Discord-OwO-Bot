@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class GreatSword extends WeaponInterface {
 		this.name = 'Great Sword';
 		this.basicDesc = 'A great sword that can slash a wide range of opponents';
 		this.emojis = [
-			'<:cgreatsword:535279248253124638>',
-			'<:ugreatsword:535279249028808735>',
-			'<:rgreatsword:535279249129472014>',
-			'<:egreatsword:535279248991191081>',
-			'<:mgreatsword:535279249125539858>',
-			'<:lgreatsword:535279249058168852>',
-			'<:fgreatsword:535279248923951116>',
+			'<:cgreatsword:1584600330816069682>',
+			'<:ugreatsword:1584601598355837019>',
+			'<:rgreatsword:1584601485248045120>',
+			'<:egreatsword:1584600420083441795>',
+			'<:mgreatsword:1584600709771296958>',
+			'<:lgreatsword:1584600619723788308>',
+			'<:fgreatsword:1584600512400199720>',
 		];
 		this.pristineEmojis = [
-			'<:pcsword:1132227960473145446>',
-			'<:pusword:1132229537455935588>',
-			'<:prsword:1132229392681148446>',
-			'<:pesword:1132228233467801620>',
-			'<:pmsword:1132229134223945768>',
-			'<:plsword:1132228942321954837>',
-			'<:pfsword:1132228541484900393>',
+			'<:pcsword:1584600836833804312>',
+			'<:pusword:1584601435574640752>',
+			'<:prsword:1584601318675189902>',
+			'<:pesword:1584600933092818975>',
+			'<:pmsword:1584601219794473043>',
+			'<:plsword:1584601106145607781>',
+			'<:pfsword:1584601018300366970>',
 		];
-		this.defaultEmoji = '<:greatsword:538196865129250817>';
+		this.defaultEmoji = '<:greatsword:1584600579940946031>';
 		this.statDesc = 'Deals **?%** of your ' + WeaponInterface.strEmoji + 'STR to all opponents';
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class HealthPoint extends PassiveInterface {
 		this.name = 'Health Point';
 		this.basicDesc = 'Increases your Health Points';
 		this.emojis = [
-			'<:chp:535290421467807755>',
-			'<:uhp:535290422721904640>',
-			'<:rhp:535290422709321748>',
-			'<:ehp:535290421740568577>',
-			'<:mhp:535290421769928716>',
-			'<:lhp:535290422147153930>',
-			'<:fhp:535290422306799616>',
+			'<:chp:1584596644383563836>',
+			'<:uhp:1584597076657049650>',
+			'<:rhp:1584597001452912652>',
+			'<:ehp:1584596720820555967>',
+			'<:mhp:1584596932880240731>',
+			'<:lhp:1584596860805320794>',
+			'<:fhp:1584596790655844412>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.hpEmoji}HP by **?%**`;
 		this.qualityList = [[5, 20]];

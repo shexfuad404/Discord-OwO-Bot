@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -26,7 +26,7 @@ module.exports = new CommandInterface({
 
 	example: [],
 
-	related: ['owo zoo', 'owo sell', 'owo lootbox'],
+	related: ['umu zoo', 'umu sell', 'umu lootbox'],
 
 	permissions: ['sendMessages'],
 
@@ -141,12 +141,13 @@ module.exports = new CommandInterface({
 				animalEmojis: animal.animalText,
 				animals: animal.animals,
 			});
-			//text += "\n⚠ **|** `battle` and `hunt` cooldowns have increased to prevent rateLimits issues.\n<:blank:427371936482328596> **|** They will revert back to `15s` in the future.";
+			//text += "\n⚠ **|** `battle` and `hunt` cooldowns have increased to prevent rateLimits issues.\n<:blank:1584595081044689029> **|** They will revert back to `15s` in the future.";
 
 			await p.query(sql);
 			p.logger.decr('cowoncy', -5, { type: 'hunt' }, p.msg);
 			for (let i in animal.animals) {
 				let tempAnimal = p.global.validAnimal(animal.animals[i].value);
+				if (!tempAnimal) continue;
 				p.logger.incr(
 					'animal',
 					tempAnimal.count,
@@ -228,7 +229,7 @@ function getLootbox(p, query, lbReset) {
 		return {
 			sql: sql,
 			text:
-				'\n**<:box:427352600476647425> |** You found a **lootbox**! `[' +
+				'\n**<:box_7425:1584596420521107466> |** You found a **lootbox**! `[' +
 				count +
 				'/3] RESETS IN: ' +
 				lbReset.hours +
@@ -310,7 +311,7 @@ function getText(p, animals, gems, animalCount) {
 	let text =
 		'**🌱 | ' +
 		p.getName() +
-		'** spent 5 <:cowoncy:416043450337853441> and caught a ' +
+		'** spent 5 <:cowoncy_3441:1584596423515709624> and caught a ' +
 		animals[0].text +
 		' ' +
 		global.unicodeAnimal(animals[0].value) +
@@ -342,7 +343,7 @@ function getText(p, animals, gems, animalCount) {
 			if (remaining < 0) remaining = 0;
 			gemText += gems[i].emoji + '`[' + remaining + '/' + gems[i].length + ']` ';
 		}
-		text += gemText + ' !\n**<:blank:427371936482328596> |** You found: ';
+		text += gemText + ' !\n**<:blank:1584595081044689029> |** You found: ';
 		animalText = '';
 		for (let i = 0; i < animals.length; i++) {
 			for (let j = 0; j < animals[i].count; j++) {

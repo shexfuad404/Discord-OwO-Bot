@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -11,63 +11,63 @@ const owners = ['692146302284202134', '412812867348463636'];
 const data = 'planet';
 const planets = [
 	{
-		emoji: '<:uranus:1031470784566272051>',
+		emoji: '<:uranus:1584600160158220348>',
 		name: 'Uranus',
 		data: 'uranus',
 	},
 	{
-		emoji: '<:venus:1031470785543536731>',
+		emoji: '<:venus:1584600163509342399>',
 		name: 'Venus',
 		data: 'venus',
 	},
 	{
-		emoji: '<a:saturn:1031470772927090758>',
+		emoji: '<a:saturn_0758:1584599974174396617>',
 		name: 'Saturn',
 		data: 'saturn',
 	},
 	{
-		emoji: '<a:jupiter:1031470773883375636>',
+		emoji: '<a:jupiter:1584599599971303424>',
 		name: 'Jupiter',
 		data: 'jupiter',
 	},
 	{
-		emoji: '<a:earth:1031470775372369961>',
+		emoji: '<a:earth:1584599450356154388>',
 		name: 'Earth',
 		data: 'earth',
 	},
 	{
-		emoji: '<a:neptune:1031470769907191838>',
+		emoji: '<a:neptune:1584599756758585406>',
 		name: 'Neptune',
 		data: 'neptune',
 	},
 	{
-		emoji: '<:mercury:1031470770922192896>',
+		emoji: '<:mercury:1584599713930289303>',
 		name: 'Mercury',
 		data: 'mercury',
 	},
 	{
-		emoji: '<:mars:1031470771924647946>',
+		emoji: '<:mars:1584599706854760518>',
 		name: 'Mars',
 		data: 'mars',
 	},
 	{
-		emoji: '<:p2203:1031470783391858719>',
+		emoji: '<:p2203:1584599784621350992>',
 		name: 'P-2203',
 		data: 'p',
 	},
 ];
 const garbages = [
 	{
-		emoji: '<a:star:1031470786227208223>',
+		emoji: '<a:star_8223:1584600050569584700>',
 		name: 'vinii star',
 		data: 'star',
-		text: 'nothing...! so, you can have this vinii star <a:star:1031470786227208223> instead!',
+		text: 'nothing...! so, you can have this vinii star <a:star_8223:1584600050569584700> instead!',
 	},
 	{
-		emoji: '<:rock:1031470776404148224>',
+		emoji: '<:rock:1584599915701469194>',
 		name: 'space rock',
 		data: 'rock',
-		text: '<:rock:1031470776404148224> a space rock!',
+		text: '<:rock:1584599915701469194> a space rock!',
 	},
 ];
 
@@ -123,9 +123,9 @@ module.exports = new CommandInterface({
 async function display(p) {
 	let items = await p.redis.hget('data_' + p.msg.author.id, data);
 	items = JSON.parse(items) || {};
-	let text = `<:title1:1031470768820863076> <:title2:1031470777704402954> <:title3:1031470787712008192> **${p.getName()} galaxy!** <:title3:1031470787712008192> <:title2:1031470777704402954> <:title1:1031470768820863076>\n`;
+	let text = `<:title1:1584600113571962930> <:title2:1584600116906557613> <:title3:1584600120513794179> **${p.getName()} galaxy!** <:title3:1584600120513794179> <:title2:1584600116906557613> <:title1:1584600113571962930>\n`;
 	text +=
-		'<:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366><:bar:1031470778941710366>\n';
+		'<:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741><:bar:1584599186836295741>\n';
 	let biggest = 1;
 	for (let i in items) {
 		if (items[i] > biggest) biggest = items[i];
@@ -133,7 +133,7 @@ async function display(p) {
 	const digits = Math.trunc(Math.log10(biggest) + 1);
 	for (let i = 0; i < planets.length + garbages.length; i++) {
 		let count = 0;
-		let emoji = '<:question:1031474770035871784>';
+		let emoji = '<:question_1784:1584599880905662570>';
 		if (i < planets.length) {
 			if (items[planets[i].data]) {
 				emoji = planets[i].emoji;
@@ -162,13 +162,13 @@ async function give(p, user) {
 	}
 	if (Math.random() < 0.3) {
 		const planet = planets[Math.floor(planets.length * Math.random())];
-		text = `<a:ufo1:1031470781022089216> **|** **${user.username}**! you have received something from exploring space..\n<a:box:1031470781949022238> **|** and it is.. `;
+		text = `<a:ufo1:1584600146644181112> **|** **${user.username}**! you have received something from exploring space..\n<a:box_2238:1584599218620731524> **|** and it is.. `;
 		text += `${planet.emoji} **${planet.name}**`;
 		if (!items[planet.data]) items[planet.data] = 0;
 		items[planet.data]++;
 	} else {
 		const garbage = garbages[Math.floor(garbages.length * Math.random())];
-		text = `<a:ufo2:1031470779717668885> **| ${user.username}**! you have received something from exploring space..\n<a:box:1031470781949022238> **|** you found: `;
+		text = `<a:ufo2:1584600150418915470> **| ${user.username}**! you have received something from exploring space..\n<a:box_2238:1584599218620731524> **|** you found: `;
 		text += garbage.text;
 		if (!items[garbage.data]) items[garbage.data] = 0;
 		items[garbage.data]++;

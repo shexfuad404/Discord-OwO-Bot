@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -31,7 +31,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Roll a N-sided die! This command was created by Gut Funk!',
 
-	example: ['owo roll', 'owo roll 20'],
+	example: ['umu roll', 'umu roll 20'],
 
 	related: [],
 
@@ -50,7 +50,7 @@ module.exports = new CommandInterface({
 
 		let result = Math.ceil(sides * Math.random());
 		result =
-			'**<:blank:427371936482328596> |**  ' +
+			'**<:blank:1584595081044689029> |**  ' +
 			message[Math.trunc(Math.random() * message.length)] +
 			" It's a **" +
 			result +

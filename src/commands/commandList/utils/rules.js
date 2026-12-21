@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,7 +9,11 @@ const CommandInterface = require('../../CommandInterface.js');
 const mysql = require('../../../botHandlers/mysqlHandler.js');
 
 const description =
-	'•  Any actions performed to gain an unfair advantage over other users are explicitly against the rules. This includes but not limited to:\n├> Using macros/scripts for any commands\n└> Using multiple accounts for any reason\n\n•  Do **not** use any exploits and report any found in the bot\n\n•  You can **not** sell/trade cowoncy or any bot goods for anything outside of the bot\n\n•  If you have any questions come ask us in our [server](https://discord.gg/owobot)!\n\n[Privacy Policy](https://owobot.com/privacy-policy)   **-**   [Terms of Service](https://owobot.com/terms-of-service)';
+	'• Any actions performed to gain an unfair advantage over other users are against the rules:\n' +
+	'  ↳ Using macros or automation scripts for any commands\n' +
+	'  ↳ Using multiple accounts to farm or transfer items\n\n' +
+	'• Do **not** abuse exploits — report any bugs you discover.\n\n' +
+	'• You may **not** sell or trade cowoncy or bot items for anything outside of UmU Bot.';
 const agreeEmoji = '👍';
 const warningEmoji = '⚠️';
 
@@ -21,11 +25,11 @@ module.exports = new CommandInterface({
 
 	args: '',
 
-	desc: 'Display the rules for owo bot!',
+	desc: 'Display the rules for UmU Bot!',
 
 	example: [],
 
-	related: ['owo help'],
+	related: ['umu help'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles', 'addReactions'],
 
@@ -36,40 +40,39 @@ module.exports = new CommandInterface({
 	six: 500,
 
 	execute: async function (p) {
-		/* Query for agree/disagree votes */
 		let sql = 'SELECT rules.* FROM rules INNER JOIN user ON user.uid = rules.uid WHERE id = ?;';
 		let result = await p.query(sql, [BigInt(p.msg.author.id)]).catch(console.error);
 
-		/* Parse query result */
 		let voted = false;
-		if (result[0]) voted = true;
+		if (result && result[0]) voted = true;
 
-		/* Construct embed message */
 		let descriptionExtra = '';
 		if (!voted)
 			descriptionExtra =
-				'\n\n*Clicking on the button means you will follow the rules and acknowlege the consequences*';
+				'\n\n*Click the button below to confirm you will follow these rules.*';
 		else if (result[0].opinion == 1)
-			descriptionExtra = "\n\nOwO what's this? You already agreed to these rules! <3";
+			descriptionExtra = '\n\n✅ **UmU!** You have already accepted these rules.';
 		else
-			descriptionExtra = '\n\nUwU you disagreed! You still have to follow these rules though! c:<';
+			descriptionExtra = '\n\nYou previously declined, though you must still follow these rules.';
+
 		let embed = {
-			title: 'Failure to follow these rules will result in a ban and/or account reset!',
+			title: 'Community Rules & Fair Play',
 			description: description + descriptionExtra,
 			color: p.config.embed_color,
 			footer: {
-				text: p.global.toFancyNum(agreeCount) + ' Users agreed',
+				text: `UmU Bot • ${p.global.toFancyNum(agreeCount)} users accepted`,
+				icon_url: p.client.user?.avatarURL || undefined,
 			},
 			author: {
-				name: 'OwO Bot Rules',
-				icon_url: p.client.user.avatarURL,
+				name: 'UmU Bot Rules',
+				icon_url: p.client.user?.avatarURL,
 			},
+			timestamp: new Date().toISOString(),
 		};
 
-		/* Send message and add reactions if necessary */
 		let content;
 		if (!voted) {
-			content = `${warningEmoji} **You must accept these rules to use the bot!**`;
+			content = `${warningEmoji} **You must accept these rules to use UmU Bot!**`;
 		}
 
 		let components = !voted
@@ -79,8 +82,8 @@ module.exports = new CommandInterface({
 						components: [
 							{
 								type: 2,
-								label: 'I accept the OwO Bot Rules',
-								style: 1,
+								label: 'I accept the UmU Bot Rules',
+								style: 3,
 								custom_id: 'accept_rules',
 								emoji: {
 									id: null,
@@ -103,16 +106,14 @@ module.exports = new CommandInterface({
 		collector.on('collect', async (component, user, ack) => {
 			collector.stop('done');
 
-			// Construct sql
 			let sql =
 				'INSERT IGNORE INTO rules (uid,opinion) VALUES ((SELECT uid FROM user WHERE id = ?),1)';
-			embed.footer.text = p.global.toFancyNum(agreeCount + 1) + ' Users agreed';
-			embed.description = description + "\n\nOwO what's this? You agreed to these rules! <3";
+			embed.footer.text = `UmU Bot • ${p.global.toFancyNum(agreeCount + 1)} users accepted`;
+			embed.description = description + '\n\n✅ **UmU!** You accepted the rules. Have fun!';
 			sql = 'INSERT IGNORE INTO user (id,count) VALUES (?,0);' + sql;
 
-			// Query and edit existing message
 			result = await p.query(sql, [BigInt(user.id), BigInt(user.id)]);
-			embed.color = 65280;
+			embed.color = p.config.success_color;
 			components[0].components[0].disabled = true;
 			await ack({ embed, components });
 			p.msg.author.acceptedRules = true;
@@ -120,11 +121,11 @@ module.exports = new CommandInterface({
 
 		collector.on('end', async (reason) => {
 			if (reason != 'done') {
-				embed.color = 6381923;
+				embed.color = p.config.timeout_color;
 				components[0].components[0].disabled = true;
 				try {
 					await message.edit({
-						content: `${warningEmoji} **You must accept these rules to use the bot!**\nThis message is now inactive.`,
+						content: `${warningEmoji} **You must accept these rules to use UmU Bot!**\nThis prompt has expired.`,
 						embed: embed,
 						components,
 					});

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -143,7 +143,7 @@ exports.getReward = async function (id, uid, con, rewardType, rewardId, rewardCo
 				nextLine: `${bee.bee.emoji} **|** "*${bee.bee.text}*"${
 					bee.count > 1
 						? ''
-						: `\n${config.emoji.blank} **|** Type \`owo beehive\` to view your bees!`
+						: `\n${config.emoji.blank} **|** Type \`umu beehive\` to view your bees!`
 				}`,
 			};
 		case 'cookie':

@@ -1,60 +1,62 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
 const CommandInterface = require('../../CommandInterface.js');
-
 const battleHelpUtil = require('../battle/util/battleHelpUtil.js');
+const canvasEngine = require('../../../utils/canvasEngine.js');
 const emotes = require('../../../data/emotes.json');
+
 let sEmotes = [];
 for (let key in emotes.sEmote) sEmotes.push(key);
-sEmotes = '`' + sEmotes.join('`  `') + '`';
+sEmotes = '`' + sEmotes.join('` `') + '`';
+
 let uEmotes = [];
 for (let key in emotes.uEmote) uEmotes.push(key);
 uEmotes.pop();
 uEmotes.pop();
-uEmotes = '`' + uEmotes.join('`  `') + '`';
+uEmotes = '`' + uEmotes.join('` `') + '`';
 
 module.exports = new CommandInterface({
-	alias: ['help'],
+	alias: ['help', 'commands', 'cmds'],
 
 	args: '{command}',
 
-	desc: 'This displays the commands or more info on a specific command',
+	desc: 'Display the UmU Bot command center with a visual guide, or inspect a specific command.',
 
-	example: ['owo help cowoncy', 'owo help'],
+	example: ['umu help', 'umu help miner', 'umu help addcash'],
 
-	permissions: ['sendMessages', 'embedLinks'],
+	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 
 	group: ['utility'],
 
-	related: [],
+	related: ['umu stats', 'umu invite'],
 
 	appCommands: [
 		{
-			'name': 'help',
-			'type': 1,
-			'description': 'OwO, do you need some help~?',
-			'integration_types': [0, 1],
-			'contexts': [0, 1, 2],
+			name: 'help',
+			type: 1,
+			description: 'UmU, do you need some help~?',
+			integration_types: [0, 1],
+			contexts: [0, 1, 2],
 		},
 	],
 
-	cooldown: 1000,
+	cooldown: 1500,
 	half: 100,
 	six: 500,
 
 	execute: async function (p) {
-		if (p.args == 0) display(p);
-		else {
-			let command = p.aliasToCommand[p.args[0]];
+		if (!p.args || p.args.length === 0) {
+			await display(p);
+		} else {
+			const query = String(p.args[0]).toLowerCase();
+			const command = p.aliasToCommand[query];
 			switch (command) {
 				case 'battle':
-					await battleHelpUtil.help(p, 0);
-					break;
 				case 'team':
 					await battleHelpUtil.help(p, 0);
 					break;
@@ -71,105 +73,140 @@ module.exports = new CommandInterface({
 					await battleHelpUtil.help(p, 6);
 					break;
 				default:
-					describe(p, p.send, p.args[0], p.commands[command]);
+					await describe(p, p.send, query, p.commands[command]);
 			}
 		}
 	},
 });
 
-function display(p) {
-	let embed = {
+async function display(p) {
+	const prefix = p.config.prefix || 'umu';
+	const isOwner = String(p.msg.author.id) === String(p.config.owner || '');
+	const totalCommands = Object.keys(p.commands || {}).length;
+
+	const bannerBuffer = canvasEngine.generateHelpBanner({
+		prefix,
+		accent: '#6366f1',
+		accent2: '#22d3ee',
+		totalCommands: `${totalCommands}`,
+	});
+
+	const fields = [
+		{
+			name: '💰 Economy & Shop',
+			value: '`cash` `cowoncy` `give` `daily` `vote` `quest` `checklist` `shop` `buy`',
+			inline: false,
+		},
+		{
+			name: '🎲 Gambling & Games',
+			value: '`miner` `box` `slots` `coinflip` `blackjack` `lottery`',
+			inline: false,
+		},
+		{
+			name: '🐾 Animals & Battle',
+			value:
+				'`hunt` `zoo` `umudex` `sell` `sacrifice` `battle` `team` `weapon` `crate` `lootbox` `inv` `equip` `autohunt` `rename` `dismantle`',
+			inline: false,
+		},
+		{
+			name: '✨ Social & Profile',
+			value:
+				'`profile` `level` `marry` `cookie` `ship` `pray` `curse` `wallpaper` `umuify` `avatar` `emoji`',
+			inline: false,
+		},
+		{
+			name: '😂 Fun & Memes',
+			value:
+				'`8b` `define` `gif` `pic` `translate` `roll` `choose` `bell` `drake` `slapcar` `isthisa` `spongebobchicken` `distractedbf` `communismcat` `eject` `emergencymeeting` `headpat` `tradeoffer` `waddle`',
+			inline: false,
+		},
+		{
+			name: '🎭 Emotes & Actions',
+			value: `${sEmotes}\n${uEmotes} \`bully\``,
+			inline: false,
+		},
+		{
+			name: '🔧 Utility & Rankings',
+			value:
+				'`top` `my` `ping` `stats` `prefix` `rules` `invite` `link` `disable` `censor` `color` `math` `shards` `announcement` `suggest`',
+			inline: false,
+		},
+	];
+
+	if (isOwner) {
+		fields.push({
+			name: '👑 Owner Commands',
+			value:
+				'`addcash` `setcash` `ban` `lift` `bancommand` `liftcommand` `pausebot` `echo` `resetcowoncy` `resetumu` `deleteuser` `giveall` `eval`',
+			inline: false,
+		});
+	}
+
+	const embed = {
 		description:
-			'Here is the list of commands!\nFor more info on a specific command, use `owo help {command}`\nNeed more help? Come join our [guild](' +
-			p.config.guildlink +
-			')',
+			`Welcome to **UmU Bot**! Prefix is **\`${prefix}\`** (both \`UmU\` and \`umu\` work).\n` +
+			`Use **\`${prefix} help <command>\`** for examples & details • [Invite Bot](${p.config.invitelink})`,
 		color: p.config.embed_color,
-		author: { name: 'Command List', icon_url: p.msg.author.avatarURL },
-		fields: [
-			{ name: '🎖 Rankings', value: '`top`  `my`' },
-			{
-				name: '💰 Economy',
-				value: '`cowoncy`  `give`  `daily`  `vote`  `quest`  `checklist`  `shop`  `buy`',
-			},
-			{
-				name: '🌱 Animals',
-				value:
-					'`zoo`  `hunt`  `sell`  `sacrifice`  `battle`  `inv`  `equip`  `autohunt`  `owodex`  `lootbox`  `crate`  `battlesetting`  `team`  `weapon`  `rename` `dismantle`',
-			},
-			{
-				name: '🎲 Gambling',
-				value: '`slots`  `coinflip`  `lottery`  `blackjack`',
-			},
-			{
-				name: '🎱 Fun',
-				value: '`8b`  `define`  `gif`  `pic`  `translate`  `roll`  `choose`  `bell`',
-			},
-			{
-				name: '🎭 Social',
-				value:
-					'`cookie` `ship`  `pray`  `curse`  `marry`  `emoji`  `profile`  `level`  `wallpaper`  `owoify`  `avatar`',
-			},
-			{
-				name: '😂 Meme Generation',
-				value:
-					'`spongebobchicken`  `slapcar`  `isthisa`  `drake`  `distractedbf`  `communismcat`  `eject`  `emergencymeeting`  `headpat`  `tradeoffer`  `waddle`',
-			},
-			{ name: '🙂 Emotes', value: sEmotes },
-			{ name: '🤗 Actions', value: uEmotes + '  `bully`' },
-			{
-				name: '🔧 Utility',
-				value:
-					'`ping`  `stats`  `link`  `guildlink`  `disable`  `censor`  `patreon`  `announcement`  `rules`  `suggest`  `shards`  `math`  `color`  `prefix`',
-			},
-		],
+		image: { url: 'attachment://help.png' },
+		fields,
+		footer: {
+			text: `UmU Bot • ${totalCommands} commands loaded`,
+			icon_url: p.client.user?.avatarURL || undefined,
+		},
+		timestamp: new Date().toISOString(),
 	};
 
-	p.send({ embed });
+	await p.send({ embeds: [embed] }, null, { file: bannerBuffer, name: 'help.png' });
 }
 
 async function describe(p, send, commandName, command) {
-	if (command == undefined) {
-		send('**🚫 |** Could not find that command :c');
-		return;
+	if (!command) {
+		return send(`**🚫 |** Could not find command \`${commandName}\` :c`);
 	}
-	let desc = '\n# Description\n' + command.desc;
-	let example = '';
-	let related = '';
-	let alias = '';
-	let title = '< owo ' + commandName + ' ';
-	if (command.args != '') title += command.args + ' >';
-	else title += '>';
-	if (command.alias[1] != undefined) {
-		alias = '\n# Aliases\n';
-		for (let i = 0; i < command.alias.length; i++) alias += command.alias[i] + ' , ';
-		alias = alias.substr(0, alias.length - 3);
-	}
-	if (command.example[0] != undefined) {
-		example = '\n# Example Command(s)\n';
-		for (let i = 0; i < command.example.length; i++) example += command.example[i] + ' , ';
-		example = example.substr(0, example.length - 3);
-	}
-	if (command.related[0] != undefined) {
-		related = '\n# Related Command(s)\n';
-		for (let i = 0; i < command.related.length; i++) related += command.related[i] + ' , ';
-		related = related.substr(0, related.length - 3);
-	}
-
-	let ids = desc.match(/\?[0-9]+\?/g);
+	const prefix = p.config.prefix || 'umu';
+	let desc = command.desc || 'No description available.';
+	const ids = desc.match(/\?[0-9]+\?/g);
 	for (let i in ids) {
-		let descID = ids[i].match(/[0-9]+/);
-		let tempUser = await p.fetch.getUser(descID[0]);
+		const descID = ids[i].match(/[0-9]+/);
+		const tempUser = await p.fetch.getUser(descID[0]);
 		desc = desc.replace('?' + descID + '?', tempUser ? tempUser.username : 'A User');
 	}
 
-	let text =
-		'```md\n' +
-		title +
-		'``````md' +
-		alias +
-		desc +
-		example +
-		related +
-		'``````md\n> Remove brackets when typing commands\n> [] = optional arguments\n> {} = optional user input```';
-	send(text);
+	const usage = `\`${prefix} ${commandName}${command.args ? ' ' + command.args : ''}\``;
+	const fields = [{ name: 'Usage', value: usage, inline: false }];
+
+	if (command.alias && command.alias.length > 1) {
+		fields.push({
+			name: 'Aliases',
+			value: command.alias.map((a) => `\`${a}\``).join(' '),
+			inline: true,
+		});
+	}
+	if (command.example && command.example.length > 0) {
+		fields.push({
+			name: 'Examples',
+			value: command.example.map((e) => `\`${e}\``).join('\n'),
+			inline: false,
+		});
+	}
+	if (command.related && command.related.length > 0) {
+		fields.push({
+			name: 'Related',
+			value: command.related.map((r) => `\`${r}\``).join(' '),
+			inline: true,
+		});
+	}
+
+	const embed = {
+		title: `📖 Command: ${prefix} ${commandName}`,
+		description: desc,
+		color: p.config.embed_color,
+		fields,
+		footer: {
+			text: 'UmU Bot • Remove brackets • [] = optional • {} = user input',
+			icon_url: p.client.user?.avatarURL || undefined,
+		},
+		timestamp: new Date().toISOString(),
+	};
+	await send({ embeds: [embed] });
 }

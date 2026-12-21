@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -17,9 +17,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Enable a command or a command group in the current channel',
 
-	example: ['owo enable hunt', 'owo enable all'],
+	example: ['umu enable hunt', 'umu enable all'],
 
-	related: ['owo disable'],
+	related: ['umu disable'],
 
 	permissions: ['sendMessages'],
 

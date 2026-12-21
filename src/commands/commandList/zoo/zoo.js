@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -18,9 +18,9 @@ module.exports = new CommandInterface({
 
 	desc: "Displays your zoo! Some animals are rarer than others! Use the 'display' args to display all your animals from your history!",
 
-	example: ['owo zoo', 'owo zoo -display', 'owo zoo -nopages'],
+	example: ['umu zoo', 'umu zoo -display', 'umu zoo -nopages'],
 
-	related: ['owo hunt', 'owo sell'],
+	related: ['umu hunt', 'umu sell'],
 
 	permissions: ['sendMessages'],
 
@@ -87,9 +87,26 @@ async function fetchZoo() {
 		if (result[0][i].count > biggest) biggest = result[0][i].count;
 	}
 
+	const defaultCount = {
+		hidden: 0,
+		fabled: 0,
+		cpatreon: 0,
+		distorted: 0,
+		bot: 0,
+		gem: 0,
+		legendary: 0,
+		patreon: 0,
+		mythical: 0,
+		special: 0,
+		epic: 0,
+		rare: 0,
+		uncommon: 0,
+		common: 0,
+	};
+
 	return {
-		userAnimals: result[0],
-		animalCount: result[1][0],
+		userAnimals: Array.isArray(result?.[0]) ? result[0] : [],
+		animalCount: result?.[1]?.[0] || defaultCount,
 		biggest: biggest,
 	};
 }
@@ -112,7 +129,7 @@ function createBody(userAnimals, biggest) {
 	});
 
 	const preBuiltDisplay = getPreBuiltDisplay();
-	animals.getOrder().forEach((rank) => {
+	(animals.getOrder() || []).forEach((rank) => {
 		const rankAnimals = animalGrouping[rank];
 		let text = getRankRow.bind(this)(rank, rankAnimals, digits, preBuiltDisplay);
 		if (text) {
@@ -143,11 +160,11 @@ function getRankRow(rank, rankAnimals, digits, preBuiltDisplay) {
 		if (!rankAnimals) {
 			return;
 		}
-		text += `${animals.getRank(rank).emoji}    `;
+		text += `${animals.getRank(rank)?.emoji || '•'}    `;
 		for (let i = 0; i < rankAnimals.length; i++) {
 			const animal = rankAnimals[i];
 			if (i && i % 5 === 0) {
-				text += '\n<:blank:427371936482328596>    ';
+				text += '\n<:blank:1584595081044689029>    ';
 			}
 			text += animal.name + this.global.toSmallNum(animal.count, digits) + '  ';
 		}
@@ -162,9 +179,12 @@ function createFooter(count, paged) {
 	let footer = '';
 
 	let total = 0;
-	for (let rank in count) {
+	for (let rank in count || {}) {
 		if (!['id', 'total'].includes(rank)) {
-			total += count[rank] * animals.getRank(rank).points;
+			const rankInfo = animals.getRank(rank);
+			if (rankInfo?.points) {
+				total += (count[rank] || 0) * rankInfo.points;
+			}
 		}
 	}
 
@@ -186,7 +206,7 @@ function createFooter(count, paged) {
 
 function getPreBuiltDisplay() {
 	const result = {};
-	const ranks = animals.getRanks();
+	const ranks = animals.getRanks() || {};
 	Object.values(ranks).forEach((rank) => {
 		const placeholder = rank.placeholder;
 		if (!placeholder) {

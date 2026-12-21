@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -32,7 +32,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Change the prefix for the server! Only Server admins are able to use this command.',
 
-	example: ['owo prefix uwu', 'owo prefix owo'],
+	example: ['umu prefix uwu', 'umu prefix umu'],
 
 	related: [],
 

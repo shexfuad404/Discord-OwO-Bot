@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Snake extends Collectible {
 		super();
 
 		this.key = 'snake';
-		this.emoji = '<:_snake:889369004660109363>';
+		this.emoji = '<:_snake:1584599112274280629>';
 		this.owners = ['380822909813391360', '384202884553768961'];
 		this.fullControl = true;
 		this.ownerOnly = false;

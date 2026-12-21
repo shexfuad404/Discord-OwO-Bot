@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class FoulFish extends WeaponInterface {
 		this.name = 'Foul Fish';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cffish:1154635938270564403>',
-			'<:uffish:1154635970637987841>',
-			'<:rffish:1154635969518129172>',
-			'<:effish:1154635940535472198>',
-			'<:mffish:1154635947984552076>',
-			'<:lffish:1154635946571079770>',
-			'<:fffish:1154635942397747211>',
+			'<:cffish:1584600318833066125>',
+			'<:uffish:1584601585978310849>',
+			'<:rffish:1584601472979443804>',
+			'<:effish:1584600408934981834>',
+			'<:mffish:1584600696395927766>',
+			'<:lffish:1584600607233409156>',
+			'<:fffish:1584600497061499020>',
 		];
 		this.pristineEmojis = [
-			'<:pcffish:1154635949305778196>',
-			'<:puffish:1154635967907495946>',
-			'<:prffish:1154635966007496784>',
-			'<:peffish:1154635951386153040>',
-			'<:pmffish:1154635964577234974>',
-			'<:plffish:1154635961284710410>',
-			'<:pfffish:1154635953051287642>',
+			'<:pcffish:1584600785109655613>',
+			'<:puffish:1584601374455500973>',
+			'<:prffish:1584601251243626628>',
+			'<:peffish:1584600875442249738>',
+			'<:pmffish:1584601155009253477>',
+			'<:plffish:1584601054018932916>',
+			'<:pfffish:1584600966974541865>',
 		];
-		this.defaultEmoji = '<:ffish:1154635943685394433>';
+		this.defaultEmoji = '<:ffish:1584600500161216724>';
 		this.statDesc = `Deal **?%** of your ${WeaponInterface.strEmoji}STR to a random enemy and apply **Stinky** for 2 turns.`;
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

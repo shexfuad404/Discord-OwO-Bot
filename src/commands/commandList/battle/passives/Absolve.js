@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Absolve extends PassiveInterface {
 		this.name = 'Absolve';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cabsolve:562175422343938059>',
-			'<:uabsolve:562175424604536843>',
-			'<:rabsolve:562175425556774912>',
-			'<:eabsolve:562175424969310227>',
-			'<:mabsolve:562175424625639435>',
-			'<:labsolve:562175424747143209>',
-			'<:fabsolve:562175424965115914>',
+			'<:cabsolve:1584596622355071127>',
+			'<:uabsolve:1584597057459453973>',
+			'<:rabsolve:1584596981739683981>',
+			'<:eabsolve:1584596701593997382>',
+			'<:mabsolve:1584596913196376114>',
+			'<:labsolve:1584596842912546838>',
+			'<:fabsolve:1584596770858475561>',
 		];
 		this.statDesc = `When healed, deal **?%** of the healed amount to a random enemy as ${WeaponInterface.magEmoji}MAG damage`;
 		this.qualityList = [[60, 80]];

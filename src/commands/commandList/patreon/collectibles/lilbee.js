@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class Lilbee extends Collectible {
 
 		this.key = 'lilbee';
 		this.alias = ['lilbee'];
-		this.emoji = '<:lilbee:1099451252955418735>';
+		this.emoji = '<:lilbee:1584599656632025170>';
 		this.owners = ['635873165758824449', '423166705477353472'];
 		this.fullControl = true;
 		this.ownerOnly = false;

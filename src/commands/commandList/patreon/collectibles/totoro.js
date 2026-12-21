@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Totoro extends Collectible {
 		super();
 
 		this.key = 'totoro';
-		this.emoji = '<:totoro:1288015785603760201>';
+		this.emoji = '<:totoro:1584600132907831356>';
 		this.owners = ['777641801212493826', '193140307326402562', '942100445105647686'];
 		this.pluralName = 'Totoro';
 		this.singleName = 'Totoros';

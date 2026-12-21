@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,7 +8,7 @@
 const CommandInterface = require('../../CommandInterface.js');
 
 module.exports = new CommandInterface({
-	alias: ['resetowo'],
+	alias: ['resetumu'],
 
 	owner: true,
 	admin: true,
@@ -38,31 +38,31 @@ module.exports = new CommandInterface({
 			const guild = await p.fetch.getGuild(p.args[0]);
 			const guildName = guild ? guild.name : p.args[0];
 			return p.send(
-				`📨 **|** Successfully reset owo count for **${guildName}**\n${p.config.emoji.blank} **|** Previously had: ${count} owos`
+				`📨 **|** Successfully reset umu count for **${guildName}**\n${p.config.emoji.blank} **|** Previously had: ${count} umus`
 			);
 		} else {
-			return p.send(`⚠ **|** Failed to reset owo count for ${p.args[0]}`);
+			return p.send(`⚠ **|** Failed to reset umu count for ${p.args[0]}`);
 		}
 
 		let warn = p.args.slice(1).join(' ');
 		let user = await p.sender.msgUser(
 			p.args[0],
-			'**⚠ |** Your owo count has been reset due to: **' + warn + '**'
+			'**⚠ |** Your umu count has been reset due to: **' + warn + '**'
 		);
 		if (user && !user.dmError && count) {
 			p.send(
-				`📨 **|** Successfully reset owo count for **${p.getUniqueName(user)}**\n${
+				`📨 **|** Successfully reset umu count for **${p.getUniqueName(user)}**\n${
 					p.config.emoji.blank
-				} **|** Previously had: ${count} owos`
+				} **|** Previously had: ${count} umus`
 			);
 		} else if (count) {
 			p.send(
-				`⚠ **|** Successfully reset owo count for **${p.getUniqueName(user)}**\n${
+				`⚠ **|** Successfully reset umu count for **${p.getUniqueName(user)}**\n${
 					p.config.emoji.blank
-				} **|** Previously had: ${count} owos**\n${p.config.emoji.blank} **|** I couldn't DM them.`
+				} **|** Previously had: ${count} umus**\n${p.config.emoji.blank} **|** I couldn't DM them.`
 			);
 		} else {
-			p.send(`⚠ **|** Failed to reset owo count for ${p.args[0]}`);
+			p.send(`⚠ **|** Failed to reset umu count for ${p.args[0]}`);
 		}
 	},
 });

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class PaintedDog extends Collectible {
 
 		this.key = 'painteddog';
 		this.alias = ['painted-dog'];
-		this.emoji = '<:painteddog:1056445016576372736>';
+		this.emoji = '<:painteddog:1584599788412731483>';
 		this.owners = ['384202884553768961'];
 		this.fullControl = true;
 		this.ownerOnly = true;

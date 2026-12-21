@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class SpiritStaff extends WeaponInterface {
 		this.name = 'Spirit Staff';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csstaff:572983470540980244>',
-			'<:usstaff:572984070124863508>',
-			'<:rsstaff:572984069814616074>',
-			'<:esstaff:572983470838644744>',
-			'<:msstaff:572984069697175583>',
-			'<:lsstaff:572984069726404639>',
-			'<:fsstaff:572984070234046465>',
+			'<:csstaff:1584600376408281138>',
+			'<:usstaff:1584601637232574595>',
+			'<:rsstaff:1584601528310698026>',
+			'<:esstaff:1584600460055281726>',
+			'<:msstaff:1584600743720001706>',
+			'<:lsstaff:1584600658772754563>',
+			'<:fsstaff:1584600553231487170>',
 		];
 		this.pristineEmojis = [
-			'<:pcsstaff:1132227959156117596>',
-			'<:pusstaff:1132229536113762355>',
-			'<:prsstaff:1132229390823071766>',
-			'<:pesstaff:1132228232486334514>',
-			'<:pmsstaff:1132229132344897596>',
-			'<:plsstaff:1132228941017522186>',
-			'<:pfsstaff:1132228539769430026>',
+			'<:pcsstaff:1584600833780359219>',
+			'<:pusstaff:1584601431501963336>',
+			'<:prsstaff:1584601315567214643>',
+			'<:pesstaff:1584600929825460284>',
+			'<:pmsstaff:1584601217084948480>',
+			'<:plsstaff:1584601102177796276>',
+			'<:pfsstaff:1584601014009466943>',
 		];
-		this.defaultEmoji = '<:sstaff:572984070158680088>';
+		this.defaultEmoji = '<:sstaff:1584601556488159414>';
 		this.statDesc =
 			'Heal all allies for **?%** of your ' +
 			WeaponInterface.magEmoji +

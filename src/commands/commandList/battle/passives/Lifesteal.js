@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -17,13 +17,13 @@ module.exports = class Lifesteal extends PassiveInterface {
 		this.name = 'Lifesteal';
 		this.basicDesc = 'All attacks heal you!';
 		this.emojis = [
-			'<:clifesteal:548729308038955018>',
-			'<:ulifesteal:548729400477089793>',
-			'<:rlifesteal:548729400493867018>',
-			'<:elifesteal:548729398644178944>',
-			'<:mlifesteal:548729400078893057>',
-			'<:llifesteal:548729400447729664>',
-			'<:flifesteal:548729400473026560>',
+			'<:clifesteal:1584596653317427230>',
+			'<:ulifesteal:1584597088346312724>',
+			'<:rlifesteal:1584597017601249361>',
+			'<:elifesteal:1584596730211737692>',
+			'<:mlifesteal:1584596943382782052>',
+			'<:llifesteal:1584596873816056068>',
+			'<:flifesteal:1584596802919866439>',
 		];
 		this.statDesc = 'All damage you deal heals you for **?%** of the damage dealt!';
 		this.qualityList = [[15, 35]];

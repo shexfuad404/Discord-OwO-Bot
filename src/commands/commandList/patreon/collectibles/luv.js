@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class Luv extends Collectible {
 
 		this.key = 'luv';
 		this.alias = ['luv', 'lovey'];
-		this.emoji = '<a:roolove:1099238718533017641>';
+		this.emoji = '<a:roolove:1584599924023099412>';
 		this.owners = ['486604819545587723'];
 		this.fullControl = true;
 		this.ownerOnly = false;
@@ -28,7 +28,7 @@ class Luv extends Collectible {
 		this.manualMergeData = 'luv_fire';
 		this.manualMergeCommands = [];
 		this.mergeNeeded = 1;
-		this.mergeEmoji = '<a:roofire:1099238725621399632>';
+		this.mergeEmoji = '<a:roofire:1584599920239845376>';
 		this.mergeMsg = '';
 		this.mergeDisplayMsg =
 			'?displayMsg?\nWHAT HAVE YOU DONE? WHY DO YOU HAVE ?mergeCount? ?mergeEmoji? PANDA(S) ON FIRE :(';
@@ -69,19 +69,19 @@ class Luv extends Collectible {
 		} else if (rand < 0.94) {
 			result = await p.redis.hincrby(`data_${p.msg.author.id.id}`, data, 1);
 			const randMsg = [
-				"<:roopeek:1099238720797941762> **|** what's this owo luv command you're refering too?",
-				'<:roopeek:1099238720797941762> **|** owo luv? never heard of it',
-				"<:roopeek:1099238720797941762> **|** owo luv huh? that's funny, try again",
+				"<:roopeek:1584599928213078070> **|** what's this umu luv command you're refering too?",
+				'<:roopeek:1584599928213078070> **|** umu luv? never heard of it',
+				"<:roopeek:1584599928213078070> **|** umu luv huh? that's funny, try again",
 			];
 			msgOverride = randMsg[Math.floor(Math.random() * randMsg.length)];
 		} else if (rand < 0.99) {
 			msgOverride =
-				"<:roosip:1099238722425335940> **| ?receiver?**, **?giver?** luvs you. hey, lovey that's not how this command works, one luv has been lost :(";
+				"<:roosip:1584599934769041530> **| ?receiver?**, **?giver?** luvs you. hey, lovey that's not how this command works, one luv has been lost :(";
 		} else {
 			await p.redis.hincrby(`data_${p.msg.author.id}`, this.manualMergeData, 1);
 			await p.redis.hincrby(`data_${user.id}`, this.manualMergeData, 1);
 			msgOverride =
-				'<a:roofire:1099238725621399632> **| ?giver?** there was a 1 in 100 chance of it happening but sometimes good things fall apart. You and ?receiver? have both recieved one panda on fire? <a:roofire:1099238725621399632>';
+				'<a:roofire:1584599920239845376> **| ?giver?** there was a 1 in 100 chance of it happening but sometimes good things fall apart. You and ?receiver? have both recieved one panda on fire? <a:roofire:1584599920239845376>';
 		}
 
 		const msg = await this.getGiveMsg(p, result, user, msgOverride, dataOverride);

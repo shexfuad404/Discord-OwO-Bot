@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,19 +7,19 @@
 const alterUtils = require('../../../utils/alterUtils.js');
 
 const ranks = {
-	c: '<:common:416520037713838081>',
-	u: '<:uncommon:416520056269176842>',
-	r: '<:rare:416520066629107712>',
-	e: '<:epic:416520722987614208>',
-	m: '<:mythic:416520808501084162>',
-	p: '<:patreon:449705754522419222>',
-	cp: '<a:cpatreon:483053960337293321>',
-	l: '<a:legendary:417955061801680909>',
-	g: '<a:gem:510023576489951232>',
-	f: '<a:fabled:438857004493307907>',
-	s: '<:special:427935192137859073>',
-	h: '<a:hidden:459203677438083074>',
-	b: '<a:botrank:716545289497870407>',
+	c: '<:common:1584595786535280701>',
+	u: '<:uncommon:1584595951287537813>',
+	r: '<:rare:1584595948636606648>',
+	e: '<:epic:1584595798610415747>',
+	m: '<:mythic:1584595816897585162>',
+	p: '<:patreon:1584596435280863323>',
+	cp: '<a:cpatreon:1584597472217538680>',
+	l: '<a:legendary:1584595808022560849>',
+	g: '<a:gem:1584597860127613040>',
+	f: '<a:fabled:1584595802523701299>',
+	s: '<:special:1584598849513717932>',
+	h: '<a:hidden:1584597930369880144>',
+	b: '<a:botrank:1584597348745613436>',
 };
 
 exports.alter = async function (p, id, text, info) {
@@ -52,6 +52,7 @@ exports.alter = async function (p, id, text, info) {
 
 async function checkDb(p, info) {
 	const type = info.paged ? 'paged' : 'message';
+	const counts = info.animalCount || {};
 	const replacers = {
 		username: p.getName(info.user),
 		discriminator: info.user.discriminator,
@@ -61,24 +62,24 @@ async function checkDb(p, info) {
 		animals: info.animals,
 		zooPoints: info.zooPoints,
 		countText: info.countText,
-		hiddenCount: info.animalCount.hidden,
-		fabledCount: info.animalCount.fabled,
-		cpatreonCount: info.animalCount.cpatreon,
-		distortedCount: info.animalCount.distorted,
-		botCount: info.animalCount.bot,
-		gemCount: info.animalCount.gem,
-		legendaryCount: info.animalCount.legendary,
-		patreonCount: info.animalCount.patreon,
-		mythicalCount: info.animalCount.mythical,
-		specialCount: info.animalCount.special,
-		epicCount: info.animalCount.epic,
-		rareCount: info.animalCount.rare,
-		uncommonCount: info.animalCount.uncommon,
-		commonCount: info.animalCount.common,
+		hiddenCount: counts.hidden || 0,
+		fabledCount: counts.fabled || 0,
+		cpatreonCount: counts.cpatreon || 0,
+		distortedCount: counts.distorted || 0,
+		botCount: counts.bot || 0,
+		gemCount: counts.gem || 0,
+		legendaryCount: counts.legendary || 0,
+		patreonCount: counts.patreon || 0,
+		mythicalCount: counts.mythical || 0,
+		specialCount: counts.special || 0,
+		epicCount: counts.epic || 0,
+		rareCount: counts.rare || 0,
+		uncommonCount: counts.uncommon || 0,
+		commonCount: counts.common || 0,
 	};
 
 	const extraReplacers = {};
-	Object.values(p.animalUtil.getRanks()).forEach((rank) => {
+	Object.values(p.animalUtil.getRanks() || {}).forEach((rank) => {
 		extraReplacers[rank.id] = rank.emoji;
 	});
 
@@ -97,24 +98,24 @@ function replaceRanks(text, newRanks) {
 //
 function elsa(text) {
 	let newRanks = {
-		c: '<:lilotitlecommon:653376193994686504>',
-		u: '<:mutitleuncommon:653376194686877726>',
-		r: '<:bravetitlerare:653376194594734087>',
-		e: '<:disneytitleepic:653376193864794113>',
-		m: '<:muppetstitlemythic:653376194460516362>',
-		p: '<:treasureplanettitlepat:653376194468773888>',
-		cp: '<:pixarcpat:653376193747222572>',
-		l: '<:lionkingtitlelegendary:655692394762731530>',
-		g: '<:pandfroggem:653376194170978306>',
-		f: '<:frozentitlefabled:653376194602991645>',
-		s: '<:atlantistitlespecial:653376193806204943>',
-		h: '<:hocuspocustitlehidden:653376194305064960>',
+		c: '<:lilotitlecommon:1584598027728068709>',
+		u: '<:mutitleuncommon:1584598125379584073>',
+		r: '<:bravetitlerare:1584597352147321034>',
+		e: '<:disneytitleepic:1584597534695886848>',
+		m: '<:muppetstitlemythic:1584598122003177554>',
+		p: '<:treasureplanettitlepat:1584598982192267357>',
+		cp: '<:pixarcpat:1584598625269448714>',
+		l: '<:lionkingtitlelegendary:1584598031305678969>',
+		g: '<:pandfroggem:1584598576535703683>',
+		f: '<:frozentitlefabled:1584597824614568118>',
+		s: '<:atlantistitlespecial:1584597261340381246>',
+		h: '<:hocuspocustitlehidden:1584597937466376324>',
 	};
 	text = replaceRanks(text, newRanks)
-		.replace('Zoo Points', '<:frozentitlefabled:653376194602991645>ilm Collection Points')
+		.replace('Zoo Points', '<:frozentitlefabled:1584597824614568118>ilm Collection Points')
 		.split('\n');
 	text[0] =
-		"<:elsasnowflake1:653376194414379029><:elsasnowflake2:653384773234065438> <:frozenN:653376194854518794>**erdy**<:frozenE:653376194594734117>**lsa's zoo!** <:elsasnowflake2:653384773234065438><:elsasnowflake1:653376194414379029>";
+		"<:elsasnowflake1:1584597593521000533><:elsasnowflake2:1584597604468007165> <:frozenN:1584597820873248838>**erdy**<:frozenE:1584597817555558563>**lsa's zoo!** <:elsasnowflake2:1584597604468007165><:elsasnowflake1:1584597593521000533>";
 
 	return text.join('\n');
 }
@@ -128,22 +129,22 @@ function dalu(text) {
 
 function crown(text) {
 	let newRanks = {
-		c: '<a:c1:663634208014598144> <a:c2:663634213597347877>',
-		u: '<a:u1:663634210392768532> <a:u2:663634214234751013>',
-		r: '<:r1:663634208715046923> <a:r2:663634214356516864>',
-		e: '<a:e1:663634214813433856> <a:e2:663634213483839498>',
-		m: '<a:m1:663634214268305408> <a:m2:663634215270744075>',
-		p: '<a:p1:663634213953732609> <a:p2:663634214046007296>',
-		cp: '<a:cp1:663634207746162718> <a:cp2:663634213190369299>',
-		l: '<a:l1:663634215061028864> <a:l2:663634213135974420>',
-		g: '<a:g1:663634211814506498> <a:g2:663634214079561760>',
-		f: '<a:f1:663634213194694674> <a:f2:663634213391564800>',
-		s: '<:blank:427371936482328596> <a:s1:663634214322700298>',
-		h: '<a:h1:663634208035569666> <a:h2:663634208828162049>',
+		c: '<a:c1:1584597399026802708> <a:c2:1584597402831298630>',
+		u: '<a:u1:1584598999200043180> <a:u2:1584599002614337537>',
+		r: '<:r1:1584598652461252712> <a:r2:1584598656601030707>',
+		e: '<a:e1:1584597574755680388> <a:e2:1584597578819833907>',
+		m: '<a:m1:1584598075698323536> <a:m2:1584598079791824936>',
+		p: '<a:p1:1584598564800303158> <a:p2:1584598569791520900>',
+		cp: '<a:cp1:1584597465091412082> <a:cp2:1584597469172465766>',
+		l: '<a:l1:1584598012481503424> <a:l2:1584598017183453206>',
+		g: '<a:g1:1584597842129977424> <a:g2:1584597848916230206>',
+		f: '<a:f1:1584597657798836347> <a:f2:1584597661682499605>',
+		s: '<:blank:1584595081044689029> <a:s1:1584598746660868136>',
+		h: '<a:h1:1584597885062742239> <a:h2:1584597889349451916>',
 	};
 	text = replaceRanks(text, newRanks).split('\n');
 	text[0] =
-		"<a:peek1:663634457294798859> <a:peek2:663634216021655559> <a:peek3:663634215069417477> <a:crown:663613803786797056> <:c:663634207175868425> <:r:663634208731824138> <:o:663634208400474113> <:w:663634208530366464> <:n_:663634208115392518> <a:crown:663613803786797056> 's zoo! <a:peek4:663634215086325771> <a:peek2:663634216021655559> <a:peek1:663634457294798859>";
+		"<a:peek1:1584598588611363008> <a:peek2:1584598595296952442> <a:peek3:1584598601177505954> <a:crown_7056:1584597482208501772> <:c:663634207175868425> <:r:663634208731824138> <:o:663634208400474113> <:w:663634208530366464> <:n_:1584598129276362842> <a:crown_7056:1584597482208501772> 's zoo! <a:peek4:1584598605245841478> <a:peek2:1584598595296952442> <a:peek1:1584598588611363008>";
 
 	return text.join('\n');
 }
@@ -158,37 +159,37 @@ function heysay(text) {
 		p: '<:6:688486404954783774>',
 		cp: '<:7:688486423384293383>',
 		l: '<:8:688486438895222820>',
-		g: '<:9_:688486456288739402>',
-		f: '<:10:688486468263346206>',
-		s: '<:11:688486516170817604>',
-		h: '<:12:792917067547541514>',
+		g: '<:9_:1584597220668477490>',
+		f: '<:10:1584597154440290426>',
+		s: '<:11:1584597157942526023>',
+		h: '<:12:1584597164871393382>',
 	};
 	text = replaceRanks(text, newRanks).split('\n');
 
 	text[0] =
-		'<:KyoTohru:688486616833982579>𝔾𝕣𝕒𝕔𝕖’𝕤 𝔽𝕣𝕦𝕚𝕥𝕤 𝔹𝕒𝕤𝕜𝕖𝕥<:KyoTohruFlipped:688486645494054930>';
+		'<:KyoTohru:1584597980080640101>𝔾𝕣𝕒𝕔𝕖’𝕤 𝔽𝕣𝕦𝕚𝕥𝕤 𝔹𝕒𝕤𝕜𝕖𝕥<:KyoTohruFlipped:1584597983461245021>';
 
 	return text.join('\n');
 }
 
 function xmelanie(text) {
 	let newRanks = {
-		c: '<a:xmelanie_c:755346243798040587>',
-		u: '<a:xmelanie_u:755346244036984833>',
-		r: '<a:xmelanie_r:755346244280385536>',
-		e: '<a:xmelanie_e:755346244217602078>',
-		m: '<a:xmelanie_m:755346244255088670>',
-		cp: '<a:xmelanie_p:755346244255088710>',
-		p: '<a:xmelanie_p:755346244255088710>',
-		l: '<a:xmelanie_l:758969896385904690>',
-		g: '<a:xmelanie_g:755346244246962186>',
-		f: '<a:xmelanie_f:755346244183916554>',
-		s: '<a:xmelanie_s:755346243949166603>',
-		b: '<a:xmelanie_b:755346243957424128>',
+		c: '<a:xmelanie_c:1584599048466464839>',
+		u: '<a:xmelanie_u:1584599085611221163>',
+		r: '<a:xmelanie_r:1584599074068504646>',
+		e: '<a:xmelanie_e:1584599051947606137>',
+		m: '<a:xmelanie_m:1584599066107711559>',
+		cp: '<a:xmelanie_p:1584599069555298314>',
+		p: '<a:xmelanie_p:1584599069555298314>',
+		l: '<a:xmelanie_l:1584599062676770856>',
+		g: '<a:xmelanie_g:1584599059224600696>',
+		f: '<a:xmelanie_f:1584599055324020858>',
+		s: '<a:xmelanie_s:1584599077482537064>',
+		b: '<a:xmelanie_b:1584599044557246634>',
 	};
 	text = replaceRanks(text, newRanks).split('\n');
 	text[0] =
-		'<:mickey:747723512768102453><a:stitch:747723512982274060><a:olaf:747723512755650591>**Mels Animal Kingdom**<a:dory:747723513242058786><a:baby_yoda:747723513367887914><a:castle:747723513758220339>';
+		'<:mickey:1584598086699847742><a:stitch_4060:1584598902672330863><a:olaf:1584598546798215278>**Mels Animal Kingdom**<a:dory:1584597541322887339><a:baby_yoda:1584597281972289710><a:castle:1584597406358573056>';
 	return text.join('\n');
 }
 
@@ -200,60 +201,60 @@ function tiggy(text) {
 		e: '<a:E:747731098645299212>',
 		m: '<a:M:747732700173041694>',
 		cp: '<a:P:747731099039301652>',
-		p: '<:TigsSpecialP:747731304870707222>',
+		p: '<:TigsSpecialP:1584598951401754755>',
 		l: '<a:L:747732700127035453>',
 		g: '<a:G:747728798430003230>',
 		f: '<a:F:747731099039301702>',
 		s: '<a:S:747728798488723516>',
 		h: '<a:H:747731098871660607>',
-		b: '<a:B_:747731099030913064>',
+		b: '<a:B__3064:1584597273952788551>',
 	};
 	text = replaceRanks(text, newRanks).split('\n');
 	text[0] =
-		'<:tigbush:747728843325833267> <:TigTree:747728843246272523> <:tigflowerbush:747728843011522611> <a:T:747728798367219773><a:I:747728798463688814><a:G:747728798430003230><a:G:747728798430003230><a:Y:747728798233002021><a:Apostrophy:747728798061166606><a:S:747728798488723516>  <a:Z:747728798295785565><a:O:747728798241521716><a:O_:747728798241521716> <:tigflowerbush:747728843011522611> <:TigTree:747728843246272523> <:tigbush:747728843325833267>';
+		'<:tigbush:1584598942480605316> <:TigTree:1584598954996408452> <:tigflowerbush:1584598945831850006> <a:T:747728798367219773><a:I:747728798463688814><a:G:747728798430003230><a:G:747728798430003230><a:Y:747728798233002021><a:Apostrophy:1584597244395520070><a:S:747728798488723516>  <a:Z:747728798295785565><a:O:747728798241521716><a:O_:747728798241521716> <:tigflowerbush:1584598945831850006> <:TigTree:1584598954996408452> <:tigbush:1584598942480605316>';
 
 	return text.join('\n');
 }
 
 function ivy(text) {
 	let newRanks = {
-		c: '<a:arrow:856794924955205652><a:flower1:856794924670517248>',
-		u: '<a:arrow:856794924955205652><a:butterfly1:856794924585975838>',
-		r: '<a:arrow:856794924955205652><a:flower2:856794924485836851>',
-		e: '<a:arrow:856794924955205652><a:butterfly2:856794925248413706>',
-		m: '<a:arrow:856794924955205652><a:flower3:856794924715474975>',
-		p: '<a:arrow:856794924955205652><a:butterfly3:856794925206601778>',
-		cp: '<a:arrow:856794924955205652><a:flower4:856794924874596372>',
-		l: '<a:arrow:856794924955205652><a:butterfly4:856794924895830037>',
-		g: '<a:arrow:856794924955205652><a:flower5:856794924812599296>',
-		f: '<a:arrow:856794924955205652><a:butterfly5:856794924980371486>',
-		s: '<a:arrow:856794924955205652><a:flower6:856794924812075008>',
-		h: '<a:arrow:856794924955205652><a:butterfly1:856794924585975838>',
-		b: '<a:arrow:856794924955205652><a:flower1:856794924670517248>',
+		c: '<a:arrow:1584597258152976396><a:flower1_7248:1584597719991980155>',
+		u: '<a:arrow:1584597258152976396><a:butterfly1:1584597371377942689>',
+		r: '<a:arrow:1584597258152976396><a:flower2_6851:1584597726757126246>',
+		e: '<a:arrow:1584597258152976396><a:butterfly2:1584597374918074378>',
+		m: '<a:arrow:1584597258152976396><a:flower3:1584597729613709427>',
+		p: '<a:arrow:1584597258152976396><a:butterfly3:1584597378340622386>',
+		cp: '<a:arrow:1584597258152976396><a:flower4:1584597734957260900>',
+		l: '<a:arrow:1584597258152976396><a:butterfly4:1584597382425747486>',
+		g: '<a:arrow:1584597258152976396><a:flower5:1584597739373731840>',
+		f: '<a:arrow:1584597258152976396><a:butterfly5:1584597385869398139>',
+		s: '<a:arrow:1584597258152976396><a:flower6:1584597743735799840>',
+		h: '<a:arrow:1584597258152976396><a:butterfly1:1584597371377942689>',
+		b: '<a:arrow:1584597258152976396><a:flower1_7248:1584597719991980155>',
 	};
 
 	text = replaceRanks(text, newRanks).split('\n');
 	text[0] =
-		'<a:butterfly1:856794924585975838> <a:heart1:856794924858998784> <a:wingleft:856794924430393385> <:_i:856794924413354004> <:_v:856794924396445716> <:_y:856794924028788758> <a:wingright:856794924777996288> <a:heart1:856794924858998784> <a:butterfly1:856794924585975838>';
+		'<a:butterfly1:1584597371377942689> <a:heart1:1584597919124951170> <a:wingleft:1584599035296092261> <:_i:1584597137277059112> <:_v:1584597140460671015> <:_y:1584597144109715556> <a:wingright:1584599039796584549> <a:heart1:1584597919124951170> <a:butterfly1:1584597371377942689>';
 
 	return text.join('\n');
 }
 
 function lIlIIIll(text, opt) {
 	let newRanks = {
-		c: '<:death:975319820461563914>',
-		u: '<:death:975319820461563914>',
-		r: '<:death:975319820461563914>',
-		e: '<:death:975319820461563914>',
-		m: '<:death:975319820461563914>',
-		p: '<:death:975319820461563914>',
-		cp: '<:death:975319820461563914>',
-		l: '<:death:975319820461563914>',
-		g: '<:death:975319820461563914>',
-		f: '<:death:975319820461563914>',
-		s: '<:death:975319820461563914>',
-		h: '<:death:975319820461563914>',
-		b: '<:death:975319820461563914>',
+		c: '<:death_3914:1584597521014202450>',
+		u: '<:death_3914:1584597521014202450>',
+		r: '<:death_3914:1584597521014202450>',
+		e: '<:death_3914:1584597521014202450>',
+		m: '<:death_3914:1584597521014202450>',
+		p: '<:death_3914:1584597521014202450>',
+		cp: '<:death_3914:1584597521014202450>',
+		l: '<:death_3914:1584597521014202450>',
+		g: '<:death_3914:1584597521014202450>',
+		f: '<:death_3914:1584597521014202450>',
+		s: '<:death_3914:1584597521014202450>',
+		h: '<:death_3914:1584597521014202450>',
+		b: '<:death_3914:1584597521014202450>',
 	};
 
 	text = replaceRanks(text, newRanks).split('\n');
@@ -264,19 +265,19 @@ function lIlIIIll(text, opt) {
 
 function estee(text, _opt) {
 	let newRanks = {
-		c: '<a:c_:993718849914548225>',
-		u: '<a:u_:993718860471603280>',
-		r: '<a:r_:993718858303164476>',
-		e: '<a:e_:993718851349004338>',
-		m: '<a:m_:993718856252141638>',
-		p: '<a:p_:993718857250381875>',
-		cp: '<a:p_:993718857250381875>',
-		l: '<a:l_:993718855312605265>',
-		g: '<a:g_:993718853353877534>',
-		f: '<a:f_:993718852418535494>',
-		s: '<a:s_:993718859502735360>',
-		h: '<a:h_:993718854356324374>',
-		b: '<a:b_:993718849058918521>',
+		c: '<a:c_:1584597393847095548>',
+		u: '<a:u_:1584598995240755351>',
+		r: '<a:r_:1584598646123663583>',
+		e: '<a:e_:1584597571073220708>',
+		m: '<a:m_:1584598066886082653>',
+		p: '<a:p_:1584598561151127665>',
+		cp: '<a:p_:1584598561151127665>',
+		l: '<a:l_:1584597991304601680>',
+		g: '<a:g_:1584597838338199562>',
+		f: '<a:f_:1584597653784633497>',
+		s: '<a:s_:1584598742730809484>',
+		h: '<a:h_:1584597881711632444>',
+		b: '<a:b__8521:1584597270589083842>',
 	};
 
 	text = replaceRanks(text, newRanks).split('\n');

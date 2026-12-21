@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ module.exports = class Poison extends BuffInterface {
 		this.id = 2;
 		this.name = 'Poison';
 		this.debuff = true;
-		this.emoji = '<:poison:572311805704273920>';
+		this.emoji = '<:poison_3920:1584596410546782359>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.magEmoji +

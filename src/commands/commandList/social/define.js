@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,20 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const ud = require('urban-dictionary');
+const axios = require('axios');
+const ud = {
+	define: async (term, cb) => {
+		try {
+			const { data } = await axios.get('https://api.urbandictionary.com/v0/define', {
+				params: { term },
+			});
+			if (!data?.list?.length) return cb(new Error('No entries found'), []);
+			cb(null, data.list);
+		} catch (err) {
+			cb(err, []);
+		}
+	},
+};
 const nextPageEmoji = '➡️';
 const prevPageEmoji = '⬅️';
 
@@ -18,7 +31,7 @@ module.exports = new CommandInterface({
 
 	desc: 'I shall define thy word!',
 
-	example: ['owo define tsundere'],
+	example: ['umu define tsundere'],
 
 	related: [],
 

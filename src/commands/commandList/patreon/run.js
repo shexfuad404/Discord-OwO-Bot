@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,7 +8,7 @@
 const CommandInterface = require('../../CommandInterface.js');
 
 const data = 'run';
-const dataEmoji = '<a:run:798062668417859584>';
+const dataEmoji = '<a:run:1584599953299214438>';
 
 module.exports = new CommandInterface({
 	alias: ['run'],

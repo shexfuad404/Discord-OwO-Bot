@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const banEmoji = '<:ban:444365501708107786>';
+const banEmoji = '<:ban:1584596600288714772>';
 
 module.exports = new CommandInterface({
 	alias: ['ban'],
@@ -37,7 +37,7 @@ module.exports = new CommandInterface({
 
 		reason = reason.join(' ');
 		if (reason && reason != '') {
-			reason = '\n**<:blank:427371936482328596> | Reason:** ' + reason;
+			reason = '\n**<:blank:1584595081044689029> | Reason:** ' + reason;
 		}
 
 		const sqlUsers = [];

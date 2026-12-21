@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const fs = require('fs');
 const request = require('request').defaults({ encoding: null });
-const { createCanvas, Image } = require('canvas');
+const { createCanvas, Image } = require('../../../utils/canvasEngine.js');
 const font = 'Impact';
 
 exports.loadBackground = async function (file, callback) {

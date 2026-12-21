@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,7 +9,7 @@ const CommandInterface = require('../../CommandInterface.js');
 
 const alterUpgrade = require('../patreon/alterUpgrade.js');
 const autohuntUtil = require('./autohuntutil.js');
-const essence = '<a:essence:451638978299428875>';
+const essence = '<a:essence_8875:1584596427869524142>';
 const traits = {};
 const efficiency = ['efficiency', 'timer', 'cd', 'cooldown'];
 for (let i = 0; i < efficiency.length; i++) traits[efficiency[i]] = 'efficiency';
@@ -31,9 +31,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Use animal essence to upgrade autohunt!\nYou can specify an amount, upgrade to the next level, or use all your essence.',
 
-	example: ['owo upgrade efficiency 200', 'owo upgrade cost level', 'owo upgrade duration all'],
+	example: ['umu upgrade efficiency 200', 'umu upgrade cost level', 'umu upgrade duration all'],
 
-	related: ['owo autohunt', 'owo sacrifice'],
+	related: ['umu autohunt', 'umu sacrifice'],
 
 	permissions: ['sendMessages'],
 
@@ -62,14 +62,14 @@ module.exports = new CommandInterface({
 			}
 			count = parseInt(args[1]);
 
-			// owo upg duration all
+			// umu upg duration all
 		} else if (args[1] && 'all' == args[1].toLowerCase()) {
 			if (args[0]) {
 				trait = traits[args[0].toLowerCase()];
 			}
 			all = true;
 
-			// owo upg duration lvl
+			// umu upg duration lvl
 		} else if (['lvl', 'level'].includes(args[1]?.toLowerCase())) {
 			if (args[0]) {
 				trait = traits[args[0].toLowerCase()];
@@ -83,7 +83,7 @@ module.exports = new CommandInterface({
 		//Check if valid args
 		if (!trait) {
 			p.errorMsg(
-				', I could not find that autohunt trait!\n**<:blank:427371936482328596> |** You can choose from: `efficiency`, `duration`, `cost`, `gain`,`exp`, or `radar`'
+				', I could not find that autohunt trait!\n**<:blank:1584595081044689029> |** You can choose from: `efficiency`, `duration`, `cost`, `gain`,`exp`, or `radar`'
 			);
 			return;
 		}
@@ -147,13 +147,13 @@ module.exports = new CommandInterface({
 		let text = `**🛠 | ${p.getName()}**, You successfully upgraded \`${trait}\` with  **${p.global.toFancyNum(
 			count
 		)} Animal Essence** ${essence}!`;
-		text += `\n**<:blank:427371936482328596> |** \`${trait}: ${stat.stat + stat.prefix} -  Lvl ${
+		text += `\n**<:blank:1584595081044689029> |** \`${trait}: ${stat.stat + stat.prefix} -  Lvl ${
 			stat.lvl
 		} ${stat.max ? '[MAX]' : `[${stat.currentxp}/${stat.maxxp}]`}\``;
 		if (stat.max) {
-			text += '\n**<:blank:427371936482328596> |** HuntBot is at max level!';
+			text += '\n**<:blank:1584595081044689029> |** HuntBot is at max level!';
 		} else if (stat.lvlup) {
-			text += '\n**<:blank:427371936482328596> |** HuntBot Leveled Up!! 🎉';
+			text += '\n**<:blank:1584595081044689029> |** HuntBot Leveled Up!! 🎉';
 		}
 		text = alterUpgrade.alter(p.msg.author.id, text);
 		p.send(text);

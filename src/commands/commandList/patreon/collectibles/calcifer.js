@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class Calcifer extends Collectible {
 
 		this.key = 'calcifer';
 		this.alias = ['calcifer', 'cal'];
-		this.emoji = '<a:c_happy:1099443730781577226>';
+		this.emoji = '<a:c_happy:1584599238300532846>';
 		this.owners = ['665648471340220430', '228381909678292992'];
 		this.fullControl = true;
 		this.ownerOnly = false;
@@ -66,12 +66,12 @@ class Calcifer extends Collectible {
 		} else if (rand < 0.8) {
 			result = await p.redis.hincrby(`data_${user.id}`, data, 2);
 			msgOverride =
-				' <a:c_happy2:1099443728806068387> **| ?receiver?**, you have received **2 Calcifer**! “As if moving the castle wasn’t hard enough….!”' +
+				' <a:c_happy2:1584599242067157142> **| ?receiver?**, you have received **2 Calcifer**! “As if moving the castle wasn’t hard enough….!”' +
 				`\n?blank? **| ?giver?**, you have ${count} Calcifer(s)! “You like my SPARK!”`;
 		} else {
 			result = await p.redis.hincrby(`data_${p.msg.author.id}`, data, -1);
 			msgOverride =
-				'<a:c_sad:1099443725677113424> **| ?giver?**, Oh no! You have lost Calcifer! “Here’s another curse for you…May all your bacon burn!”' +
+				'<a:c_sad:1584599245330321581> **| ?giver?**, Oh no! You have lost Calcifer! “Here’s another curse for you…May all your bacon burn!”' +
 				`\n?blank? **|** You have ${count} Calcifer(s)! “They say the best blaze burns brightest when circumstances are at their worst!”`;
 		}
 

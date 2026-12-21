@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,7 +9,7 @@ const CommandInterface = require('../../CommandInterface.js');
 
 const fs = require('fs');
 const request = require('request').defaults({ encoding: null });
-const { Canvas, Image } = require('canvas');
+const { Canvas, Image } = require('../../../utils/canvasEngine.js');
 
 module.exports = new CommandInterface({
 	alias: ['isthisa'],
@@ -18,7 +18,7 @@ module.exports = new CommandInterface({
 
 	desc: "Creates a 'is this a ___?' meme! You can also tag a user to use their image!",
 
-	example: ['owo isthisa Is this an AI? | @OwO | me'],
+	example: ['umu isthisa Is this an AI? | @UmU | me'],
 
 	related: [],
 

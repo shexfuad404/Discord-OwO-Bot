@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,7 +16,7 @@ exports.checkBot = function (msg) {
 		warnedList[msg.channel.id] = true;
 		msg.channel.createMessage(
 			warningEmoji +
-				' **|** OwO! <@' +
+				' **|** UmU! <@' +
 				msg.author.id +
 				'> detected. This bot has copied my code! I will not work until the copycat has been removed from this server!'
 		);

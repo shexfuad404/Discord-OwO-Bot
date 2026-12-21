@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,7 +15,7 @@ module.exports = class Flame extends BuffInterface {
 		this.id = 3;
 		this.name = 'Flame';
 		this.debuff = true;
-		this.emoji = '<:flame:572915106854469633>';
+		this.emoji = '<:flame:1584596399176028190>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.magEmoji +

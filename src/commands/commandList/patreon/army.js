@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,13 +7,13 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const rEmoji = '<:rusty:704108168313045072>';
-const eEmoji = '<:earthly:704108167990083706>';
-const hEmoji = '<:heavenly:704108168258781284>';
-const bEmoji = '<:broken:704913505937260654>';
-const _emblem = '<:emblem:704913505693859881>';
-const yessirEmoji = '<:yessir:704916201071181845>';
-const gaspEmoji = '<:gasp:704916200794357762>';
+const rEmoji = '<:rusty:1584599956877082766>';
+const eEmoji = '<:earthly:1584599453875306506>';
+const hEmoji = '<:heavenly:1584599560779600092>';
+const bEmoji = '<:broken:1584599222412386359>';
+const _emblem = '<:emblem:1584599465321566289>';
+const yessirEmoji = '<:yessir:1584600198687100981>';
+const gaspEmoji = '<:gasp:1584599503032553682>';
 
 module.exports = new CommandInterface({
 	alias: ['army'],
@@ -22,7 +22,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Collect Army Emblems for your server! You get 15 per day. This command was created by KITSUNE!',
 
-	example: ['owo army', 'owo army s'],
+	example: ['umu army', 'umu army s'],
 
 	related: [],
 

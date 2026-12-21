@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,11 +9,11 @@ const CommandInterface = require('../../CommandInterface.js');
 const altercoinflip = require('../patreon/altercoinflip.js');
 
 const maxBet = 250000;
-const cowoncy = '<:cowoncy:416043450337853441>';
-const spin = '<a:coinflip:436677458339823636>';
-const heads = '<:head:436677933977960478>';
+const cowoncy = '<:cowoncy_3441:1584596423515709624>';
+const spin = '<a:coinflip:1584596441442160721>';
+const heads = '<:head:1584596457078390900>';
 const random = require('random-number-csprng');
-const tails = '<:tail:436677926398853120>';
+const tails = '<:tail:1584596472303718401>';
 
 module.exports = new CommandInterface({
 	alias: ['coinflip', 'cf', 'coin', 'flip'],
@@ -22,9 +22,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Flip a coin to earn some cowoncy! You can also shorten the command like in the example!',
 
-	example: ['owo coinflip head 25', 'owo cf t 25'],
+	example: ['umu coinflip head 25', 'umu cf t 25'],
 
-	related: ['owo money'],
+	related: ['umu money'],
 
 	permissions: ['sendMessages'],
 

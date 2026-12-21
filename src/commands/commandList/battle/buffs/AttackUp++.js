@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ module.exports = class AttackUp extends BuffInterface {
 		this.id = 8;
 		this.name = 'Attack Up++';
 		this.debuff = false;
-		this.emoji = '<:attuppp:619405867548147712>';
+		this.emoji = '<:attuppp:1584596389948559481>';
 		this.statDesc = 'Increases all damage by **?%**. Cannot stack with other Attack Up++ buffs';
 		this.qualityList = [[40, 50]];
 	}

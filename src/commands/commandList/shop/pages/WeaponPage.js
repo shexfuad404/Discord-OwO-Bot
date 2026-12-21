@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,8 +9,8 @@ const PageClass = require('./../PageClass.js');
 
 const dailyWeaponUtil = require('../../battle/util/dailyWeaponUtil.js');
 const dateUtil = require('../../../../utils/dateUtil.js');
-const shardEmoji = '<:weaponshard:655902978712272917>';
-const crate = '<:crate:523771259302182922>';
+const shardEmoji = '<:weaponshard:1584595154310795446>';
+const crate = '<:crate:1584595105346752672>';
 
 module.exports = class WeaponPage extends PageClass {
 	constructor(p) {
@@ -61,9 +61,9 @@ module.exports = class WeaponPage extends PageClass {
 
 		// Add description text
 		embed.description =
-			'Use your Weapon Shards to purchase weapons and crates!\nWeapons are randomly generated every day!\n- **`owo buy {id}`** to buy a weapon\n- **`owo shop weapon`** to view the weapons\n';
+			'Use your Weapon Shards to purchase weapons and crates!\nWeapons are randomly generated every day!\n- **`umu buy {id}`** to buy a weapon\n- **`umu shop weapon`** to view the weapons\n';
 		embed.description += '═'.repeat(this.charLen + 2) + '\n' + result;
-		embed.author.name = 'OwO Shop: Weapons';
+		embed.author.name = 'UmU Shop: Weapons';
 
 		// Get remaining time
 		let timeUntil = dateUtil.afterMidnight();

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,12 +12,12 @@ class Curly extends Collectible {
 		super();
 
 		this.key = 'curly';
-		this.emoji = '<:curly:1098851508033962015>';
+		this.emoji = '<:curly:1584599376901443607>';
 		this.owners = ['384202884553768961', '778204442411008021'];
 		this.fullControl = true;
 		this.ownerOnly = true;
 		this.giveAmount = 1;
-		this.description = `Jerome Lester Horwitz, better known by his stage name Curly Howard, was an American comedian and actor.\nHe was well known for his high-pitched voice and vocal expressions ("nyuk-nyuk-nyuk!", "woob-woob-woob!", "soitenly!", "I'm a victim of soikemstance", and barking like a dog.\nHe was the younger brother of Stooges Moe Howard and Shemp Howard.\nFilm critics have cited Curly as the most popular member of the team.  His childlike mannerisms and natural comedic charm made him a hit with audiences, particularly children and women.\n(Combine with moe, shemp, and larry, to make a 3stooges.  Use the command:  owo curly nyuk.)`;
+		this.description = `Jerome Lester Horwitz, better known by his stage name Curly Howard, was an American comedian and actor.\nHe was well known for his high-pitched voice and vocal expressions ("nyuk-nyuk-nyuk!", "woob-woob-woob!", "soitenly!", "I'm a victim of soikemstance", and barking like a dog.\nHe was the younger brother of Stooges Moe Howard and Shemp Howard.\nFilm critics have cited Curly as the most popular member of the team.  His childlike mannerisms and natural comedic charm made him a hit with audiences, particularly children and women.\n(Combine with moe, shemp, and larry, to make a 3stooges.  Use the command:  umu curly nyuk.)`;
 		this.pluralName = 'Curlies';
 		this.singleName = 'Curly';
 		this.displayMsg = '?emoji? **| ?user?**, you have **?count? ?pluralName?**';
@@ -27,7 +27,7 @@ class Curly extends Collectible {
 		this.hasManualMerge = true;
 		this.manualMergeCommands = ['nyuk'];
 		this.mergeNeeded = 1;
-		this.mergeEmoji = '<:nyuk:1098851509099302962>';
+		this.mergeEmoji = '<:nyuk:1584599768351637585>';
 		this.mergeMsg =
 			'?emoji? **|** ?user?! `moe`, `shemp`, `larry`, and `curly` combined into **3stooges**!';
 		this.manualMergeData = 'nyuk';

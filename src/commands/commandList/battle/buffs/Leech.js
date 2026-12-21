@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ module.exports = class Leech extends BuffInterface {
 		this.id = 11;
 		this.name = 'Leech';
 		this.debuff = true;
-		this.emoji = '<:leech:1107927378816159754>';
+		this.emoji = '<:leech:1584596404565967032>';
 		this.statDesc =
 			'User who applied this debuff steals **?%** of incoming heals and **?%** of incoming replenishes.';
 		this.qualityList = [

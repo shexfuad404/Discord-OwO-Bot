@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class PhysicalResistance extends PassiveInterface {
 		this.name = 'Physical Resistance';
 		this.basicDesc = 'Increases your Physical Resistance';
 		this.emojis = [
-			'<:cpr:535290422730162177>',
-			'<:upr:535290423023763461>',
-			'<:rpr:535290422902390789>',
-			'<:epr:535290422738681884>',
-			'<:mpr:535290422910779411>',
-			'<:lpr:535290422554001410>',
-			'<:fpr:535290422793338880>',
+			'<:cpr:1584596674246877266>',
+			'<:upr:1584597105488691423>',
+			'<:rpr:1584597029479260196>',
+			'<:epr:1584596744853913722>',
+			'<:mpr:1584596956641239061>',
+			'<:lpr:1584596887321841788>',
+			'<:fpr:1584596815884451971>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.prEmoji}PR by **?%**`;
 		this.qualityList = [[15, 35]];

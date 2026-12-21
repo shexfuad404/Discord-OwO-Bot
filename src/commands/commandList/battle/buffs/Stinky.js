@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ module.exports = class Stinky extends BuffInterface {
 		this.id = 12;
 		this.name = 'Stinky';
 		this.debuff = true;
-		this.emoji = '<:stinky:1154636430937698364>';
+		this.emoji = '<:stinky:1584596413503774760>';
 		this.statDesc = `Prevents any future buffs *AND* debuffs to be applied to this animal. On success, deal **?%** ${WeaponInterface.magEmoji}MAG to the animal.`;
 		this.qualityList = [[20, 50]];
 	}

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Vert extends Collectible {
 		super();
 
 		this.key = 'vert';
-		this.emoji = '<:vert:1056448345251512360>';
+		this.emoji = '<:vert:1584600167141609714>';
 		this.owners = ['963635559266390066'];
 		this.fullControl = false;
 		this.ownerOnly = true;

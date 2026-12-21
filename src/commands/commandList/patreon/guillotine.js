@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -20,9 +20,9 @@ module.exports = new CommandInterface({
 
 	desc: 'A custom command created by ?665648471340220430?!',
 
-	example: ['owo guillotine @user'],
+	example: ['umu guillotine @user'],
 
-	related: ['owo hug'],
+	related: ['umu hug'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

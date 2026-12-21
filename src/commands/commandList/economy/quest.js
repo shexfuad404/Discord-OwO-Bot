@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -23,7 +23,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Grab a quest everyday! Complete them to earn rewards! You also have one quest reroll per day! You can earn a new quest after 12am PST',
 
-	example: ['owo quest', 'owo quest rr 1', 'owo quest lock 1', 'owo quest unlock 1'],
+	example: ['umu quest', 'umu quest rr 1', 'umu quest lock 1', 'umu quest unlock 1'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -294,10 +294,10 @@ function parseQuests(id, result, afterMid, quest) {
 	for (let i = 0; i < result.length; i++) {
 		const texts = parseQuest(result[i]);
 		text += `**${i + 1}. ${texts.text}**`;
-		text += `<:blank:427371936482328596>\`‣ Reward:\` ${texts.reward}`;
-		text += `\n<:blank:427371936482328596>\`‣ Progress: [${texts.progress}]\`\n`;
+		text += `<:blank:1584595081044689029>\`‣ Reward:\` ${texts.reward}`;
+		text += `\n<:blank:1584595081044689029>\`‣ Progress: [${texts.progress}]\`\n`;
 		if (texts.locked) {
-			text += '<:blank:427371936482328596>`‣ 🔒 Locked`\n';
+			text += '<:blank:1584595081044689029>`‣ 🔒 Locked`\n';
 		}
 	}
 
@@ -311,14 +311,14 @@ function parseQuest(questInfo) {
 	let reward, text, progress;
 
 	if (questInfo.prize == 'cowoncy') {
-		reward = global.toFancyNum(quest.cowoncy[questInfo.level]) + ' <:cowoncy:416043450337853441>';
+		reward = global.toFancyNum(quest.cowoncy[questInfo.level]) + ' <:cowoncy_3441:1584596423515709624>';
 	} else if (questInfo.prize == 'lootbox') {
-		reward = '<:box:427352600476647425>'.repeat(quest.lootbox[questInfo.level]);
+		reward = '<:box_7425:1584596420521107466>'.repeat(quest.lootbox[questInfo.level]);
 	} else if (questInfo.prize == 'crate') {
-		reward = '<:crate:523771259302182922>'.repeat(quest.crate[questInfo.level]);
+		reward = '<:crate:1584595105346752672>'.repeat(quest.crate[questInfo.level]);
 	} else if (questInfo.prize == 'shards') {
 		reward =
-			global.toFancyNum(quest.shards[questInfo.level]) + ' <:weaponshard:655902978712272917>';
+			global.toFancyNum(quest.shards[questInfo.level]) + ' <:weaponshard:1584595154310795446>';
 	}
 
 	let count = quest.count[questInfo.level];
@@ -339,8 +339,8 @@ function parseQuest(questInfo) {
 		case 'gamble':
 			text = 'Gamble ' + count + ' times!';
 			break;
-		case 'owo':
-			text = "Say 'owo' " + count + ' times!';
+		case 'umu':
+			text = "Say 'umu' " + count + ' times!';
 			break;
 		case 'emoteTo':
 			text = 'Use an action command on someone ' + count + ' times!';

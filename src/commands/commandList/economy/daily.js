@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -29,7 +29,7 @@ module.exports = new CommandInterface({
 
 	example: [],
 
-	related: ['owo money'],
+	related: ['umu money'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 
@@ -115,14 +115,14 @@ function finalizeText(
 		alterInfo.announcement = true;
 	}
 
-	let text = `${moneyEmoji} **| ${p.getName()}**, Here is your daily **<:cowoncy:416043450337853441> ${gain} Cowoncy**!`;
+	let text = `${moneyEmoji} **| ${p.getName()}**, Here is your daily **<:cowoncy_3441:1584596423515709624> ${gain} Cowoncy**!`;
 
 	if (streak - 1 > 0) {
 		text += `\n${p.config.emoji.blank} **|** You're on a **${streak - 1} daily streak**!`;
 		alterInfo.streak = streak - 1;
 	}
 	if (extra > 0) {
-		text += `\n${p.config.emoji.blank} **|** You got an extra **${extra} Cowoncy** for being a <:patreon:449705754522419222> Patreon!`;
+		text += `\n${p.config.emoji.blank} **|** You got an extra **${extra} Cowoncy** for being a <:patreon:1584596435280863323> Patreon!`;
 		alterInfo.amount += extra;
 	}
 
@@ -179,7 +179,7 @@ async function executeQuery(
 	p.logger.incr('cowoncy', gain + extra, { type: 'daily' }, p.msg);
 
 	let embed, components;
-	if (showAnnouncement && rows[0][0].url) {
+	if (showAnnouncement && rows?.[0]?.[0]?.url) {
 		embed = {
 			image: { url: rows[0][0].url },
 			color: p.config.embed_color,
@@ -449,7 +449,7 @@ async function checkMarriage(p, marriage) {
 	let ring = rings[marriage.rid];
 	let text = `\n${ring.emoji}** |** You and ${
 		so ? so.username : 'your partner'
-	} received <:cowoncy:416043450337853441> **${totalGain} Cowoncy** and `;
+	} received <:cowoncy_3441:1584596423515709624> **${totalGain} Cowoncy** and `;
 
 	let count = 1;
 	if (p.event.isValentines()) {

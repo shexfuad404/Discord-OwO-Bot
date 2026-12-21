@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Stitch extends Collectible {
 		super();
 
 		this.key = 'stitch';
-		this.emoji = '<a:stitch:1288009365906915340>';
+		this.emoji = '<a:stitch_5340:1584600063227859046>';
 		this.owners = ['942100445105647686', '638420840765063178'];
 		this.pluralName = 'Stitch';
 		this.singleName = 'Stitch';

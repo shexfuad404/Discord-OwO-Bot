@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:donut:737165800275968010>';
+const emoji = '<a:donut:1584599434032062556>';
 const owner = '575555630312456193';
 const data = 'donut';
 const plural = 'donuts';
@@ -80,6 +80,6 @@ async function give(p, user) {
 	p.send(
 		`${emoji} **| ${
 			user.username
-		}**, ${p.getName()} sent you 2 donuts to dunk in your coffee <a:coffee:737166368125878312>`
+		}**, ${p.getName()} sent you 2 donuts to dunk in your coffee <a:coffee_8312:1584599326603214920>`
 	);
 }

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class WeaponPoint extends PassiveInterface {
 		this.name = 'Weapon Point';
 		this.basicDesc = 'Increases your Weapon Points';
 		this.emojis = [
-			'<:cwp:535290421207629825>',
-			'<:uwp:535290422151610369>',
-			'<:rwp:535290422335897600>',
-			'<:ewp:535290421593636874>',
-			'<:mwp:535290421807415297>',
-			'<:lwp:535290421887369216>',
-			'<:fwp:535290421237252107>',
+			'<:cwp:1584596698393743390>',
+			'<:uwp:1584597133925941449>',
+			'<:rwp:1584597052648726630>',
+			'<:ewp:1584596766987133039>',
+			'<:mwp:1584596978816258048>',
+			'<:lwp:1584596910348435548>',
+			'<:fwp:1584596839930265722>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.wpEmoji}WP by **?%**`;
 		this.qualityList = [[10, 30]];

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:butterfly:956490290817015828>';
+const emoji = '<a:butterfly_5828:1584599234378866820>';
 const owner = '692146302284202134';
 const owner2 = '460987842961866762';
 const data = 'butterfly3';

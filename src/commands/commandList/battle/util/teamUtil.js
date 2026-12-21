@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -68,7 +68,7 @@ exports.addMember = async function (p, animal, pos) {
 	}
 	if (!pos) {
 		p.errorMsg(
-			', Your team is full! Please specify a position with `owo team add {animal} {position}`!',
+			', Your team is full! Please specify a position with `umu team add {animal} {position}`!',
 			5000
 		);
 		return;
@@ -245,7 +245,7 @@ exports.renameTeam = async function (p, teamName) {
 			p.replaceMentions(`, You successfully changed your team name to: **${name}**`)
 		);
 	} else {
-		p.errorMsg(", You don't have a team! Please set one with `owo team add {animal}`", 5000);
+		p.errorMsg(", You don't have a team! Please set one with `umu team add {animal}`", 5000);
 	}
 };
 
@@ -367,7 +367,7 @@ const createTeamEmbed = (exports.createTeamEmbed = function (p, team, other = {}
 		for (let j = 0; j < team.length; j++) if (team[j].pos == i) animal = team[j];
 		if (!animal) {
 			title += 'none';
-			body = '*`owo team add {animal} ' + i + '`*';
+			body = '*`umu team add {animal} ' + i + '`*';
 		} else {
 			let hp = ('' + Math.ceil(animal.stats.hp[1] + animal.stats.hp[3])).padStart(digits, '0');
 			let wp = ('' + Math.ceil(animal.stats.wp[1] + animal.stats.wp[3])).padStart(digits, '0');
@@ -384,7 +384,7 @@ const createTeamEmbed = (exports.createTeamEmbed = function (p, team, other = {}
 				animal.stats.xp[0]
 			)}/${p.global.toFancyNum(
 				animal.stats.xp[1]
-			)}]\`\n<:hp:531620120410456064> \`${hp}\` <:wp:531620120976687114> \`${wp}\`\n<:att:531616155450998794> \`${att}\` <:mag:531616156231139338> \`${mag}\`\n<:pr:531616156222488606> \`${pr}\` <:mr:531616156226945024> \`${mr}\`\n`;
+			)}]\`\n<:hp:1584595805329694720> \`${hp}\` <:wp:1584595954449907834> \`${wp}\`\n<:att:1584595783834017873> \`${att}\` <:mag:1584595810841133178> \`${mag}\`\n<:pr:1584595819766743130> \`${pr}\` <:mr:1584595813924077749> \`${mr}\`\n`;
 			let weapon = animal.weapon;
 			if (weapon) {
 				body += `\`${weapon.uwid}\` ${weapon.rank.emoji} ${weapon.emoji} `;
@@ -404,7 +404,7 @@ const createTeamEmbed = (exports.createTeamEmbed = function (p, team, other = {}
 			icon_url: p.msg.author.avatarURL,
 		},
 		description:
-			'`owo team add {animal} {pos}` Add an animal to your team\n`owo team remove {pos}` Removes an animal from your team\n`owo team rename {name}` Renames your team\n`owo rename {animal} {name}` Rename an animal\n`owo setteam {teamNum}` to set multiple teams',
+			'`umu team add {animal} {pos}` Add an animal to your team\n`umu team remove {pos}` Removes an animal from your team\n`umu team rename {name}` Renames your team\n`umu rename {animal} {name}` Rename an animal\n`umu setteam {teamNum}` to set multiple teams',
 		color: p.config.embed_color,
 		footer: {
 			text: `Current Streak: ${streak} | Highest Streak: ${highestStreak}`,

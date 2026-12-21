@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,7 +8,7 @@
 const CommandInterface = require('../../CommandInterface.js');
 
 const fs = require('fs');
-const { createCanvas, Image } = require('canvas');
+const { createCanvas, Image } = require('../../../utils/canvasEngine.js');
 
 module.exports = new CommandInterface({
 	alias: ['spongebobchicken', 'schicken'],
@@ -17,7 +17,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Creates a spongebob chicken meme!',
 
-	example: ["owo spongebobchicken I don't like owo bot!"],
+	example: ["umu spongebobchicken I don't like umu bot!"],
 
 	related: [],
 

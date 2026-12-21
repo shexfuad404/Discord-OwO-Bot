@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -23,7 +23,7 @@ const ranks = [
 	['legendary', 'lw', 'legendaryweapons', 'legendaryweapon'],
 	['fabled', 'fable', 'fw', 'fabledweapons', 'fabledweapon', 'fableweapons', 'fableweapon'],
 ];
-const shardEmoji = '<:weaponshard:655902978712272917>';
+const shardEmoji = '<:weaponshard:1584595154310795446>';
 const dismantleEmoji = '🔨';
 const weaponUtil = require('./util/weaponUtil.js');
 const WeaponInterface = require('./WeaponInterface.js');
@@ -37,7 +37,7 @@ module.exports = new CommandInterface({
 
 	example: [''],
 
-	related: ['owo weapon'],
+	related: ['umu weapon'],
 
 	permissions: ['sendMessages', 'embedLinks', 'addReactions'],
 

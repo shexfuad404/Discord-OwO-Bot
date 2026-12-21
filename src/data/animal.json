@@ -3,7 +3,7 @@
 		"patreon": {
 			"rarity": 0.5,
 			"order": 5,
-			"emoji": "<:patreon:449705754522419222>",
+			"emoji": "<:patreon:1584596435280863323>",
 			"alias": ["p"],
 			"price": 1000,
 			"points": 500,
@@ -14,7 +14,7 @@
 		"cpatreon": {
 			"rarity": 0.01,
 			"order": 12,
-			"emoji": "<a:cpatreon:483053960337293321>",
+			"emoji": "<a:cpatreon:1584597472217538680>",
 			"alias": ["cp"],
 			"price": 50000,
 			"points": 25000,
@@ -25,7 +25,7 @@
 		"common": {
 			"rarity": 58.8489,
 			"order": 1,
-			"emoji": "<:common:416520037713838081>",
+			"emoji": "<:common:1584595786535280701>",
 			"alias": ["c"],
 			"price": 1,
 			"points": 1,
@@ -36,7 +36,7 @@
 		"uncommon": {
 			"rarity": 30,
 			"order": 2,
-			"emoji": "<:uncommon:416520056269176842>",
+			"emoji": "<:uncommon:1584595951287537813>",
 			"alias": ["u", "uc"],
 			"price": 3,
 			"points": 5,
@@ -47,7 +47,7 @@
 		"rare": {
 			"rarity": 10,
 			"order": 3,
-			"emoji": "<:rare:416520066629107712>",
+			"emoji": "<:rare:1584595948636606648>",
 			"alias": ["r"],
 			"price": 10,
 			"points": 20,
@@ -58,7 +58,7 @@
 		"epic": {
 			"rarity": 1,
 			"order": 4,
-			"emoji": "<:epic:416520722987614208>",
+			"emoji": "<:epic:1584595798610415747>",
 			"alias": ["e"],
 			"price": 250,
 			"points": 250,
@@ -69,7 +69,7 @@
 		"mythical": {
 			"rarity": 0.1,
 			"order": 7,
-			"emoji": "<:mythic:416520808501084162>",
+			"emoji": "<:mythic:1584595816897585162>",
 			"alias": ["m", "mythic"],
 			"price": 5000,
 			"points": 3000,
@@ -80,7 +80,7 @@
 		"legendary": {
 			"rarity": 0.05,
 			"order": 9,
-			"emoji": "<a:legendary:417955061801680909>",
+			"emoji": "<a:legendary:1584595808022560849>",
 			"alias": ["l", "legend"],
 			"price": 15000,
 			"points": 10000,
@@ -90,7 +90,7 @@
 		"fabled": {
 			"rarity": 0.001,
 			"order": 13,
-			"emoji": "<a:fabled:438857004493307907>",
+			"emoji": "<a:fabled:1584595802523701299>",
 			"alias": ["f"],
 			"price": 250000,
 			"points": 100000,
@@ -100,7 +100,7 @@
 		"hidden": {
 			"rarity": 0.0001,
 			"order": 14,
-			"emoji": "<a:hidden:459203677438083074>",
+			"emoji": "<a:hidden:1584597930369880144>",
 			"alias": ["h"],
 			"price": 1000000,
 			"points": 500000,
@@ -110,7 +110,7 @@
 		"special": {
 			"rarity": 0,
 			"order": 6,
-			"emoji": "<:special:427935192137859073>",
+			"emoji": "<:special:1584598849513717932>",
 			"alias": ["s"],
 			"price": 6000,
 			"points": 500,
@@ -121,7 +121,7 @@
 		"gem": {
 			"rarity": 0.01,
 			"order": 8,
-			"emoji": "<a:gem:510023576489951232>",
+			"emoji": "<a:gem:1584597860127613040>",
 			"alias": ["g"],
 			"price": 30000,
 			"points": 20000,
@@ -132,7 +132,7 @@
 		"bot": {
 			"rarity": 0,
 			"order": 10,
-			"emoji": "<a:botrank:716545289497870407>",
+			"emoji": "<a:botrank:1584597348745613436>",
 			"alias": ["b"],
 			"price": 50000,
 			"points": 30000,
@@ -143,7 +143,7 @@
 		"distorted": {
 			"rarity": 0.00025,
 			"order": 11,
-			"emoji": "<a:distorted:728812986147274835>",
+			"emoji": "<a:distorted:1584595117971607694>",
 			"alias": ["d"],
 			"price": 300000,
 			"points": 200000,

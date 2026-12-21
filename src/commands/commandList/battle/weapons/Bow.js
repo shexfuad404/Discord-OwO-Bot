@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class Bow extends WeaponInterface {
 		this.name = 'Bow';
 		this.basicDesc = 'An accurate bow that will deal alot of damage to a single opponent';
 		this.emojis = [
-			'<:cbow:535283611260420096>',
-			'<:ubow:535283613198188594>',
-			'<:rbow:535283613374349316>',
-			'<:ebow:535283614334844937>',
-			'<:mbow:535283613802168323>',
-			'<:lbow:535283613391126529>',
-			'<:fbow:535283614099832872>',
+			'<:cbow:1584600308280197372>',
+			'<:ubow:1584601571155779734>',
+			'<:rbow:1584601458257690675>',
+			'<:ebow:1584600399585738833>',
+			'<:mbow:1584600686325145642>',
+			'<:lbow:1584600593895391262>',
+			'<:fbow:1584600485481160854>',
 		];
 		this.pristineEmojis = [
-			'<:pcbow:1132227780919165034>',
-			'<:pubow:1132229449723678872>',
-			'<:prbow:1132229191652347904>',
-			'<:pebow:1132228078471479336>',
-			'<:pmbow:1132229018855428177>',
-			'<:plbow:1132228549663785050>',
-			'<:pfbow:1132228241684447322>',
+			'<:pcbow:1584600774309318800>',
+			'<:pubow:1584601361985704058>',
+			'<:prbow:1584601239533125805>',
+			'<:pebow:1584600864977592360>',
+			'<:pmbow:1584601131408162826>',
+			'<:plbow:1584601042736124126>',
+			'<:pfbow:1584600955666563225>',
 		];
-		this.defaultEmoji = '<:bow:538196864277807105>';
+		this.defaultEmoji = '<:bow:1584600297634926632>';
 		this.statDesc = 'Deals **?%** of your ' + WeaponInterface.strEmoji + 'STR to a random opponent';
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

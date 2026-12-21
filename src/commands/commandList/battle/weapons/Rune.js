@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,26 +14,26 @@ module.exports = class Rune extends WeaponInterface {
 		this.disabled = true;
 		this.name = 'Rune of the Forgotten';
 		this.basicDesc =
-			'This item is rewarded to those who played owo bot before the new battle update!\nThis item will increase all stats.';
+			'This item is rewarded to those who played umu bot before the new battle update!\nThis item will increase all stats.';
 		this.emojis = [
-			'<:crune:543662985558884363>',
-			'<:urune:543662986384900107>',
-			'<:rrune:543662986565255168>',
-			'<:erune:543662986393419787>',
-			'<:mrune:543662986749804544>',
-			'<:lrune:543662986837884928>',
-			'<:frune:543662986753998874>',
+			'<:crune_4363:1584600365662474300>',
+			'<:urune:1584601630278553732>',
+			'<:rrune:1584601519997591632>',
+			'<:erune:1584600453717696653>',
+			'<:mrune:1584600737013436506>',
+			'<:lrune_4928:1584600651973918820>',
+			'<:frune:1584600546499629116>',
 		];
 		this.pristineEmojis = [
-			'<:pcrune:1132227956719243274>',
-			'<:purune:1132229532796067890>',
-			'<:prrune:1132229387530551347>',
-			'<:perune:1132228205034610768>',
-			'<:pmrune:1132229127471112295>',
-			'<:plrune:1132228937397846068>',
-			'<:pfrune:1132228364866965554>',
+			'<:pcrune:1584600826515820675>',
+			'<:purune:1584601423180595244>',
+			'<:prrune:1584601308416057416>',
+			'<:perune:1584600921634119832>',
+			'<:pmrune:1584601194163208272>',
+			'<:plrune:1584601092883353641>',
+			'<:pfrune:1584601005931110464>',
 		];
-		this.defaultEmoji = '<:rune:543662986431037481>';
+		this.defaultEmoji = '<:rune:1584601539639640134>';
 		this.statDesc =
 			'Increase ALL stats by ?%, and changes your physical attacks to do 65% STR and 65% MAG as TRUE damage. This weapon does not have an active ability.';
 		this.availablePassives = [];

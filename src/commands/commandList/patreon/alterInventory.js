@@ -1,16 +1,16 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 const alterUtils = require('../../../utils/alterUtils.js');
 
-const _blank = '<:blank:427371936482328596>';
+const _blank = '<:blank:1584595081044689029>';
 const gems = require('../../../data/gems.json').gems;
 const emojis = {
-	box: '<:box:427352600476647425>',
-	crate: '<:crate:523771259302182922>',
+	box: '<:box_7425:1584596420521107466>',
+	crate: '<:crate:1584595105346752672>',
 	wallpaper: '🖼️',
 	photo: '🖼',
 };
@@ -53,34 +53,34 @@ async function checkDb(p, info) {
 
 function grace(text) {
 	let newEmojis = {
-		cgem1: '<:LoveDigivice:686456567419502622>',
-		ugem1: '<:CourageDigivice:686456568056774687>',
-		rgem1: '<:SincerityDigivice:686456568299913236>',
-		egem1: '<:FriendshipDigivice:686456567511777320>',
-		mgem1: '<:KnowledgeDigivice:686456567738007552>',
-		lgem1: '<:HopeDigivice:686456568748834816>',
-		fgem1: '<:LightDigivice:686456568329404436>',
+		cgem1: '<:LoveDigivice:1584598045390282903>',
+		ugem1: '<:CourageDigivice:1584597461845016616>',
+		rgem1: '<:SincerityDigivice:1584598795457527950>',
+		egem1: '<:FriendshipDigivice:1584597813248135332>',
+		mgem1: '<:KnowledgeDigivice:1584597973000654848>',
+		lgem1: '<:HopeDigivice:1584597948107464845>',
+		fgem1: '<:LightDigivice:1584598024137744415>',
 
-		cgem3: '<:LoveDigicrest:686456648708915282>',
-		ugem3: '<:CourageDigicrest:686456648348467210>',
-		rgem3: '<:SincerityDigicrest:686456648457388032>',
-		egem3: '<:FriendshipDigicrest:686456648675491865>',
-		mgem3: '<:KnowledgeDigicrest:686456648973549599>',
-		lgem3: '<:HopeDigicrest:686456648796995595>',
-		fgem3: '<:LightDigicrest:686456649074212864>',
+		cgem3: '<:LoveDigicrest:1584598041938370693>',
+		ugem3: '<:CourageDigicrest:1584597458275541174>',
+		rgem3: '<:SincerityDigicrest:1584598791787642910>',
+		egem3: '<:FriendshipDigicrest:1584597809561206947>',
+		mgem3: '<:KnowledgeDigicrest:1584597965685923940>',
+		lgem3: '<:HopeDigicrest:1584597944487772220>',
+		fgem3: '<:LightDigicrest:1584598020647952384>',
 
-		cgem4: '<:SoraD3:686456689905762306>',
-		ugem4: '<:TaichiD3:686456687682519056>',
-		rgem4: '<:MimiD3:686456690207621161>',
-		egem4: '<:YamatoD3:686456690182586368>',
-		mgem4: '<:IzumiD3:686456690186387496>',
-		lgem4: '<:TakeruD3:686456687363751937>',
-		fgem4: '<:HikariD3:686456689225891901>',
+		cgem4: '<:SoraD3:1584598802654830592>',
+		ugem4: '<:TaichiD3:1584598920435204197>',
+		rgem4: '<:MimiD3:1584598090244165662>',
+		egem4: '<:YamatoD3:1584599093286535218>',
+		mgem4: '<:IzumiD3:1584597957058236618>',
+		lgem4: '<:TakeruD3:1584598923727601755>',
+		fgem4: '<:HikariD3:1584597933851148409>',
 
-		box: '<:Lootbox:691662873574768711>',
-		crate: '<:WeaponCrate:691662214070796328>',
-		wallpaper: '<:Background:686845466582974470>',
-		photo: '<:photo:792918613194440724>',
+		box: '<:Lootbox:1584598035394990162>',
+		crate: '<:WeaponCrate:1584599024659603476>',
+		wallpaper: '<:Background:1584597289547342004>',
+		photo: '<:photo:1584598617182834809>',
 	};
 	for (let i in newEmojis) {
 		text = text.replace(emojis[i], newEmojis[i]);
@@ -145,7 +145,7 @@ function dadada(p, info) {
 		image: {
 			url: 'https://cdn.discordapp.com/attachments/961392039482753064/1004148773582295070/DA43901A-C66C-460A-AC6F-9DF885F253AB.gif',
 		},
-		description: `**<a:heart:1016125455511851068> 𝔻𝕒𝕕𝕒’𝕤 𝕚𝕟𝕧𝕖𝕟𝕥𝕠𝕣𝕪 <a:heart:1016125455511851068>**\n${info.inv}`,
+		description: `**<a:heart_1068:1584597906147643503> 𝔻𝕒𝕕𝕒’𝕤 𝕚𝕟𝕧𝕖𝕟𝕥𝕠𝕣𝕪 <a:heart_1068:1584597906147643503>**\n${info.inv}`,
 	};
 	return { embed };
 }

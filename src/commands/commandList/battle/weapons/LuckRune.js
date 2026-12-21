@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,24 +15,24 @@ module.exports = class LuckRune extends WeaponInterface {
 		this.name = 'Rune of Luck';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:clrune:1223813020824899624>',
-			'<:ulrune:1223813100457693184>',
-			'<:rlrune:1223813099044212836>',
-			'<:elrune:1223813022288445460>',
-			'<:mlrune:1223813027309162526>',
-			'<:llrune:1223813024847102012>',
-			'<:flrune:1223813023613849703>',
+			'<:clrune:1584600340760895658>',
+			'<:ulrune:1584601605595078837>',
+			'<:rlrune:1584601497671565514>',
+			'<:elrune:1584600433005957350>',
+			'<:mlrune:1584600715551187049>',
+			'<:llrune:1584600626556313692>',
+			'<:flrune:1584600522076327956>',
 		];
 		this.pristineEmojis = [
-			'<:pclrune:1223813019503562772>',
-			'<:pulrune:1223813097438052383>',
-			'<:prlrune:1223813095793754222>',
-			'<:pelrune:1223813102139871273>',
-			'<:pmlrune:1223813094502039652>',
-			'<:pllrune:1223813093121855610>',
-			'<:pflrune:1223813091712569426>',
+			'<:pclrune:1584600802725601341>',
+			'<:pulrune:1584601397628895374>',
+			'<:prlrune:1584601273867440238>',
+			'<:pelrune:1584600892844544051>',
+			'<:pmlrune:1584601170012414074>',
+			'<:pllrune:1584601069604839524>',
+			'<:pflrune:1584600982061580419>',
 		];
-		this.defaultEmoji = '<:lrune:1223813026004598795>';
+		this.defaultEmoji = '<:lrune_8795:1584600648861880501>';
 		this.statDesc =
 			'Punches a random enemy 5 times. Each punch randomly deals either a percentage of your ' +
 			WeaponInterface.strEmoji +

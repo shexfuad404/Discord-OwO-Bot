@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,9 +15,9 @@ module.exports = new CommandInterface({
 
 	args: '{setguild|unsetguild|previous|emoji1 emoji2 emoji3...}',
 
-	desc: "Enlarge an emoji! You can list multiple emojis are use the 'previous' keyword to enlarge an emoji from the message above you!\nYou can also steal emojis if you use 'owo emoji setguild'.",
+	desc: "Enlarge an emoji! You can list multiple emojis are use the 'previous' keyword to enlarge an emoji from the message above you!\nYou can also steal emojis if you use 'umu emoji setguild'.",
 
-	example: ['owo emoji previous', 'owo emoji setguild'],
+	example: ['umu emoji previous', 'umu emoji setguild'],
 
 	related: [],
 

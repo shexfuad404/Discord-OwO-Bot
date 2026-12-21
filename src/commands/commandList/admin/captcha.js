@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -10,8 +10,8 @@ const CommandInterface = require('../../CommandInterface.js');
 let captcha;
 try {
 	captcha = require('../../../../../tokens/captcha.js');
-} catch (err) {
-	console.error('Could not find captcha.js admin captcha command will not work');
+} catch {
+	captcha = null;
 }
 
 module.exports = new CommandInterface({
@@ -20,6 +20,9 @@ module.exports = new CommandInterface({
 	owner: true,
 
 	execute: async function (p) {
+		if (!captcha || typeof captcha.gen !== 'function') {
+			return p.errorMsg(' Captcha module is not configured on this instance.');
+		}
 		const opts = {};
 		if (p.args[0] == 'link') {
 			opts.forceUrl = true;

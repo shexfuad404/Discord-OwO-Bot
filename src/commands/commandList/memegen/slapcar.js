@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,7 +9,7 @@ const CommandInterface = require('../../CommandInterface.js');
 
 const fs = require('fs');
 const request = require('request');
-const { createCanvas, Image } = require('canvas');
+const { createCanvas, Image } = require('../../../utils/canvasEngine.js');
 const textBoxHeight = 100;
 
 module.exports = new CommandInterface({
@@ -19,7 +19,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Creates a *slaps roof of car* meme! You can also tag a user after your text to use their image instead',
 
-	example: ['owo slapcar This badboy can fit so much coffee @Scuttler', 'owo slapcar I slap cars'],
+	example: ['umu slapcar This badboy can fit so much coffee @Scuttler', 'umu slapcar I slap cars'],
 
 	related: [],
 

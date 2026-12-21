@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class PDagger extends WeaponInterface {
 		this.name = 'Poison Dagger';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cpdagger:572285295177891843>',
-			'<:updagger:572285295769157632>',
-			'<:rpdagger:572285295781871616>',
-			'<:epdagger:572285295773351966>',
-			'<:mpdagger:572285295761031171>',
-			'<:lpdagger:572285296188850176>',
-			'<:fpdagger:572285296184393738>',
+			'<:cpdagger:1584600350839799959>',
+			'<:updagger:1584601618899275980>',
+			'<:rpdagger:1584601508236763217>',
+			'<:epdagger:1584600443621875742>',
+			'<:mpdagger:1584600727077261483>',
+			'<:lpdagger:1584600638401159218>',
+			'<:fpdagger:1584600533182845038>',
 		];
 		this.pristineEmojis = [
-			'<:pcpdag:1132227952772403210>',
-			'<:pupdag:1132229528685662250>',
-			'<:prpdag:1132229384393203762>',
-			'<:pepdag:1132228202694197330>',
-			'<:pmpdag:1132229064506212433>',
-			'<:plpdag:1132228933031571476>',
-			'<:pfpdag:1132228361222115359>',
+			'<:pcpdag:1584600814805057649>',
+			'<:pupdag:1584601408995598346>',
+			'<:prpdag:1584601286530306159>',
+			'<:pepdag:1584600908761665636>',
+			'<:pmpdag:1584601180024344677>',
+			'<:plpdag:1584601080946499625>',
+			'<:pfpdag:1584600995579568290>',
 		];
-		this.defaultEmoji = '<:pdagger:572285296272736256>';
+		this.defaultEmoji = '<:pdagger:1584600854512664636>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.strEmoji +

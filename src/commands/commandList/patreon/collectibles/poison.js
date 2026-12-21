@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,14 +12,14 @@ class Poison extends Collectible {
 		super();
 
 		this.key = 'poison';
-		this.emoji = '<a:poison:1033642058637910066>';
+		this.emoji = '<a:poison_0066:1584599845057069147>';
 		this.owners = ['665417324949405706'];
 		this.fullControl = true;
 		this.ownerOnly = false;
 		this.dailyOnly = true;
 		this.giveAmount = 2;
 		this.description =
-			"Love could be labeled poison and we'd drink it anyways.\n\nSubcommands: owo poison mix";
+			"Love could be labeled poison and we'd drink it anyways.\n\nSubcommands: umu poison mix";
 		this.displayMsg = [
 			'?emoji? **| ?user?**, you currently have ?count? poison?plural? ?emoji? and ?mergeCount? poison ivy ?mergeEmoji?! Toxins are running through your veins.',
 			'?emoji? **| ?user?**, you currently have ?count? poison?plural? ?emoji? and ?mergeCount? poison ivy ?mergeEmoji?! Oh you poor thing! Are you still okay?',
@@ -32,16 +32,16 @@ class Poison extends Collectible {
 			"?emoji? **| ?receiver?**, you are the poison I'm addicted to.",
 		];
 		this.dailyLimitMsg =
-			'<:poison:1079735825127964702> **| ?user?** has already been poisoned today. Have some mercy and find another target!';
+			'<:poison_4702:1584599848920027186> **| ?user?** has already been poisoned today. Have some mercy and find another target!';
 
 		this.hasManualMerge = true;
 		this.manualMergeCommands = ['mix'];
 		this.mergeNeeded = 3;
-		this.mergeEmoji = '<:ivy:1079729952351584306>';
+		this.mergeEmoji = '<:ivy:1584599582757748746>';
 		this.mergeMsg = [
 			'?mergeEmoji? **|** You have collected 3 poisons and turned them into a Poison Ivy ?mergeEmoji? "Leaves of three, let it be"',
 			'?mergeEmoji? **|** You have saved yourself from further intoxication. 3 of your poisons turned into a Poison Ivy ?mergeEmoji?',
-			'?mergeEmoji? **|** Your bottles of poison got knocked over and it spilled all over the floor <:skull:1079730834799607888> Better luck next time.',
+			'?mergeEmoji? **|** Your bottles of poison got knocked over and it spilled all over the floor <:skull:1584600007229579374> Better luck next time.',
 		];
 		this.manualMergeData = 'poison_ivy';
 

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,6 +8,7 @@
 const request = require('request');
 const rings = require('../../../../data/rings.json');
 const levels = require('../../../../utils/levels.js');
+const canvasEngine = require('../../../../utils/canvasEngine.js');
 const animalUtil = require('../../battle/util/animalUtil.js');
 const offsetID = 200;
 const settingEmoji = '⚙';
@@ -15,6 +16,13 @@ const settingEmoji = '⚙';
 var display = (exports.display = async function (p, user) {
 	/* Construct json for POST request */
 	let info = await generateJson(p, user);
+
+	if (!process.env.GEN_API_HOST) {
+		const buffer = await canvasEngine.generateProfileCard(info);
+		const saved = await canvasEngine.saveImage('profile', buffer);
+		return saved.url;
+	}
+
 	info.password = process.env.GEN_PASS;
 
 	/* Returns a promise to avoid callback hell */
@@ -79,7 +87,11 @@ async function generateJson(p, user) {
 	if (cookie) info.push(cookie);
 	if (marriage) info.push(marriage);
 
+	const wallet = require('../../gamble/gambleWallet.js');
+	const rawBal = await wallet.getBalance(p, user.id).catch(() => 0);
+
 	return {
+		isOwner: String(user.id) === String(p.config?.owner || ''),
 		theme: {
 			background: background.id,
 			name_color: background.color,
@@ -90,14 +102,16 @@ async function generateJson(p, user) {
 			avatarURL,
 			name: p.getName(user),
 			title,
+			about: aboutme,
 		},
 		aboutme,
 		level,
 		info,
 		team,
-		rank,
-		cookie,
-		marriage,
+		rank: rank?.text || '#1',
+		cowoncy: p.global.toFancyNum(rawBal),
+		cookie: cookie?.text || '0',
+		marriage: marriage?.text || marriage?.name || 'Single',
 	};
 }
 
@@ -203,7 +217,7 @@ async function getInfo(p, user) {
 	let result = await p.query(sql);
 	let info = {
 		about: "I'm just a plain human.",
-		title: 'An OwO Bot User',
+		title: 'An UmU Bot User',
 	};
 	if (result[0]) {
 		if (result[0].about) info.about = result[0].about;
@@ -218,6 +232,29 @@ async function getInfo(p, user) {
 
 var displayProfile = (exports.displayProfile = async function (p, user) {
 	try {
+		if (!process.env.GEN_API_HOST) {
+			const info = await generateJson(p, user);
+			const data = await canvasEngine.generateProfileCard(info);
+			const embedColor =
+				info.theme?.accent && /^#[0-9a-fA-F]{6}$/.test(info.theme.accent)
+					? parseInt(info.theme.accent.slice(1), 16)
+					: p.config.embed_color;
+			const embed = {
+				color: embedColor,
+				author: {
+					name: `${info.user.name}'s Profile`,
+					icon_url: user.avatarURL || undefined,
+				},
+				image: { url: 'attachment://profile.png' },
+				footer: {
+					text: 'UmU Bot • Customize with umu profile set [about|title|accent]',
+					icon_url: p.client.user?.avatarURL || undefined,
+				},
+				timestamp: new Date().toISOString(),
+			};
+			await p.send({ embeds: [embed] }, null, { file: data, name: 'profile.png' });
+			return;
+		}
 		let uuid = await display(p, user);
 		let url = `${process.env.GEN_HOST}/profile/${uuid}.png`;
 		let data = await p.DataResolver.urlToBuffer(url);
@@ -233,14 +270,14 @@ var displayProfile = (exports.displayProfile = async function (p, user) {
 exports.editBackground = async function (p) {
 	// Arg check
 	if (p.args.length < 3) {
-		p.errorMsg(', the correct command is `owo profile set wallpaper {wallpaperID}`', 3000);
+		p.errorMsg(', the correct command is `umu profile set wallpaper {wallpaperID}`', 3000);
 		return;
 	}
 
 	// parse bid
 	let bid = p.args[2];
 	if (!p.global.isInt(bid)) {
-		p.errorMsg(', the correct command is `owo profile set wallpaper {wallpaperID}`', 3000);
+		p.errorMsg(', the correct command is `umu profile set wallpaper {wallpaperID}`', 3000);
 		return;
 	}
 	bid = parseInt(bid) - offsetID;
@@ -249,7 +286,7 @@ exports.editBackground = async function (p) {
 	let sql = `SELECT u.uid,b.* FROM user u INNER JOIN user_backgrounds ub ON u.uid = ub.uid INNER JOIN backgrounds b ON ub.bid = b.bid WHERE u.id = ${p.msg.author.id} AND ub.bid = ${bid}`;
 	let result = await p.query(sql);
 	if (!result[0]) {
-		p.errorMsg(", You don't have a wallpaper with this id! Please buy one from `owo shop`!", 3000);
+		p.errorMsg(", You don't have a wallpaper with this id! Please buy one from `umu shop`!", 3000);
 		return;
 	}
 
@@ -261,7 +298,7 @@ exports.editBackground = async function (p) {
 
 exports.editAbout = async function (p) {
 	if (p.args.length < 3) {
-		p.errorMsg(', Invalid arguments! Please use `owo profile set about {text}`', 6000);
+		p.errorMsg(', Invalid arguments! Please use `umu profile set about {text}`', 6000);
 		return;
 	}
 
@@ -281,7 +318,7 @@ exports.editAbout = async function (p) {
 
 exports.editTitle = async function (p) {
 	if (p.args.length < 3) {
-		p.errorMsg(', Invalid arguments! Please use `owo profile set title {text}`', 6000);
+		p.errorMsg(', Invalid arguments! Please use `umu profile set title {text}`', 6000);
 		return;
 	}
 
@@ -301,7 +338,7 @@ exports.editTitle = async function (p) {
 
 exports.editAccent = async function (p) {
 	if (p.args.length < 3) {
-		p.errorMsg(', Invalid arguments! Please use `owo profile set accent {#rgb}`', 6000);
+		p.errorMsg(', Invalid arguments! Please use `umu profile set accent {#rgb}`', 6000);
 		return;
 	}
 
@@ -332,7 +369,7 @@ exports.editAccent = async function (p) {
 
 exports.editAccent2 = async function (p) {
 	if (p.args.length < 3) {
-		p.errorMsg(', Invalid arguments! Please use `owo profile set accent2 {#rgb}`', 6000);
+		p.errorMsg(', Invalid arguments! Please use `umu profile set accent2 {#rgb}`', 6000);
 		return;
 	}
 

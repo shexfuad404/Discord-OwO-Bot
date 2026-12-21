@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -10,7 +10,7 @@ const CommandInterface = require('../../CommandInterface.js');
 const beehiveUtil = require('./util/beehiveUtil.js');
 
 const honeyEmoji = '🍯';
-const combEmoji = '<:comb:1113724195155738675>';
+const combEmoji = '<:comb:1584600261618311209>';
 
 module.exports = new CommandInterface({
 	alias: ['beehive', 'hive', 'bh'],
@@ -19,7 +19,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Display your pride-ful bees! These bees can only be obtained during certain weeks of pride month.',
 
-	example: ['owo beehive'],
+	example: ['umu beehive'],
 
 	related: [],
 

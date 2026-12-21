@@ -1,12 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
 const weeb = require('weeb.js');
-const sh = new weeb('Wolke ' + process.env.WEEBSH_TOKEN, 'owo/1.0');
+const sh = new weeb('Wolke ' + process.env.WEEBSH_TOKEN, 'umu/1.0');
 
 /**
  * Gets an image from weeb.sh
@@ -42,7 +42,7 @@ exports.grab = function (p, ptype, ftype, text, notsfw, retry) {
 				this.grab(p, ptype, ftype == 'jpg' ? 'png' : 'jpg', text, notsfw, false);
 			} else
 				p.errorMsg(
-					", I couldn't find that image type! :c\nType `owo help gif` for the list of types!",
+					", I couldn't find that image type! :c\nType `umu help gif` for the list of types!",
 					3000
 				);
 		});

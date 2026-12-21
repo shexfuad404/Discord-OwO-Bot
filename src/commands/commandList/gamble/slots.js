@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,14 +9,14 @@ const CommandInterface = require('../../CommandInterface.js');
 
 const maxBet = 250000;
 const slots = [
-	'<:eggplant:417475705719226369>',
-	'<:heart:417475705899712522>',
-	'<:cherry:417475705178161162>',
-	'<:cowoncy:417475705912426496>',
-	'<:o_:417475705899843604>',
-	'<:w_:417475705920684053>',
+	'<:eggplant:1584596454272667839>',
+	'<:heart_2522:1584596461709033616>',
+	'<:cherry:1584596438179119225>',
+	'<:cowoncy_6496:1584596445544194212>',
+	'<:o_:1584596466184228935>',
+	'<:w_:1584596476108087457>',
 ];
-const moving = '<a:slot_gif:417473893368987649>';
+const moving = '<a:slot_gif:1584596469766164571>';
 const alterSlot = require('../patreon/alterSlot.js');
 const random = require('random-number-csprng');
 
@@ -27,9 +27,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Bet your money in the slot machine! Earn up to 10x your money!',
 
-	example: ['owo slots 1000', 'owo slots all', 'owo s 100'],
+	example: ['umu slots 1000', 'umu slots all', 'umu s 100'],
 
-	related: ['owo money', 'owo lottery', 'owo coinflip'],
+	related: ['umu money', 'umu lottery', 'umu coinflip'],
 
 	permissions: ['sendMessages'],
 
@@ -127,7 +127,7 @@ module.exports = new CommandInterface({
 				rslots.push(slots[slot3]);
 			}
 			let winmsg =
-				win == 0 ? 'nothing... :c' : '<:cowoncy:416043450337853441> ' + p.global.toFancyNum(win);
+				win == 0 ? 'nothing... :c' : '<:cowoncy_3441:1584596423515709624> ' + p.global.toFancyNum(win);
 
 			sql =
 				'UPDATE cowoncy SET money = money + ' +
@@ -151,7 +151,7 @@ module.exports = new CommandInterface({
 				moving +
 				' ` ` ' +
 				p.getName() +
-				' bet <:cowoncy:416043450337853441> ' +
+				' bet <:cowoncy_3441:1584596423515709624> ' +
 				p.global.toFancyNum(amount) +
 				'\n  `|         |`\n  `|         |`';
 			machine = alterSlot.alter(p.msg.author.id, machine);
@@ -166,7 +166,7 @@ module.exports = new CommandInterface({
 					moving +
 					' ` ` ' +
 					p.getName() +
-					' bet <:cowoncy:416043450337853441> ' +
+					' bet <:cowoncy_3441:1584596423515709624> ' +
 					p.global.toFancyNum(amount) +
 					'\n  `|         |`\n  `|         |`';
 				machine = alterSlot.alter(p.msg.author.id, machine);
@@ -181,7 +181,7 @@ module.exports = new CommandInterface({
 						rslots[2] +
 						' ` ` ' +
 						p.getName() +
-						' bet <:cowoncy:416043450337853441> ' +
+						' bet <:cowoncy_3441:1584596423515709624> ' +
 						p.global.toFancyNum(amount) +
 						'\n  `|         |`\n  `|         |`';
 					machine = alterSlot.alter(p.msg.author.id, machine);
@@ -196,7 +196,7 @@ module.exports = new CommandInterface({
 							rslots[2] +
 							' ` ` ' +
 							p.getName() +
-							' bet <:cowoncy:416043450337853441> ' +
+							' bet <:cowoncy_3441:1584596423515709624> ' +
 							p.global.toFancyNum(amount) +
 							'\n  `|         |`   and won ' +
 							winmsg +

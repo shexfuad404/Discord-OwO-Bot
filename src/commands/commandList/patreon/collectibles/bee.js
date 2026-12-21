@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,8 +14,8 @@ class Bee extends Collectible {
 		this.key = 'bee';
 		this.alias = ['honey'];
 		this.data2 = 'bee_honey';
-		this.emoji = '<:bee:1079710526982074429>';
-		this.emoji2 = '<:honey:1079710528005488690>';
+		this.emoji = '<:bee:1584599203525435503>';
+		this.emoji2 = '<:honey:1584599571579932682>';
 		this.owners = ['460987842961866762'];
 		this.fullControl = true;
 		this.ownerOnly = true;
@@ -33,7 +33,7 @@ class Bee extends Collectible {
 		this.manualMergeData = 'honey_pot';
 		this.manualMergeCommands = [];
 		this.mergeNeeded = 1;
-		this.mergeEmoji = '<:honey_pot:1079710524985589770>';
+		this.mergeEmoji = '<:honey_pot:1584599574759080087>';
 
 		this.init();
 	}

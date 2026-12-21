@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -30,9 +30,9 @@ class Command {
 		// Parse content info
 		let { args, context } = (await checkPrefix(this.main, msg)) || {};
 		const containsPoints =
-			msg.content.toLowerCase().includes('owo') || msg.content.toLowerCase().includes('uwu');
+			msg.content.toLowerCase().includes('umu') || msg.content.toLowerCase().includes('uwu');
 		if (!args) {
-			//if user said owo/uwu
+			//if user said umu/uwu
 			if (containsPoints) {
 				executeCommand(this.main, initParam(msg, 'points', [], this.main));
 			}
@@ -84,10 +84,14 @@ class Command {
 	}
 
 	async executeAdmin(msg) {
-		if (msg.content.toLowerCase().indexOf(this.prefix) !== 0) {
+		const prefix = String(this.prefix || 'umu').toLowerCase();
+		if (!msg.content || msg.content.toLowerCase().indexOf(prefix) !== 0) {
 			return false;
 		}
 		let { args, context } = (await checkPrefix(this.main, msg)) || {};
+		if (!args || !args.length || !args[0]) {
+			return false;
+		}
 		let command = args.shift().toLowerCase();
 		let commandObj = adminCommands[command];
 		if (!commandObj) {
@@ -381,10 +385,13 @@ function initParam(msg, command, args, main, context) {
 }
 
 async function checkPrefix(main, msg) {
+	if (!msg || !msg.content) return {};
 	const content = msg.content.toLowerCase();
-	if (content.startsWith(main.prefix)) {
-		let args = msg.content.slice(main.prefix.length).trim().split(/ +/g);
-		let context = getContext(args, main.prefix, msg.content);
+	const defaultPrefix = String(main.prefix || 'umu').toLowerCase();
+	if (content.startsWith(defaultPrefix)) {
+		let args = msg.content.slice(defaultPrefix.length).trim().split(/ +/g);
+		if (args.length === 1 && args[0] === '') args = [];
+		let context = getContext(args, defaultPrefix, msg.content);
 		return { args, context };
 	}
 
@@ -393,23 +400,29 @@ async function checkPrefix(main, msg) {
 	// If prefix isn't saved, fetch it
 	if (msg.channel.guild.prefix === undefined) {
 		let prefix = await main.redis.hget(msg.channel.guild.id, 'prefix');
-		if (prefix) msg.channel.guild.prefix = prefix;
+		if (prefix) msg.channel.guild.prefix = String(prefix).toLowerCase();
 		else msg.channel.guild.prefix = false;
 	}
 
 	// check with custom prefix
-	if (msg.channel.guild.prefix && content.startsWith(msg.channel.guild.prefix)) {
-		let args = msg.content.slice(msg.channel.guild.prefix.length).trim().split(/ +/g);
-		let context = getContext(args, msg.channel.guild.prefix, msg.content);
+	const guildPrefix = msg.channel.guild.prefix ? String(msg.channel.guild.prefix).toLowerCase() : '';
+	if (guildPrefix && content.startsWith(guildPrefix)) {
+		let args = msg.content.slice(guildPrefix.length).trim().split(/ +/g);
+		if (args.length === 1 && args[0] === '') args = [];
+		let context = getContext(args, guildPrefix, msg.content);
 		return { args, context };
 	}
 }
 
 function getContext(args, prefix, content) {
-	return content.trim().replace(prefix, '').trim().replace(/^\S+/i, '').trim();
+	return content.trim().slice(prefix.length).trim().replace(/^\S+/i, '').trim();
 }
 
 async function acceptedRules(main, msg) {
+	if (main.mysql?.con?.mock) {
+		msg.author.acceptedRules = true;
+		return true;
+	}
 	if (!msg.author.acceptedRules) {
 		let sql = `SELECT rules.* FROM rules INNER JOIN user ON user.uid = rules.uid WHERE id = ${msg.author.id};`;
 		let result = await main.mysqlhandler.query(sql);

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -24,7 +24,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Let me decide a random option from a list of items! This command was created by PandaDasKissen',
 
-	example: ['owo pick dog | cat | mouse'],
+	example: ['umu pick dog | cat | mouse'],
 
 	related: [],
 

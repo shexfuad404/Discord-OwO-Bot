@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class HealStaff extends WeaponInterface {
 		this.name = 'Healing Staff';
 		this.basicDesc = 'A staff that can heal allies!';
 		this.emojis = [
-			'<:chealstaff:535283616016498688>',
-			'<:uhealstaff:535283616096321547>',
-			'<:rhealstaff:535283616100646912>',
-			'<:ehealstaff:535283615664439300>',
-			'<:mhealstaff:535283616242991115>',
-			'<:lhealstaff:535283616209567764>',
-			'<:fhealstaff:535283617019068426>',
+			'<:chealstaff:1584600335866138707>',
+			'<:uhealstaff:1584601602050756688>',
+			'<:rhealstaff:1584601488921989180>',
+			'<:ehealstaff:1584600423665508392>',
+			'<:mhealstaff:1584600712862629908>',
+			'<:lhealstaff:1584600623351861290>',
+			'<:fhealstaff:1584600516153966682>',
 		];
 		this.pristineEmojis = [
-			'<:pchstaff:1132227787709747231>',
-			'<:puhstaff:1132229457852256317>',
-			'<:prhstaff:1132229199457951745>',
-			'<:pehstaff:1132228197505839215>',
-			'<:pmhstaff:1132229028204519474>',
-			'<:plhstaff:1132228557133844541>',
-			'<:pfhstaff:1132228356201513040>',
+			'<:pchstaff:1584600795960189060>',
+			'<:puhstaff:1584601389697470585>',
+			'<:prhstaff:1584601270121922570>',
+			'<:pehstaff:1584600887962370179>',
+			'<:pmhstaff:1584601166141194300>',
+			'<:plhstaff:1584601065192689817>',
+			'<:pfhstaff:1584600978303221780>',
 		];
-		this.defaultEmoji = '<:healstaff:538196865410138125>';
+		this.defaultEmoji = '<:healstaff:1584600583011311728>';
 		this.statDesc = `Heals **?%** of your ${WeaponInterface.magEmoji}MAG to the lowest health ally. This weapon can overheal up to 50% of max ${WeaponInterface.hpEmoji}HP.`;
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -23,7 +23,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Suggest a new feature. You must be in our support server to suggest.\n' + config.guildlink,
 
-	example: ['owo suggest Add a new type of gamble!'],
+	example: ['umu suggest Add a new type of gamble!'],
 
 	related: [],
 
@@ -70,7 +70,7 @@ async function suggest(message) {
 		description: message,
 		fields: [
 			{
-				name: 'This suggestion will be sent to the OwO bot support server. Suggestions should not be abused. Do you confirm that this is appropriate and a valid suggestion?',
+				name: 'This suggestion will be sent to the UmU bot support server. Suggestions should not be abused. Do you confirm that this is appropriate and a valid suggestion?',
 				value: 'You can be banned if you do not follow the rules.',
 			},
 		],

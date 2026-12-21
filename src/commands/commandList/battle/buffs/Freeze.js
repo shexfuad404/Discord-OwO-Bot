@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ module.exports = class Freeze extends BuffInterface {
 		this.id = 5;
 		this.name = 'Freeze';
 		this.debuff = true;
-		this.emoji = '<:freeze:618621661486514176>';
+		this.emoji = '<:freeze:1584596402124628058>';
 		this.statDesc = 'Freeze an enemy. They can not attack next turn.';
 		this.qualityList = [];
 	}

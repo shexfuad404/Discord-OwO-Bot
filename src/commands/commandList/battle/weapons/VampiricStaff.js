@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class VampStaff extends WeaponInterface {
 		this.name = 'Vampiric Staff';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cvampstaff:562175259797880839>',
-			'<:uvampstaff:562175261374677002>',
-			'<:rvampstaff:562175261500506122>',
-			'<:evampstaff:562175261215293440>',
-			'<:mvampstaff:562175261509156864>',
-			'<:lvampstaff:562175261496442880>',
-			'<:fvampstaff:562175261173612555>',
+			'<:cvampstaff:1584600385434427423>',
+			'<:uvampstaff:1584601648322318486>',
+			'<:rvampstaff:1584601546052862084>',
+			'<:evampstaff:1584600469051801773>',
+			'<:mvampstaff:1584600755325636668>',
+			'<:lvampstaff:1584600669984137327>',
+			'<:fvampstaff:1584600563893542922>',
 		];
 		this.pristineEmojis = [
-			'<:pcvstaff:1132228073471889489>',
-			'<:puvstaff:1132229540987539578>',
-			'<:prvstaff:1132229395994656838>',
-			'<:pevstaff:1132228236957450280>',
-			'<:pmvstaff:1132229186208157736>',
-			'<:plvstaff:1132228945853567039>',
-			'<:pfvstaff:1132228544957775914>',
+			'<:pcvstaff:1584600851505479781>',
+			'<:puvstaff:1584601447578992640>',
+			'<:prvstaff:1584601345468407818>',
+			'<:pevstaff:1584600943247360192>',
+			'<:pmvstaff:1584601231630926026>',
+			'<:plvstaff:1584601120637067487>',
+			'<:pfvstaff:1584601029557747713>',
 		];
-		this.defaultEmoji = '<:vampstaff:562175262075387904>';
+		this.defaultEmoji = '<:vampstaff:1584601655419207781>';
 		this.statDesc =
 			'Deal **?%** of your ' +
 			WeaponInterface.magEmoji +

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,26 +14,26 @@ module.exports = class CRune extends WeaponInterface {
 		this.disabled = true;
 		this.name = 'Rune of Celebration';
 		this.basicDesc =
-			"This item was available to find on OwO Bot's 3 million server event.\nThis item will restore teammate's health and mana over time.";
+			"This item was available to find on UmU Bot's 3 million server event.\nThis item will restore teammate's health and mana over time.";
 		this.emojis = [
-			'<:ccrune:1080441103129509899>',
-			'<:ucrune:1080441115922153513>',
-			'<:rcrune:1080441114030510130>',
-			'<:ecrune:1080441106992463872>',
-			'<:mcrune:1080441112533139477>',
-			'<:lcrune:1080441110876397568>',
-			'<:fcrune:1080441108775059456>',
+			'<:ccrune:1584600311689908385>',
+			'<:ucrune:1584601574708215968>',
+			'<:rcrune:1584601463739650058>',
+			'<:ecrune:1584600402572345434>',
+			'<:mcrune:1584600689768800327>',
+			'<:lcrune:1584600599134085234>',
+			'<:fcrune:1584600489171886133>',
 		];
 		this.pristineEmojis = [
-			'<:pccrune:1132227785499353158>',
-			'<:pucrune:1132229454383550464>',
-			'<:prcrune:1132229196442239047>',
-			'<:pecrune:1132228082724524062>',
-			'<:pmcrune:1132229024337383485>',
-			'<:plcrune:1132228554562748467>',
-			'<:pfcrune:1132228243777400913>',
+			'<:pccrune:1584600777865953280>',
+			'<:pucrune:1584601365672628244>',
+			'<:prcrune:1584601243962310810>',
+			'<:pecrune:1584600868609859735>',
+			'<:pmcrune:1584601138752262275>',
+			'<:plcrune:1584601046376906823>',
+			'<:pfcrune:1584600959294902382>',
 		];
-		this.defaultEmoji = '<:crune:1080441105117614142>';
+		this.defaultEmoji = '<:crune_4142:1584600362722132062>';
 		this.statDesc = 'Apply **Celebration** to an ally with the lowest health for 3 turns.';
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

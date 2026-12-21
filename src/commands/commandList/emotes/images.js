@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,11 +14,11 @@ module.exports = new CommandInterface({
 
 	args: '{type}',
 
-	desc: "Grabs a gif/pic with the given type. To list all the types, type 'owo gif'. Some listed types may not work",
+	desc: "Grabs a gif/pic with the given type. To list all the types, type 'umu gif'. Some listed types may not work",
 
-	example: ['owo pic neko', 'owo gif neko'],
+	example: ['umu pic neko', 'umu gif neko'],
 
-	related: ['owo gif', 'owo pic'],
+	related: ['umu gif', 'umu pic'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 
@@ -46,7 +46,7 @@ module.exports = new CommandInterface({
 				p.send('**🚫 |** nsfw channels only! >:c', 3000);
 				return;
 			} else if (p.command == 'gif') {
-				p.send('**🚫 |** Sorry! I only have pics of nsfw! Please use `owo pic nsfw`', 3000);
+				p.send('**🚫 |** Sorry! I only have pics of nsfw! Please use `umu pic nsfw`', 3000);
 				return;
 			}
 			nsfw = true;

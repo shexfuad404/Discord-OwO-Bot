@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -25,7 +25,7 @@ module.exports = new CommandInterface({
 
 	example: [],
 
-	related: ['owo money'],
+	related: ['umu money'],
 
 	permissions: ['sendMessages', 'embedLinks', 'addReactions'],
 
@@ -141,7 +141,7 @@ async function blackjack(p, player, dealer, bet, resume) {
 
 	collector.on('end', (collected, reason) => {
 		if (reason == 'time')
-			message.edit('**⏱ |** This session has expired. Retype `owo blackjack` to resume');
+			message.edit('**⏱ |** This session has expired. Retype `umu blackjack` to resume');
 	});
 }
 

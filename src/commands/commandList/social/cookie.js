@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -17,7 +17,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Give a user a cookie!',
 
-	example: ['owo cookie @user', 'owo cookie'],
+	example: ['umu cookie @user', 'umu cookie'],
 
 	related: [],
 
@@ -90,7 +90,7 @@ async function give(p, con, msg, args, global, send) {
 
 	result = await p.query(sql);
 	let text =
-		'**<a:cookieeat:423020737364885525> | ' +
+		'**<a:cookieeat:1584595098543456287> | ' +
 		p.getTag(user) +
 		'**! You got a cookie from **' +
 		p.getTag() +
@@ -126,11 +126,11 @@ async function display(p) {
 	}
 
 	let text =
-		'**<a:cookieeat:423020737364885525> | ' +
+		'**<a:cookieeat:1584595098543456287> | ' +
 		p.getName() +
 		'**! You currently have **' +
 		count +
-		'** cookies! Yummy! c:<\n**<:blank:427371936482328596> |** ' +
+		'** cookies! Yummy! c:<\n**<:blank:1584595081044689029> |** ' +
 		again;
 	text = await alterCookie.alter(p, text, opt);
 	p.send(text);

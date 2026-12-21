@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const essence = '<a:essence:451638978299428875>';
+const essence = '<a:essence_8875:1584596427869524142>';
 
 module.exports = new CommandInterface({
 	alias: ['sacrifice', 'essence', 'butcher', 'sac', 'sc'],
@@ -17,13 +17,13 @@ module.exports = new CommandInterface({
 	desc: 'Sacrifice an animal to turn them into animal essence! Animal essence is used to upgrade your huntbot!\nSacrificing animals will not prevent you from using them in battle!',
 
 	example: [
-		'owo sacrifice dog',
-		'owo sacrifice rare',
-		'owo sacrifice bug 100',
-		'owo sacrifice all',
+		'umu sacrifice dog',
+		'umu sacrifice rare',
+		'umu sacrifice bug 100',
+		'umu sacrifice all',
 	],
 
-	related: ['owo autohunt', 'owo upgrade'],
+	related: ['umu autohunt', 'umu upgrade'],
 
 	permissions: ['sendMessages'],
 
@@ -93,14 +93,14 @@ module.exports = new CommandInterface({
 			if (args.length < 3) await sellAnimal(p, msg, con, animal, count, p.send, global);
 			else
 				p.errorMsg(
-					', The correct syntax for sacrificing ranks is `owo sacrifice {animal} {count}`!',
+					', The correct syntax for sacrificing ranks is `umu sacrifice {animal} {count}`!',
 					3000
 				);
 
 			//if rank...
 		} else if ((rank = global.validRank(name))) {
 			if (args.length != 1)
-				p.errorMsg(', The correct syntax for sacrificing ranks is `owo sacrifice {rank}`!', 3000);
+				p.errorMsg(', The correct syntax for sacrificing ranks is `umu sacrifice {rank}`!', 3000);
 			else await sellRanks.bind(p)([rank]);
 
 			//if neither...

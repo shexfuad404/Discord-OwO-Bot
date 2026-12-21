@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -9,8 +9,8 @@ const mysql = require('../../../botHandlers/mysqlHandler.js');
 let macro;
 try {
 	macro = require('../../../../../tokens/macro.js');
-} catch (e) {
-	console.error('Missing macro.js. Please add this file to ../tokens/macro.js\n', e);
+} catch {
+	macro = require('../../../../secret/macro.js');
 }
 const traits = {
 	efficiency: { inc: 10, pow: 1.748, base: 25, upg: 1, max: 215, prefix: '/H' },
@@ -28,13 +28,13 @@ const traits = {
 	},
 };
 const bots = [
-	'<:cbot:459996048379609098>',
-	'<:ubot:459996048660889600>',
-	'<:rbot:459996049361338379>',
-	'<:ebot:459996050174902272>',
-	'<:mbot:459996049784963073>',
-	'<a:lbot:459996050883608576>',
-	'<a:fbot:1122059611206328350>',
+	'<:cbot:1584601671676330245>',
+	'<:ubot:1584601707143495762>',
+	'<:rbot:1584601703112646863>',
+	'<:ebot:1584601675597873296>',
+	'<:mbot:1584601698037538846>',
+	'<a:lbot:1584601693637841066>',
+	'<a:fbot:1584601680056557640>',
 ];
 
 let totalBots = 4000000;

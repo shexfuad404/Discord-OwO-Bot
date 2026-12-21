@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -118,7 +118,7 @@ exports.use = async function (p, ids) {
 };
 
 function getUseGemText(gem) {
-	let text = `**<:blank:427371936482328596> |** Your next ${gem.length} `;
+	let text = `**<:blank:1584595081044689029> |** Your next ${gem.length} `;
 	if (gem.type == 'Hunting') text += `manual hunts will be increased by ${gem.amount}`;
 	else if (gem.type == 'Patreon')
 		text +=

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,10 +7,10 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const yinyangEmoji = '<a:yinyang:678514299219476490>';
-const gauntletEmoji = '<a:gauntlet:685758918869123120>';
-const reverseEmoji = '<:reverse:685758918533971973>';
-const snapEmoji = '<a:snap:685758919800258580>';
+const yinyangEmoji = '<a:yinyang:1584600203024007260>';
+const gauntletEmoji = '<a:gauntlet:1584599506522083348>';
+const reverseEmoji = '<:reverse:1584599907883286662>';
+const snapEmoji = '<a:snap:1584600019015700610>';
 const pearEmoji = '🍐';
 const owner = '549876586720133120';
 

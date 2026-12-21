@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class AbsorbWand extends WeaponInterface {
 		this.name = 'Wand of Absorption';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cawand:572620164164747265>',
-			'<:uawand:572620164495966258>',
-			'<:rawand:572620164495966259>',
-			'<:eawand:572620164361617408>',
-			'<:mawand:572620164538040330>',
-			'<:lawand:572620164655480847>',
-			'<:fawand:572620164588240896>',
+			'<:cawand:1584600304765374546>',
+			'<:uawand:1584601567418519684>',
+			'<:rawand:1584601454771966114>',
+			'<:eawand:1584600396620365975>',
+			'<:mawand:1584600681782976673>',
+			'<:lawand:1584600590200086729>',
+			'<:fawand:1584600482385629184>',
 		];
 		this.pristineEmojis = [
-			'<:pcawand:1132227779325337721>',
-			'<:puawand:1132229399698223125>',
-			'<:prawand:1132229189609717800>',
-			'<:peawand:1132228076756021339>',
-			'<:pmawand:1132229017689403422>',
-			'<:plawand:1132228548007034951>',
-			'<:pfawand:1132228240040263683>',
+			'<:pcawand:1584600771146686645>',
+			'<:puawand:1584601358294585525>',
+			'<:prawand:1584601235464650753>',
+			'<:peawand:1584600861622141038>',
+			'<:pmawand:1584601128362844230>',
+			'<:plawand:1584601037233455125>',
+			'<:pfawand:1584600951484842146>',
 		];
-		this.defaultEmoji = '<:awand:572620163434676265>';
+		this.defaultEmoji = '<:awand:1584600292341719060>';
 		this.statDesc =
 			'Deal **?%** of your ' +
 			WeaponInterface.magEmoji +

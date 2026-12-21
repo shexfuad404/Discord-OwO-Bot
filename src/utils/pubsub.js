@@ -1,22 +1,39 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const redis = require('redis');
-const sub = redis.createClient({
-	host: process.env.REDIS_HOST,
-	password: process.env.REDIS_PASS,
-});
-const pub = redis.createClient({
-	host: process.env.REDIS_HOST,
-	password: process.env.REDIS_PASS,
-});
-
+const EventEmitter = require('events');
 const requireDir = require('require-dir');
 const dir = requireDir('./pubsubHandlers');
+
+const hasRedisConfig = process.env.REDIS_HOST && process.env.REDIS_HOST !== 'localhost';
+let sub;
+let pub;
+
+if (hasRedisConfig) {
+	const redis = require('redis');
+	sub = redis.createClient({
+		host: process.env.REDIS_HOST,
+		password: process.env.REDIS_PASS,
+	});
+	pub = redis.createClient({
+		host: process.env.REDIS_HOST,
+		password: process.env.REDIS_PASS,
+	});
+} else {
+	const bus = new EventEmitter();
+	sub = bus;
+	sub.subscribe = () => {};
+	pub = {
+		publish: (channel, message) => {
+			process.nextTick(() => bus.emit('message', channel, message));
+			return 1;
+		},
+	};
+}
 
 class PubSub {
 	constructor(main) {

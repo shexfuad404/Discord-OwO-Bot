@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class ManaTap extends PassiveInterface {
 		this.name = 'Mana Tap';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cmanatap:562175424742948865>',
-			'<:umanatap:562175425028292618>',
-			'<:rmanatap:562175424902332446>',
-			'<:emanatap:562175424814120970>',
-			'<:mmanatap:562175424918978580>',
-			'<:lmanatap:562175425175093279>',
-			'<:fmanatap:562175424403079199>',
+			'<:cmanatap:1584596664776265879>',
+			'<:umanatap:1584597094465933374>',
+			'<:rmanatap:1584597024236507247>',
+			'<:emanatap:1584596738961047663>',
+			'<:mmanatap:1584596949322170530>',
+			'<:lmanatap:1584596881034445011>',
+			'<:fmanatap:1584596809165312142>',
 		];
 		this.statDesc =
 			'All damage you deal replenishes your ' +

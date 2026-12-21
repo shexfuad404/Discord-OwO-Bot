@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -18,9 +18,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Display your team! ',
 
-	example: ['owo team', 'owo team add dog 1', 'owo team rename My Team'],
+	example: ['umu team', 'umu team add dog 1', 'umu team rename My Team'],
 
-	related: ['owo battle'],
+	related: ['umu battle'],
 
 	permissions: ['sendMessages', 'embedLinks', 'addReactions'],
 
@@ -50,7 +50,7 @@ module.exports = new CommandInterface({
 		) {
 			if (await battleFriendUtil.inBattle(p))
 				p.errorMsg(
-					', You cannot change your team while you have a pending battle! Use `owo db` to decline',
+					', You cannot change your team while you have a pending battle! Use `umu db` to decline',
 					3000
 				);
 			else await add(p);
@@ -59,7 +59,7 @@ module.exports = new CommandInterface({
 		} else if (subcommand == 'remove' || subcommand == 'delete' || subcommand == 'd') {
 			if (await battleFriendUtil.inBattle(p))
 				p.errorMsg(
-					', You cannot change your team while you have a pending battle! Use `owo db` to decline',
+					', You cannot change your team while you have a pending battle! Use `umu db` to decline',
 					3000
 				);
 			else await remove(p);
@@ -72,7 +72,7 @@ module.exports = new CommandInterface({
 			p.hcommand = "team";
 		}
 		*/
-		/* No command */ else p.errorMsg(', wrong subcommand! Please check `owo help team`', 3000);
+		/* No command */ else p.errorMsg(', wrong subcommand! Please check `umu help team`', 3000);
 	},
 });
 
@@ -87,13 +87,13 @@ async function displayTeam(p) {
 }
 
 /*
- * owo add {animal} *{position}
+ * umu add {animal} *{position}
  * Adds an animal to the team
  */
 async function add(p) {
 	/* Check if valid # of args */
 	if (p.args.length <= 1) {
-		p.errorMsg(', the correct command is `owo team add {animal} {position}`!', 5000);
+		p.errorMsg(', the correct command is `umu team add {animal} {position}`!', 5000);
 		return;
 	}
 
@@ -121,12 +121,12 @@ async function add(p) {
 }
 
 /*
- * owo remove {animal|position}
+ * umu remove {animal|position}
  */
 async function remove(p) {
 	/* Check if valid # of args */
 	if (p.args.length < 2) {
-		p.errorMsg(', the correct command is `owo team remove {animal|position}`!', 5000);
+		p.errorMsg(', the correct command is `umu team remove {animal|position}`!', 5000);
 		return;
 	}
 
@@ -159,7 +159,7 @@ async function remove(p) {
 async function rename(p) {
 	/* validate */
 	if (p.args.length < 2) {
-		p.errorMsg(', the correct command is `owo team rename {name}`!', 5000);
+		p.errorMsg(', the correct command is `umu team rename {name}`!', 5000);
 		return;
 	}
 

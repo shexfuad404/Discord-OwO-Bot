@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -22,12 +22,12 @@ module.exports = new CommandInterface({
 	desc: 'Use the command without any parameters to get a random color!\n\nYou can also tag a user as an argument to parse prominent colors from their avatar!\n\nYou can view color roles by adding the text "role" and tagging a user\n\nYou can also view specific colors with RGB, HEX, or HSL values!',
 
 	example: [
-		'owo color',
-		'owo color @user',
-		'owo color role @user',
-		'owo color #FFFFFF',
-		'owo color 255,255,255',
-		'owo color S:50% L:50%',
+		'umu color',
+		'umu color @user',
+		'umu color role @user',
+		'umu color #FFFFFF',
+		'umu color 255,255,255',
+		'umu color S:50% L:50%',
 	],
 
 	related: [],
@@ -307,12 +307,16 @@ async function constructEmbed(color) {
 		'**HSL:** `' +
 		color.hsl +
 		'`';
-	let uuid = await generateImage(color);
+	let imgRef = await generateImage(color);
+	let thumbUrl =
+		typeof imgRef === 'string' && (imgRef.startsWith('http') || imgRef.startsWith('/'))
+			? imgRef
+			: `${process.env.GEN_HOST}/color/${imgRef}`;
 	let embed = {
 		description,
 		color: color.intValue,
 		thumbnail: {
-			url: `${process.env.GEN_HOST}/color/${uuid}`,
+			url: thumbUrl,
 		},
 	};
 	return embed;
@@ -541,7 +545,18 @@ function hslToRgb(h, s, l) {
 	};
 }
 
-function generateImage(color) {
+async function generateImage(color) {
+	if (!process.env.GEN_API_HOST) {
+		try {
+			const canvasEngine = require('../../../utils/canvasEngine.js');
+			const buf = canvasEngine.generateColorCard(color);
+			const saved = await canvasEngine.saveImage('color', buf);
+			return saved.url;
+		} catch (err) {
+			return '';
+		}
+	}
+
 	/* Construct json for POST request */
 	let info = color;
 	info.password = process.env.GEN_PASS;

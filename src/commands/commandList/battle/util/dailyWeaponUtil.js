@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,8 +12,8 @@ const dateUtil = require('../../../../utils/dateUtil.js');
 const cartEmoji = '🛒';
 const crateId = (exports.crateId = 100);
 const cratePrice = (exports.cratePrice = 40);
-const crateEmoji = '<:crate:523771259302182922>';
-const shardEmoji = '<:weaponshard:655902978712272917>';
+const crateEmoji = '<:crate:1584595105346752672>';
+const shardEmoji = '<:weaponshard:1584595154310795446>';
 const weaponCount = 10;
 const nextPageEmoji = '➡️';
 const prevPageEmoji = '⬅️';
@@ -244,7 +244,7 @@ function createEmbed(p, weapons, page) {
 	if (weapon.hasTakedownTracker) {
 		desc += `**Takedown Tracker:** \`TRUE\`\n`;
 	}
-	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:531620120976687114>`;
+	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:1584595954449907834>`;
 	desc += `\n**Description:** ${weapon.desc}\n`;
 	if (weapon.buffList.length > 0) {
 		desc += '\n';

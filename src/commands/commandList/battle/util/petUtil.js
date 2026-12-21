@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -71,7 +71,7 @@ exports.getDisplay = function (p, animals) {
 		let mag = ('' + Math.ceil(animal.stats.mag[0] + animal.stats.mag[1])).padStart(digits, '0');
 		let pr = WeaponInterface.resToPrettyPercent(animal.stats.pr);
 		let mr = WeaponInterface.resToPrettyPercent(animal.stats.mr);
-		let stats = `<:hp:531620120410456064> \`${hp}\` <:wp:531620120976687114> \`${wp}\`\n<:att:531616155450998794> \`${att}\` <:mag:531616156231139338> \`${mag}\`\n<:pr:531616156222488606> \`${pr}\` <:mr:531616156226945024> \`${mr}\``;
+		let stats = `<:hp:1584595805329694720> \`${hp}\` <:wp:1584595954449907834> \`${wp}\`\n<:att:1584595783834017873> \`${att}\` <:mag:1584595810841133178> \`${mag}\`\n<:pr:1584595819766743130> \`${pr}\` <:mr:1584595813924077749> \`${mr}\``;
 		let weapon = animal.weapon;
 		let weaponText = '';
 		if (weapon) {

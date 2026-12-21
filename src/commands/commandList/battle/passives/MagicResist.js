@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class MagicalResistance extends PassiveInterface {
 		this.name = 'Magical Resistance';
 		this.basicDesc = 'Increases your Magical Resistance';
 		this.emojis = [
-			'<:cmr:535290422503800832>',
-			'<:umr:535290422919036938>',
-			'<:rmr:535290422810116097>',
-			'<:emr:535290422226845697>',
-			'<:mmr:535290422243622913>',
-			'<:lmr:535290422688219146>',
-			'<:fmr:535290422252273675>',
+			'<:cmr:1584596668052013066>',
+			'<:umr:1584597097439830086>',
+			'<:rmr:1584597026946031657>',
+			'<:emr:1584596741943074966>',
+			'<:mmr:1584596952274960404>',
+			'<:lmr:1584596884083707924>',
+			'<:fmr:1584596812872945774>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.mrEmoji}MR by **?%**`;
 		this.qualityList = [[15, 35]];

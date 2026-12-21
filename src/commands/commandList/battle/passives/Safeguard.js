@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Safeguard extends PassiveInterface {
 		this.name = 'Safeguard';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csafeguard:562175426026405913>',
-			'<:usafeguard:562175424852000788>',
-			'<:rsafeguard:562175425112178688>',
-			'<:esafeguard:562175424701136917>',
-			'<:msafeguard:562175425112047626>',
-			'<:lsafeguard:562175425061715978>',
-			'<:fsafeguard:562175424793411586>',
+			'<:csafeguard:1584596683680129105>',
+			'<:usafeguard:1584597115022213190>',
+			'<:rsafeguard:1584597036681003179>',
+			'<:esafeguard:1584596750574944397>',
+			'<:msafeguard:1584596963356311673>',
+			'<:lsafeguard:1584596893005254808>',
+			'<:fsafeguard:1584596821421068400>',
 		];
 		this.statDesc = `Negate **?**% of the damage dealt to you with ${WeaponInterface.wpEmoji}WP`;
 		this.qualityList = [[20, 40]];

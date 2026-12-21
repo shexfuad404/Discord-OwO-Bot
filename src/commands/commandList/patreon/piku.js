@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -20,7 +20,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Pick one PikPik carrot. Each day you can only do this command one more time than the amount of times you did it the day before. This command was created by ?245103025805328384?',
 
-	example: ['owo piku', 'owo piku farmer'],
+	example: ['umu piku', 'umu piku farmer'],
 
 	related: [],
 

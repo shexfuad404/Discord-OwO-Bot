@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -30,7 +30,7 @@ module.exports = new CommandInterface({
 		let content =
 			`${warnEmoji} **|** This is still a work in progress. The emulator will reset once everything goes live` +
 			`\n${p.config.emoji.blank} **|** AGAIN, THIS COMMAND IS STILL A WORK IN PROGRESS!!` +
-			`\n${p.config.emoji.blank} **|** https://www.twitch.tv/owobotplays`;
+			`\n${p.config.emoji.blank} **|** https://www.twitch.tv/umu botplays`;
 		let components = [
 			{
 				type: 1,

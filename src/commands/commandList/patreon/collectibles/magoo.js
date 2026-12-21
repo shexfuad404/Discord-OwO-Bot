@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Magoo extends Collectible {
 		super();
 
 		this.key = 'magoo';
-		this.emoji = '<:magoo:1171388723666108487>';
+		this.emoji = '<:magoo:1584599703243202590>';
 		this.owners = ['384202884553768961', '778204442411008021'];
 		this.fullControl = true;
 		this.ownerOnly = true;

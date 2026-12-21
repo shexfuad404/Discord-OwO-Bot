@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,10 +7,25 @@
 
 const request = require('request');
 const levels = require('../../../../utils/levels.js');
+const canvasEngine = require('../../../../utils/canvasEngine.js');
+
+exports.renderBuffer = async function (p, user, opt) {
+	const info = await generateJson(p, user, opt);
+	const buffer = canvasEngine.generateLevelCard(info);
+	await canvasEngine.saveImage('level', buffer);
+	return buffer;
+};
 
 exports.display = async function (p, user, opt) {
 	/* Construct json for POST request */
 	let info = await generateJson(p, user, opt);
+
+	if (!process.env.GEN_API_HOST) {
+		const buffer = canvasEngine.generateLevelCard(info);
+		const saved = await canvasEngine.saveImage('level', buffer);
+		return saved.url;
+	}
+
 	info.password = process.env.GEN_PASS;
 
 	/* Returns a promise to avoid callback hell */
@@ -123,7 +138,7 @@ async function getInfo(p, user) {
 	let result = await p.query(sql);
 	let info = {
 		about: "I'm just a plain human.",
-		title: 'An OwO Bot User',
+		title: 'An UmU Bot User',
 	};
 	if (result[0]) {
 		if (result[0].about) info.about = result[0].about;

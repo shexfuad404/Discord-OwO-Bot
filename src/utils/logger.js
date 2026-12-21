@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,16 +12,16 @@ var StatsD = require('node-dogstatsd').StatsD;
 var log = new StatsD();
 
 exports.increment = function (name, tags) {
-	log.increment('owo.' + name, tags);
+	log.increment('umu.' + name, tags);
 };
 
 exports.decrement = function (name, tags) {
-	log.decrement('owo.' + name, tags);
+	log.decrement('umu.' + name, tags);
 };
 
 exports.value = function (name, amount, tags) {
-	if (amount > 0) log.incrementBy('owo.' + name, amount, tags);
-	else if (amount < 0) log.decrementBy('owo.' + name, Math.abs(amount), tags);
+	if (amount > 0) log.incrementBy('umu.' + name, amount, tags);
+	else if (amount < 0) log.decrementBy('umu.' + name, Math.abs(amount), tags);
 };
 
 /***** winston *****/
@@ -48,7 +48,7 @@ const SDC = require('statsd-client');
 const sdc = new SDC({
 	host: 'localhost',
 	port: 9125,
-	prefix: 'owo',
+	prefix: 'umu',
 	socketTimeout: 5000,
 });
 
@@ -89,6 +89,7 @@ setTimeout(() => {
 	influxErrorShown = false;
 }, 5 * 60 * 60 * 1000);
 exports.command = function (command, msg) {
+	if (!process.env.INFLUXDB_HOST) return;
 	const body = {
 		password: process.env.INFLUXDB_PASS,
 		command: command,
@@ -106,13 +107,13 @@ exports.command = function (command, msg) {
 			if (err && !influxErrorShown) {
 				console.error('InfluxDB is inactive. Log upload will not work.');
 				influxErrorShown = true;
-				throw err;
 			}
 		}
 	);
 };
 
 exports.logstash = function (command, p) {
+	if (!process.env.INFLUXDB_HOST) return;
 	const body = {
 		password: process.env.INFLUXDB_PASS,
 		user: p.msg.author.id,
@@ -132,13 +133,13 @@ exports.logstash = function (command, p) {
 			if (err && !influxErrorShown) {
 				console.error('InfluxDB is inactive. Log upload will not work.');
 				influxErrorShown = true;
-				throw err;
 			}
 		}
 	);
 };
 
 exports.logstashBanned = function (command, p) {
+	if (!process.env.INFLUXDB_HOST) return;
 	const body = {
 		password: process.env.INFLUXDB_PASS,
 		user: p.msg.author.id,
@@ -158,13 +159,13 @@ exports.logstashBanned = function (command, p) {
 			if (err && !influxErrorShown) {
 				console.error('InfluxDB is inactive. Log upload will not work.');
 				influxErrorShown = true;
-				throw err;
 			}
 		}
 	);
 };
 
 exports.logstashCaptcha = function (metric) {
+	if (!process.env.INFLUXDB_HOST) return;
 	metric.password = process.env.INFLUXDB_PASS;
 
 	request(
@@ -178,13 +179,13 @@ exports.logstashCaptcha = function (metric) {
 			if (err && !influxErrorShown) {
 				console.error('InfluxDB is inactive. Log upload will not work.');
 				influxErrorShown = true;
-				throw err;
 			}
 		}
 	);
 };
 
 exports.logstashQos = function (metricKey, metric = {}) {
+	if (!process.env.INFLUXDB_HOST) return;
 	metric.password = process.env.INFLUXDB_PASS;
 	metric.metric = metricKey;
 	metric.server = process.env.SHARDER_SERVER;
@@ -205,7 +206,6 @@ exports.logstashQos = function (metricKey, metric = {}) {
 			if (err && !influxErrorShown) {
 				console.error('InfluxDB is inactive. Log upload will not work.');
 				influxErrorShown = true;
-				throw err;
 			}
 		}
 	);

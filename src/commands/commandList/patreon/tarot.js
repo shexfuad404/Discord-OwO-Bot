@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -10,62 +10,62 @@ const CommandInterface = require('../../CommandInterface.js');
 const cards = [
 	{
 		name: 'The World',
-		emoji: '<a:world_card:754192174563721267>',
+		emoji: '<a:world_card:1584600193645412423>',
 		desc: 'accomplishment, completion, life',
 	},
 	{
 		name: 'The Sun',
-		emoji: '<a:sun_card:754192174614052924>',
+		emoji: '<a:sun_card:1584600080093290547>',
 		desc: 'happiness, positivity, optimism',
 	},
 	{
 		name: 'Strength',
-		emoji: '<a:strength_card:754192174563721298>',
+		emoji: '<a:strength_card:1584600070546784346>',
 		desc: 'courage, bravery, confidence',
 	},
 	{
 		name: 'The Ruler',
-		emoji: '<a:ruler_card:754192174379302953>',
+		emoji: '<a:ruler_card:1584599946080944254>',
 		desc: 'authority, control, structure',
 	},
 	{
 		name: 'The Priestess',
-		emoji: '<a:priestess_card:754192174995865661>',
+		emoji: '<a:priestess_card:1584599856977285210>',
 		desc: 'sacred knowledge, higher self, faith',
 	},
 	{
 		name: 'The Moon',
-		emoji: '<a:moon_card:754192174492418128>',
+		emoji: '<a:moon_card:1584599741134807040>',
 		desc: 'intuition, clarity, peace',
 	},
 	{
 		name: 'The Magician',
-		emoji: '<a:magician_card:754192174534623263>',
+		emoji: '<a:magician_card:1584599699686432859>',
 		desc: 'power, talent, resourcefulness',
 	},
 	{
 		name: 'The Lovers',
-		emoji: '<a:lovers_card:754192174668841031>',
+		emoji: '<a:lovers_card:1584599687246254140>',
 		desc: 'harmony, balance, love and support',
 	},
 	{
 		name: 'Justice',
-		emoji: '<a:justice_card:754192174828093451>',
+		emoji: '<a:justice_card:1584599605473972446>',
 		desc: 'truth, honesty, fairness',
 	},
 	{
 		name: 'The Fool',
-		emoji: '<a:fool_card:754192174563721217>',
+		emoji: '<a:fool_card:1584599483843346522>',
 		desc: 'innocence, recklessness, taking a risk',
 	},
 	{
 		name: 'The Devil',
-		emoji: '<a:devil_card:754192174048084019>',
+		emoji: '<a:devil_card:1584599416235491479>',
 		desc: 'attachment, strong ties, darkness',
 	},
 	{
 		name: 'Death',
-		emoji: '<a:death_card:754192173242646548>',
+		emoji: '<a:death_card:1584599404449636432>',
 		desc: 'endings, transformation, change',
 	},
 ];
@@ -77,7 +77,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Ask a question and answer them with tarot cards! This command was created by ?250383887312748545?',
 
-	example: ['owo tarot 3 should I call my grandma?'],
+	example: ['umu tarot 3 should I call my grandma?'],
 
 	related: [],
 

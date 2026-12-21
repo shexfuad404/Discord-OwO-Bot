@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,13 +13,13 @@ const Tags = require('./util/tags.js');
 const requireDir = require('require-dir');
 let weaponUtil;
 const ranks = [
-	[0.2, 'Common', '<:common:416520037713838081>'],
-	[0.2, 'Uncommon', '<:uncommon:416520056269176842>'],
-	[0.2, 'Rare', '<:rare:416520066629107712>'],
-	[0.2, 'Epic', '<:epic:416520722987614208>'],
-	[0.14, 'Mythical', '<:mythic:416520808501084162>'],
-	[0.05, 'Legendary', '<a:legendary:417955061801680909>'],
-	[0.01, 'Fabled', '<a:fabled:438857004493307907>'],
+	[0.2, 'Common', '<:common:1584595786535280701>'],
+	[0.2, 'Uncommon', '<:uncommon:1584595951287537813>'],
+	[0.2, 'Rare', '<:rare:1584595948636606648>'],
+	[0.2, 'Epic', '<:epic:1584595798610415747>'],
+	[0.14, 'Mythical', '<:mythic:1584595816897585162>'],
+	[0.05, 'Legendary', '<a:legendary:1584595808022560849>'],
+	[0.01, 'Fabled', '<a:fabled:1584595802523701299>'],
 ];
 const wearInfo = {
 	'pristine': {
@@ -876,22 +876,22 @@ module.exports = class WeaponInterface {
 		return ranks;
 	}
 	static get strEmoji() {
-		return '<:att:531616155450998794>';
+		return '<:att:1584595783834017873>';
 	}
 	static get magEmoji() {
-		return '<:mag:531616156231139338>';
+		return '<:mag:1584595810841133178>';
 	}
 	static get hpEmoji() {
-		return '<:hp:531620120410456064>';
+		return '<:hp:1584595805329694720>';
 	}
 	static get wpEmoji() {
-		return '<:wp:531620120976687114>';
+		return '<:wp:1584595954449907834>';
 	}
 	static get prEmoji() {
-		return '<:pr:531616156222488606>';
+		return '<:pr:1584595819766743130>';
 	}
 	static get mrEmoji() {
-		return '<:mr:531616156226945024>';
+		return '<:mr:1584595813924077749>';
 	}
 	static get getID() {
 		return new this(null, null, true).id;

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:lollipop:714220336010362921>';
+const emoji = '<a:lollipop:1584599661384044554>';
 const owner = '370709798020448257';
 const data = 'lollipop';
 const plural = 'lollipops';

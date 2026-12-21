@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -241,7 +241,10 @@ async function getTurnDisplay(battleEvent, turn, title) {
 			},
 		],
 		image: {
-			url: `${process.env.GEN_HOST}/image/${image}`,
+			url:
+				typeof image === 'string' && (image.startsWith('http') || image.startsWith('/'))
+					? image
+					: `${process.env.GEN_HOST}/image/${image}`,
 		},
 	};
 
@@ -459,8 +462,8 @@ function animalDisplayText(animal) {
 	let mag = Math.ceil(animal.stats.mag[0] + animal.stats.mag[1]);
 	let pr = WeaponInterface.resToPrettyPercent(animal.stats.pr);
 	let mr = WeaponInterface.resToPrettyPercent(animal.stats.mr);
-	text += `\`${hp} HP\` <:att:531616155450998794> \`${att}\` <:pr:531616156222488606> \`${pr}\`\n`;
-	text += `\`${wp} WP\` <:mag:531616156231139338> \`${mag}\` <:mr:531616156226945024> \`${mr}\``;
+	text += `\`${hp} HP\` <:att:1584595783834017873> \`${att}\` <:pr:1584595819766743130> \`${pr}\`\n`;
+	text += `\`${wp} WP\` <:mag:1584595810841133178> \`${mag}\` <:mr:1584595813924077749> \`${mr}\``;
 	if (animal.weapon) {
 		text += '\n' + animal.weapon.rank.emoji + animal.weapon.emoji;
 		let passives = animal.weapon.passives;

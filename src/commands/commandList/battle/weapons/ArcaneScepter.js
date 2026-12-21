@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class ArcaneScepter extends WeaponInterface {
 		this.name = 'Arcane Scepter';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cascept:618001308343074826>',
-			'<:uascept:618001309005512734>',
-			'<:rascept:618001308691202059>',
-			'<:eascept:618001307994685441>',
-			'<:mascept:618001309399777281>',
-			'<:lascept:618001309773201409>',
-			'<:fascept:618001309156769793>',
+			'<:cascept:1584600300927582211>',
+			'<:uascept:1584601564214075443>',
+			'<:rascept:1584601450724728893>',
+			'<:eascept:1584600393675968602>',
+			'<:mascept:1584600677986869268>',
+			'<:lascept:1584600586685517844>',
+			'<:fascept:1584600478602371082>',
 		];
 		this.pristineEmojis = [
-			'<:pcascept:1132227778410971186>',
-			'<:puascept:1132229397898870875>',
-			'<:puascept:1132229397898870875>',
-			'<:peascept:1132228075086676070>',
-			'<:pmascept:1132229015600627773>',
-			'<:plascept:1132228546882961418>',
-			'<:pfascept:1132228239234973767>',
+			'<:pcascept:1584600767392645202>',
+			'<:puascept:1584601354226106511>',
+			'<:puascept:1584601354226106511>',
+			'<:peascept:1584600858354782249>',
+			'<:pmascept:1584601125204529312>',
+			'<:plascept:1584601032917516288>',
+			'<:pfascept:1584600947575885954>',
 		];
-		this.defaultEmoji = '<:ascept:618001305692274698>';
+		this.defaultEmoji = '<:ascept:1584600288768041022>';
 		this.statDesc = `Replenish **?%** of your ${WeaponInterface.magEmoji}MAG as ${WeaponInterface.wpEmoji}WP to an ally with the lowest ${WeaponInterface.wpEmoji}WP. This weapon can overreplenish up to 50% of max ${WeaponInterface.wpEmoji}WP.`;
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

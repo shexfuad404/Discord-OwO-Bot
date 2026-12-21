@@ -1,7 +1,7 @@
 {
 	"sharder": {
 		"path": "/src/owo.js",
-		"name": "OwO Bot"
+		"name": "UmU Bot"
 	},
 
 	"eris": {
@@ -23,6 +23,7 @@
 			"defaultImageFormat": "png",
 			"defaultImageSize": 128,
 			"restMode": true,
+			"intents": 46593,
 			"allowedMentions": {
 				"everyone": false,
 				"roles": false
@@ -30,50 +31,50 @@
 		}
 	},
 
-	"prefix": "owo",
-	"embed_color": 8240363,
-	"success_color": 65280,
-	"fail_color": 16711680,
-	"timeout_color": 6381923,
+	"prefix": "umu",
+	"embed_color": 6514417,
+	"success_color": 2278750,
+	"fail_color": 15680580,
+	"timeout_color": 6583691,
 	"emoji": {
-		"cowoncy": "<:cowoncy:416043450337853441>",
-		"blank": "<:blank:427371936482328596>",
+		"cowoncy": "<:cowoncy_3441:1584596423515709624>",
+		"blank": "<:blank:1584595081044689029>",
 		"invalid": "🚫",
 		"error": "🚫",
-		"crate": "<:crate:523771259302182922>",
-		"lootbox": "<:box:427352600476647425>",
-		"cookie": "<a:cookieeat:423020737364885525>",
-		"fabledLootbox": "<a:flootbox:725570544065445919>",
-		"shards": "<:weaponshard:655902978712272917>",
+		"crate": "<:crate:1584595105346752672>",
+		"lootbox": "<:box_7425:1584596420521107466>",
+		"cookie": "<a:cookieeat:1584595098543456287>",
+		"fabledLootbox": "<a:flootbox:1584595125181485147>",
+		"shards": "<:weaponshard:1584595154310795446>",
 		"previous": "⬅️",
 		"next": "➡️",
 		"steal": "🕵️",
-		"distorted": "<a:distorted:728812986147274835>",
-		"blank_box": "<:blank_box:808212600533942322>",
-		"check_box": "<:check_box:808212600277958667>",
-		"cross_box": "<:cross_box:808212600331829259>",
+		"distorted": "<a:distorted:1584595117971607694>",
+		"blank_box": "<:blank_box:1584595085868277860>",
+		"check_box": "<:check_box:1584595093631934638>",
+		"cross_box": "<:cross_box:1584595108861317281>",
 		"warning": "⚠️",
 		"gear": "⚙️",
 		"wallpaper": "🖼",
 		"tada": "🎉",
 		"battle": "⚔",
-		"essence": "<a:essence:451638978299428875>",
+		"essence": "<a:essence_8875:1584596427869524142>",
 		"star": "⭐",
 		"magnify": "🔎",
 		"perkTicket": {
-			"common": "<:cticket:815767124680114206>",
-			"wcommon": "<:wcticket:930641266159517726>",
-			"giveaway": "<:gticket:1065956261541195898>",
+			"common": "<:cticket:1584595112317427792>",
+			"wcommon": "<:wcticket:1584595150859010218>",
+			"giveaway": "<:gticket:1584595128889380927>",
 			"custom_pet": ""
 		},
 		"gift": "🎁",
 		"check": "✅",
 		"beach": "⛱️",
-		"owo": {
-			"woah": "<:owo_woah:1171297059429691412>",
-			"cry": "<a:owo_cry:1112982715449495592>"
+		"umu": {
+			"woah": "<:owo_woah:1584595143179370507>",
+			"cry": "<a:owo_cry:1584595134958272643>"
 		},
-		"question": "<:question:416100711412137984>"
+		"question": "<:question_7984:1584596431862239242>"
 	},
 	"role": {
 		"admin": ["420112323278143489"],
@@ -95,9 +96,9 @@
 		"1168797827464429618",
 		"1168797748343099444"
 	],
-	"owner": "184587051943985152",
-	"guildlink": "https://discord.com/invite/owobot",
-	"invitelink": "https://discordapp.com/oauth2/authorize?client_id=408785106942164992&permissions=1074120776&scope=bot",
+	"owner": "294614958329561088",
+	"guildlink": "https://discord.com/oauth2/authorize?client_id=1377253461170589776&permissions=1074120776&scope=bot%20applications.commands",
+	"invitelink": "https://discord.com/oauth2/authorize?client_id=1377253461170589776&permissions=1074120776&scope=bot%20applications.commands",
 	"blacklist": {},
 	"debug": true
 }

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -20,9 +20,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Express your emotions!',
 
-	example: ['owo ' + emoteList.join('|')],
+	example: ['umu ' + emoteList.join('|')],
 
-	related: ['owo slap', 'owo kiss', 'owo hug', 'and more'],
+	related: ['umu slap', 'umu kiss', 'umu hug', 'and more'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,11 +15,11 @@ module.exports = new CommandInterface({
 
 	args: '@user|emoji',
 
-	desc: 'Create a waddle emoji! You can add it to server if you have used `owo emoji set`',
+	desc: 'Create a waddle emoji! You can add it to server if you have used `umu emoji set`',
 
-	example: ['owo waddle @user', 'owo waddle :emoji:'],
+	example: ['umu waddle @user', 'umu waddle :emoji:'],
 
-	related: ['owo emoji'],
+	related: ['umu emoji'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

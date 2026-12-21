@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class FStaff extends WeaponInterface {
 		this.name = 'Flame Staff';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cfstaff:572663874353102859>',
-			'<:ufstaff:572663875531440146>',
-			'<:rfstaff:572663875833430016>',
-			'<:efstaff:572663875711795200>',
-			'<:mfstaff:572663875888218114>',
-			'<:lfstaff:572663875904733186>',
-			'<:ffstaff:572663876110254090>',
+			'<:cfstaff:1584600322326921246>',
+			'<:ufstaff:1584601589623161015>',
+			'<:rfstaff:1584601476947255409>',
+			'<:efstaff:1584600413338861720>',
+			'<:mfstaff:1584600700380250122>',
+			'<:lfstaff:1584600610525810742>',
+			'<:ffstaff:1584600504267182141>',
 		];
 		this.pristineEmojis = [
-			'<:pcfstaff:1132227786715705395>',
-			'<:pufstaff:1132229456484913152>',
-			'<:prfstaff:1132229197885087784>',
-			'<:pefstaff:1132228196121710602>',
-			'<:pmfstaff:1132229026455498853>',
-			'<:plfstaff:1132228892720111677>',
-			'<:pffstaff:1132228354746105876>',
+			'<:pcfstaff:1584600788792119416>',
+			'<:pufstaff:1584601378188173413>',
+			'<:prfstaff:1584601254342955174>',
+			'<:pefstaff:1584600879103746108>',
+			'<:pmfstaff:1584601158205440072>',
+			'<:plfstaff:1584601057680425051>',
+			'<:pffstaff:1584600970451619873>',
 		];
-		this.defaultEmoji = '<:fstaff:572663875749675018>';
+		this.defaultEmoji = '<:fstaff:1584600556863889408>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.magEmoji +

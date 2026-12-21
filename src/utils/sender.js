@@ -1,11 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
 let client, global;
+const DEFAULT_EMBED_COLOR = 0x6366f1; // Modern Indigo
 const logChannel = '739393782805692476';
 const modLogChannel = '471579186059018241';
 
@@ -28,7 +29,7 @@ exports.send = function (msg) {
 			let total = content.startsWith(prepend) ? '' : prepend;
 			for (let i in fragments) {
 				if (sendCount >= maxSends) {
-					// Do not send more than 10 messages
+					// Cap splits
 				} else if (total.length + fragments[i].length + append.length >= maxLength) {
 					if (total === '') {
 						return createMessage(msg, 'ERROR: The message is too long to send');
@@ -59,9 +60,9 @@ async function createMessage(msg, content, file, del, opt = {}) {
 			returnMsg || {
 				id: msg.id,
 				channel: msg.channel,
-				edit: (content, file) => {
-					content = cleanContent(content);
-					msg.editOriginalMessage(content, file);
+				edit: (nextContent, nextFile) => {
+					nextContent = cleanContent(nextContent);
+					msg.editOriginalMessage(nextContent, nextFile);
 				},
 			}
 		);
@@ -82,7 +83,7 @@ async function createMessage(msg, content, file, del, opt = {}) {
 }
 
 /**
- * Sends a msg to channel
+ * Sends a reply msg to channel
  */
 exports.reply = function (msg) {
 	return function (emoji, content, del, file, opt) {
@@ -91,7 +92,7 @@ exports.reply = function (msg) {
 		if (typeof content === 'string') tempContent.content = `**${emoji} | ${username}**${content}`;
 		else {
 			tempContent = { ...content };
-			tempContent.content = `**${emoji} | ${username}**${content.content}`;
+			tempContent.content = `**${emoji} | ${username}**${content.content || ''}`;
 		}
 
 		if (typeof content === 'string' && tempContent.content.length >= 2000) {
@@ -119,7 +120,7 @@ exports.reply = function (msg) {
 };
 
 /**
- * Sends a msg to channel
+ * Sends an error msg to channel
  */
 exports.error = function (errorEmoji, msg) {
 	return function (content, del, file, opt) {
@@ -130,11 +131,11 @@ exports.error = function (errorEmoji, msg) {
 			tempContent.content = `**${emoji} | ${username}**${content}`;
 		} else {
 			tempContent = { ...content };
-			tempContent.content = `**${emoji} | ${username}**${content.content}`;
+			tempContent.content = `**${emoji} | ${username}**${content.content || ''}`;
 		}
 
 		if (del) return createMessage(msg, tempContent, file, del, opt);
-		else return createMessage(msg, tempContent, file, opt);
+		else return createMessage(msg, tempContent, file, null, opt);
 	};
 };
 
@@ -151,9 +152,8 @@ exports.msgUser = async function (id, msg) {
 	}
 	let user = await channel.recipient;
 	try {
-		if (channel) await channel.createMessage(msg);
+		if (channel) await channel.createMessage(cleanContent(msg));
 	} catch (err) {
-		// just enough to error log
 		return {
 			dmError: true,
 			id: user.id,
@@ -169,9 +169,8 @@ exports.msgUser = async function (id, msg) {
 exports.msgChannel = async function (channel, msg, options) {
 	if (!msg || !channel) return;
 	channel = channel.match(/[0-9]+/)[0];
-	let message = await client.createMessage(channel, msg);
+	let message = await client.createMessage(channel, cleanContent(msg));
 
-	// Add reactions if there are any
 	if (options && options.react) {
 		for (let i in options.react) {
 			await message.addReaction(options.react[i]);
@@ -183,17 +182,17 @@ exports.msgChannel = async function (channel, msg, options) {
 
 exports.msgLogChannel = async function (msg) {
 	if (!msg) return;
-	client.createMessage(logChannel, msg);
+	client.createMessage(logChannel, cleanContent(msg));
 };
 
 exports.msgModLogChannel = async function (msg) {
 	if (!msg) return;
-	client.createMessage(modLogChannel, msg);
+	client.createMessage(modLogChannel, cleanContent(msg));
 };
 
 exports.editMsg = async function (cid, mid, msg) {
 	if (!msg || !mid || !cid) return;
-	client.editMessage(cid, mid, msg);
+	client.editMessage(cid, mid, cleanContent(msg));
 };
 
 exports.init = function (main) {
@@ -201,16 +200,104 @@ exports.init = function (main) {
 	global = main.global;
 };
 
+function scrubBrandText(text) {
+	if (typeof text !== 'string' || !text) return text;
+	// Protect custom emoji tokens, URLs, and cowoncy before scrubbing brand mentions
+	const saved = [];
+	const hold = (match) => {
+		const token = `__UMU_HOLD_${saved.length}__`;
+		saved.push(match);
+		return token;
+	};
+	let out = text
+		.replace(/<a?:[A-Za-z0-9_]+:[0-9]+>/g, hold)
+		.replace(/https?:\/\/\S+/g, hold)
+		.replace(/cowoncy/gi, hold);
+
+	out = out
+		.replace(/OwO\s*Bot/gi, 'UmU Bot')
+		.replace(/owodex/gi, 'umudex')
+		.replace(/owoify/gi, 'umuify')
+		.replace(/\bOwO\b/g, 'UmU')
+		.replace(/\bOWO\b/g, 'UMU')
+		.replace(/\bowo\b/g, 'umu');
+
+	return out.replace(/__UMU_HOLD_(\d+)__/g, (_, idx) => saved[Number(idx)]);
+}
+
+function modernizeEmbed(rawEmbed) {
+	if (!rawEmbed || typeof rawEmbed !== 'object') return rawEmbed;
+	const embed = { ...rawEmbed };
+
+	// Apply refreshed Indigo palette when no color or old legacy purple/lime/red is used
+	if (embed.color === undefined || embed.color === null || embed.color === 8240363) {
+		embed.color = DEFAULT_EMBED_COLOR;
+	} else if (embed.color === 65280) {
+		embed.color = 0x22c55e; // Emerald
+	} else if (embed.color === 16711680) {
+		embed.color = 0xef4444; // Rose Red
+	} else if (embed.color === 6381923) {
+		embed.color = 0x64748b; // Slate
+	}
+
+	if (embed.title) embed.title = scrubBrandText(embed.title);
+	if (embed.description) embed.description = scrubBrandText(embed.description);
+
+	if (embed.author && typeof embed.author === 'object') {
+		embed.author = {
+			...embed.author,
+			name: embed.author.name ? scrubBrandText(embed.author.name) : embed.author.name,
+		};
+	}
+
+	if (Array.isArray(embed.fields)) {
+		embed.fields = embed.fields.map((f) => ({
+			...f,
+			name: f?.name ? scrubBrandText(f.name) : f?.name,
+			value: f?.value ? scrubBrandText(f.value) : f?.value,
+		}));
+	}
+
+	if (embed.footer && typeof embed.footer === 'object') {
+		const footerText = embed.footer.text ? scrubBrandText(embed.footer.text) : '';
+		embed.footer = {
+			...embed.footer,
+			text: footerText.includes('UmU Bot')
+				? footerText
+				: footerText
+					? `UmU Bot • ${footerText}`
+					: 'UmU Bot',
+		};
+	} else {
+		embed.footer = {
+			text: 'UmU Bot',
+			icon_url: client?.user?.avatarURL || undefined,
+		};
+	}
+
+	if (!embed.timestamp) {
+		embed.timestamp = new Date().toISOString();
+	}
+
+	return embed;
+}
+
 function cleanContent(content) {
 	let tempContent;
 	if (typeof content === 'string') {
-		tempContent = { content };
+		tempContent = { content: scrubBrandText(content) };
 	} else {
 		tempContent = { ...content };
+		if (typeof tempContent.content === 'string') {
+			tempContent.content = scrubBrandText(tempContent.content);
+		}
 	}
 	if (tempContent.embed) {
 		tempContent.embeds = [tempContent.embed];
 		delete tempContent.embed;
+	}
+	if (Array.isArray(tempContent.embeds)) {
+		tempContent.embeds = tempContent.embeds.map(modernizeEmbed);
 	}
 	return tempContent;
 }

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -403,7 +403,7 @@ let getDisplayPage = async function (p, user, page, sort, opt = {}) {
 	/* Parse actual weapon data for each weapon */
 	let descUser = `These weapons belong to <@${user.id}>`;
 	let descHelp =
-		'Description: `owo weapon {weaponID}`\nEquip: `owo weapon {weaponID} {animal}`\nUnequip: `owo weapon unequip {weaponID}`\nReroll: `owo w rr {weaponID} [passive|stat]`\nSell: `owo sell {weaponID|cw,rw,uw...}`\nDismantle: `owo dismantle {weaponID|cw,rw,uw...}`\n';
+		'Description: `umu weapon {weaponID}`\nEquip: `umu weapon {weaponID} {animal}`\nUnequip: `umu weapon unequip {weaponID}`\nReroll: `umu w rr {weaponID} [passive|stat]`\nSell: `umu sell {weaponID|cw,rw,uw...}`\nDismantle: `umu dismantle {weaponID|cw,rw,uw...}`\n';
 	let desc = '';
 	let fieldText;
 	let fields = [];
@@ -637,7 +637,7 @@ exports.describe = async function (p, uwid) {
 	/* If no weapon */
 	if (!weapon) {
 		p.errorMsg(
-			', I could not find a weapon with that unique weapon id! Please use `owo weapon` for the weapon ID!'
+			', I could not find a weapon with that unique weapon id! Please use `umu weapon` for the weapon ID!'
 		);
 		return;
 	}
@@ -667,7 +667,7 @@ exports.describe = async function (p, uwid) {
 	if (weapon.hasTakedownTracker) {
 		desc += `**Kills:** \`${p.global.toFancyNum(weapon.kills)}\`\n`;
 	}
-	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:531620120976687114>`;
+	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:1584595954449907834>`;
 	desc += `\n**Description:** ${weapon.desc}\n`;
 	if (weapon.buffList.length > 0) {
 		desc += '\n';

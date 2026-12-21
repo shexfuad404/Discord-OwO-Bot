@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ module.exports = class Taunt extends BuffInterface {
 		this.id = 1;
 		this.name = 'Taunt';
 		this.debuff = false;
-		this.emoji = '<:taunt:546615322598440960>';
+		this.emoji = '<:taunt:1584596416532193503>';
 		this.statDesc =
 			'Taunts the enemy team and forces all opponents to attack this animal. Reduces incoming damage by **?**%';
 		this.qualityList = [[30, 50]];

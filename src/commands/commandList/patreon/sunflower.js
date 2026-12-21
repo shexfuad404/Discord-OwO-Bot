@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:sunflower2:818742418663931904>';
+const emoji = '<a:sunflower2_1904:1584600087588249681>';
 const owner = '541103499992367115';
 const data = 'sunflower';
 
@@ -82,6 +82,6 @@ async function give(p, user) {
 	p.send(
 		`${emoji} **| ${
 			user.username
-		}**, you have received two beautiful sunflowers from **${p.getName()}**. I hope it brightens your day! <a:sunflower1:818742418290507796>\n`
+		}**, you have received two beautiful sunflowers from **${p.getName()}**. I hope it brightens your day! <a:sunflower1_7796:1584600083490676959>\n`
 	);
 }

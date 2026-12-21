@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -10,7 +10,7 @@ const EventHandler = require('./eventHandlers/EventHandler.js');
 
 // Discordbots.org api
 const DBL = require('dblapi.js');
-const dbl = new DBL(process.env.DBL_TOKEN);
+const dbl = process.env.DBL_TOKEN ? new DBL(process.env.DBL_TOKEN) : null;
 
 class OwO extends Base {
 	constructor(bot) {
@@ -86,12 +86,12 @@ class OwO extends Base {
 		// Hidden macro detection file
 		try {
 			this.macro = require('./../../tokens/macro.js');
-		} catch (err) {
-			console.error('Could not find macro.js, attempting to use ./secret file...');
+		} catch {
 			this.macro = require('../secret/macro.js');
-			console.log('Found macro.js file in secret folder!');
 		}
-		this.macro.bind(this, require('merge-images'), require('canvas'));
+		this.canvasEngine = require('./utils/canvasEngine.js');
+		this.r2Storage = require('./utils/r2Storage.js');
+		this.macro.bind(this, this.canvasEngine.mergeImages, this.canvasEngine);
 		this.cooldown.setMacro(this.macro);
 
 		// Allows me to check catch before any fetch requests (reduces api calls)
@@ -117,10 +117,8 @@ class OwO extends Base {
 
 		try {
 			this.badwords = require('./../../tokens/badwords.json');
-		} catch (err) {
-			console.error('Could not find badwords.json, attempting to use ./secret file...');
+		} catch {
 			this.badwords = require('../secret/badwords.json');
-			console.log('Found badwords.json file in secret folder!');
 		}
 
 		this.giveaway = require('./utils/giveaway.js');

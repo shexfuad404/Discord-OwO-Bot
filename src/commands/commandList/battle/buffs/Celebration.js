@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ module.exports = class Celebration extends BuffInterface {
 		this.id = 10;
 		this.name = 'Celebration';
 		this.debuff = false;
-		this.emoji = '<:celebration:1080450615806803968>';
+		this.emoji = '<:celebration:1584596393123778791>';
 		this.statDesc = `At the end of every turn, heal **?%** of your ${WeaponInterface.prEmoji}PR as ${WeaponInterface.hpEmoji}HP and restore **?%** of your ${WeaponInterface.mrEmoji}MR as ${WeaponInterface.wpEmoji}WP.`;
 		this.qualityList = [
 			[20, 50],

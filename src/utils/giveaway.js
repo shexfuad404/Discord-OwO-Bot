@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -11,7 +11,7 @@ const rewardUtil = require('./rewardUtil.js');
 const mysql = require('../botHandlers/mysqlHandler.js');
 const config = require('../data/config.json');
 const giveawayJson = require('../data/giveaway.json');
-let owo;
+let umu;
 let totalGiveawayChance = 0;
 let giveaways = [];
 const giveawayTimers = {};
@@ -101,7 +101,7 @@ exports.createContent = function (giveaway) {
 };
 
 exports.checkGiveawayTimeout = async function (_owo) {
-	owo = _owo;
+	umu = _owo;
 	const sql = `SELECT * from giveaway WHERE active = 1;`;
 	const result = await mysql.query(sql);
 	result.forEach((giveaway) => {
@@ -110,7 +110,7 @@ exports.checkGiveawayTimeout = async function (_owo) {
 			return;
 		}
 
-		if (owo.bot.channelGuildMap[giveaway.cid]) {
+		if (umu.bot.channelGuildMap[giveaway.cid]) {
 			const diff = new Date(giveaway.endDate) - Date.now();
 			console.log(`Found giveaway timeout for: ${giveaway.cid} ${diff}ms`);
 			if (diff <= 0) {
@@ -304,7 +304,7 @@ async function createMessage(
 			)}**\nCongrats to the following players for winning!\n`;
 			for (let i in userWinners) {
 				const winner = userWinners[i];
-				const user = await owo.fetch.getUser(winner.id, false);
+				const user = await umu.fetch.getUser(winner.id, false);
 				if (user) {
 					embed.description += `\n${global.getUniqueName(user)} • <@${winner.id}>`;
 				} else {
@@ -322,7 +322,7 @@ async function createMessage(
 }
 
 async function msgWinners(winners, channelId, messageId) {
-	const guildId = owo.bot.channelGuildMap[channelId];
+	const guildId = umu.bot.channelGuildMap[channelId];
 	const msg = `${config.emoji.tada} **|** Congratulations! You won the giveaway in https://discord.com/channels/${guildId}/${channelId}/${messageId}`;
 	winners.forEach((winner) => {
 		sender.msgUser(winner.id, msg);

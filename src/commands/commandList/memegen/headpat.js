@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,11 +15,11 @@ module.exports = new CommandInterface({
 
 	args: '@user|emoji',
 
-	desc: 'Create a headpat emoji! You can add it to server if you have used `owo emoji set`',
+	desc: 'Create a headpat emoji! You can add it to server if you have used `umu emoji set`',
 
-	example: ['owo headpat @user', 'owo headpat :emoji:'],
+	example: ['umu headpat @user', 'umu headpat :emoji:'],
 
-	related: ['owo emoji'],
+	related: ['umu emoji'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

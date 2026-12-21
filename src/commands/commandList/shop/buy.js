@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -18,9 +18,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Buy an item from the shop!',
 
-	example: ['owo buy 2'],
+	example: ['umu buy 2'],
 
-	related: ['owo shop'],
+	related: ['umu shop'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 
@@ -39,7 +39,7 @@ module.exports = new CommandInterface({
 
 function buy(p, id) {
 	if (id <= 0) {
-		p.errorMsg(', that item does not exist! Please choose one from `owo shop`!', 3000);
+		p.errorMsg(', that item does not exist! Please choose one from `umu shop`!', 3000);
 	} else if (id <= 7) {
 		ringUtil.buy(p, id);
 	} else if (id <= 150) {
@@ -47,6 +47,6 @@ function buy(p, id) {
 	} else if (id > 200) {
 		wallpaperUtil.buy(p, id);
 	} else {
-		p.errorMsg(', that item does not exist! Please choose one from `owo shop`!', 3000);
+		p.errorMsg(', that item does not exist! Please choose one from `umu shop`!', 3000);
 	}
 }

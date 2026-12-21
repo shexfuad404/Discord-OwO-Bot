@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -90,7 +90,7 @@ async function getWallpaperPage(p, currentPage, totalPages) {
 
 	let embed = {
 		author: {
-			name: 'OwO Shop: Wallpapers',
+			name: 'UmU Shop: Wallpapers',
 			icon_url: p.msg.author.avatarURL,
 		},
 		color: p.config.embed_color,
@@ -107,7 +107,7 @@ async function getWallpaperPage(p, currentPage, totalPages) {
 		let cLength = charLen - result[0].bname.length + (4 - ('' + price).length);
 		embed.description = `\`${idOffset + result[0].bid}\` **\`${result[0].bname}\`**\`${'-'.repeat(
 			cLength
-		)} ${price}\` <:cowoncy:416043450337853441>`;
+		)} ${price}\` <:cowoncy_3441:1584596423515709624>`;
 		embed.image = {
 			url: `${process.env.GEN_HOST}/background/${result[0].bid}.png`,
 		};

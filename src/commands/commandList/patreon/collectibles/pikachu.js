@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ class Pikachu extends Collectible {
 
 		this.key = 'pikachu';
 		this.alias = ['pikachu', 'chu'];
-		this.emoji = '<a:pikachu:1099236809390702612>';
+		this.emoji = '<a:pikachu:1584599811640918117>';
 		this.owners = [
 			'768465041489657867',
 			'968621197011062804',

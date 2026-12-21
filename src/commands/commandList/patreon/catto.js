@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -8,9 +8,9 @@
 const CommandInterface = require('../../CommandInterface.js');
 
 const emojis = [
-	'<a:cat1:965356299082690590>',
-	'<a:cat2:965356299221078016>',
-	'<a:cat3:965356298600337418>',
+	'<a:cat1_0590:1584599264355680267>',
+	'<a:cat2_8016:1584599272702087298>',
+	'<a:cat3_7418:1584599287411769344>',
 ];
 const owners = ['412812867348463636', '692146302284202134', '606142158067597332'];
 const data = 'catto';
@@ -33,11 +33,11 @@ function sendGive(giver, receiver) {
 	let msg = `${emoji} **| ${receiver.username}**, you have received one catto from ${giver.username}! *meow~*\n${this.config.emoji.blank} **|** `;
 	const rand = Math.random();
 	if (rand < 0.333) {
-		msg += "He's probably sleeping don't wake him up... <a:cat4:965356298893950977>";
+		msg += "He's probably sleeping don't wake him up... <a:cat4_0977:1584599290771410954>";
 	} else if (rand < 0.666) {
-		msg += 'The purr-fect company for your lonely nights <a:cat5:965356298965245992>';
+		msg += 'The purr-fect company for your lonely nights <a:cat5:1584599294210609154>';
 	} else {
-		msg += "Maybe now you'll have 9 lives to waste...probably <a:cat6:965356298814238800>";
+		msg += "Maybe now you'll have 9 lives to waste...probably <a:cat6:1584599297398145076>";
 	}
 	this.send(msg);
 }

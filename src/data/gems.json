@@ -1,7 +1,7 @@
 {
 	"gems": {
 		"cgem1": {
-			"emoji": "<:cgem1:492572122120585240>",
+			"emoji": "<:cgem1:1584596478742237311>",
 			"id": 51,
 			"chance": 0.22,
 			"type": "Hunting",
@@ -9,7 +9,7 @@
 			"length": 25
 		},
 		"ugem1": {
-			"emoji": "<:ugem1:492572122514980864>",
+			"emoji": "<:ugem1:1584596579971498067>",
 			"id": 52,
 			"chance": 0.22,
 			"type": "Hunting",
@@ -17,7 +17,7 @@
 			"length": 25
 		},
 		"rgem1": {
-			"emoji": "<:rgem1:492572122888011776>",
+			"emoji": "<:rgem1:1584596564675141653>",
 			"id": 53,
 			"chance": 0.2,
 			"type": "Hunting",
@@ -25,7 +25,7 @@
 			"length": 50
 		},
 		"egem1": {
-			"emoji": "<:egem1:492572122477101056>",
+			"emoji": "<:egem1:1584596494948769853>",
 			"id": 54,
 			"chance": 0.2,
 			"type": "Hunting",
@@ -33,7 +33,7 @@
 			"length": 75
 		},
 		"mgem1": {
-			"emoji": "<:mgem1:492572122590478356>",
+			"emoji": "<:mgem1:1584596548610695231>",
 			"id": 55,
 			"chance": 0.1,
 			"type": "Hunting",
@@ -41,7 +41,7 @@
 			"length": 75
 		},
 		"lgem1": {
-			"emoji": "<a:lgem1:492572124251422720>",
+			"emoji": "<a:lgem1:1584596528717365371>",
 			"id": 56,
 			"chance": 0.05,
 			"type": "Hunting",
@@ -49,7 +49,7 @@
 			"length": 100
 		},
 		"fgem1": {
-			"emoji": "<a:fgem1:492572124070936586>",
+			"emoji": "<a:fgem1:1584596511860203712>",
 			"id": 57,
 			"chance": 0.01,
 			"type": "Hunting",
@@ -57,105 +57,105 @@
 			"length": 100
 		},
 		"cgem2": {
-			"emoji": "<:cgem2:492803120267788298>",
+			"emoji": "<:cgem2:1584596482554732685>",
 			"id": 58,
 			"chance": 0.22,
 			"type": "Patreon",
 			"length": 25
 		},
 		"ugem2": {
-			"emoji": "<:ugem2:492803121970413569>",
+			"emoji": "<:ugem2:1584596584778440836>",
 			"id": 59,
 			"chance": 0.22,
 			"type": "Patreon",
 			"length": 50
 		},
 		"rgem2": {
-			"emoji": "<:rgem2:492803121420959746>",
+			"emoji": "<:rgem2:1584596567946698833>",
 			"id": 60,
 			"chance": 0.2,
 			"type": "Patreon",
 			"length": 75
 		},
 		"egem2": {
-			"emoji": "<:egem2:492803121245061131>",
+			"emoji": "<:egem2:1584596498648400045>",
 			"id": 61,
 			"chance": 0.2,
 			"type": "Patreon",
 			"length": 100
 		},
 		"mgem2": {
-			"emoji": "<:mgem2:492803121840521276>",
+			"emoji": "<:mgem2:1584596552188559451>",
 			"id": 62,
 			"chance": 0.1,
 			"type": "Patreon",
 			"length": 200
 		},
 		"lgem2": {
-			"emoji": "<a:lgem2:492803122503352321>",
+			"emoji": "<a:lgem2:1584596532361957558>",
 			"id": 63,
 			"chance": 0.05,
 			"type": "Patreon",
 			"length": 300
 		},
 		"fgem2": {
-			"emoji": "<a:fgem2:492804215408820225>",
+			"emoji": "<a:fgem2:1584596515345932409>",
 			"id": 64,
 			"chance": 0.01,
 			"type": "Patreon",
 			"length": 500
 		},
 		"cgem3": {
-			"emoji": "<:cgem3:510366792024195072>",
+			"emoji": "<:cgem3:1584596485264380066>",
 			"id": 65,
 			"chance": 0.22,
 			"type": "Empowering",
 			"length": 50
 		},
 		"ugem3": {
-			"emoji": "<:ugem3:510366792095367189>",
+			"emoji": "<:ugem3:1584596587286499430>",
 			"id": 66,
 			"chance": 0.22,
 			"type": "Empowering",
 			"length": 100
 		},
 		"rgem3": {
-			"emoji": "<:rgem3:510366792653340674>",
+			"emoji": "<:rgem3:1584596570949812236>",
 			"id": 67,
 			"chance": 0.2,
 			"type": "Empowering",
 			"length": 250
 		},
 		"egem3": {
-			"emoji": "<:egem3:510366792800272394>",
+			"emoji": "<:egem3:1584596502699839498>",
 			"id": 68,
 			"chance": 0.2,
 			"type": "Empowering",
 			"length": 450
 		},
 		"mgem3": {
-			"emoji": "<:mgem3:510366792447819777>",
+			"emoji": "<:mgem3:1584596555246346341>",
 			"id": 69,
 			"chance": 0.1,
 			"type": "Empowering",
 			"length": 525
 		},
 		"lgem3": {
-			"emoji": "<a:lgem3:510366794729652224>",
+			"emoji": "<a:lgem3:1584596535289581588>",
 			"id": 70,
 			"chance": 0.05,
 			"type": "Empowering",
 			"length": 800
 		},
 		"fgem3": {
-			"emoji": "<a:fgem3:510366794792566785>",
+			"emoji": "<a:fgem3:1584596519242174654>",
 			"id": 71,
 			"chance": 0.01,
 			"type": "Empowering",
 			"length": 1000
 		},
 		"cgem4": {
-			"emoji": "<:cgem4:510366763255463936>",
+			"emoji": "<:cgem4:1584596488070111342>",
 			"id": 72,
 			"chance": 0.22,
 			"type": "Lucky",
@@ -163,7 +163,7 @@
 			"amount": 1
 		},
 		"ugem4": {
-			"emoji": "<:ugem4:510366764249382922>",
+			"emoji": "<:ugem4:1584596590310592512>",
 			"id": 73,
 			"chance": 0.22,
 			"type": "Lucky",
@@ -171,7 +171,7 @@
 			"amount": 2
 		},
 		"rgem4": {
-			"emoji": "<:rgem4:510366763884478464>",
+			"emoji": "<:rgem4:1584596574103674930>",
 			"id": 74,
 			"chance": 0.2,
 			"type": "Lucky",
@@ -179,7 +179,7 @@
 			"amount": 3
 		},
 		"egem4": {
-			"emoji": "<:egem4:510366763972558848>",
+			"emoji": "<:egem4:1584596505547899051>",
 			"id": 75,
 			"chance": 0.2,
 			"type": "Lucky",
@@ -187,7 +187,7 @@
 			"amount": 4
 		},
 		"mgem4": {
-			"emoji": "<:mgem4:510366763993661440>",
+			"emoji": "<:mgem4:1584596558270431425>",
 			"id": 76,
 			"chance": 0.1,
 			"type": "Lucky",
@@ -195,7 +195,7 @@
 			"amount": 5
 		},
 		"lgem4": {
-			"emoji": "<a:lgem4:510366765826572295>",
+			"emoji": "<a:lgem4:1584596539043610705>",
 			"id": 77,
 			"chance": 0.05,
 			"type": "Lucky",
@@ -203,7 +203,7 @@
 			"amount": 6
 		},
 		"fgem4": {
-			"emoji": "<a:fgem4:510366765340033025>",
+			"emoji": "<a:fgem4:1584596522253684900>",
 			"id": 78,
 			"chance": 0.01,
 			"type": "Lucky",
@@ -211,49 +211,49 @@
 			"amount": 7
 		},
 		"cgem5": {
-			"emoji": "<:cstar:1101731000721096744>",
+			"emoji": "<:cstar:1584596492205686794>",
 			"id": 79,
 			"chance": 0.22,
 			"type": "Special",
 			"length": 50
 		},
 		"ugem5": {
-			"emoji": "<:ustar:1101731011236220998>",
+			"emoji": "<:ustar:1584596593397596304>",
 			"id": 80,
 			"chance": 0.22,
 			"type": "Special",
 			"length": 100
 		},
 		"rgem5": {
-			"emoji": "<:rstar:1101731009684328479>",
+			"emoji": "<:rstar:1584596576913850409>",
 			"id": 81,
 			"chance": 0.2,
 			"type": "Special",
 			"length": 250
 		},
 		"egem5": {
-			"emoji": "<:estar:1101731002021330974>",
+			"emoji": "<:estar:1584596508949356584>",
 			"id": 82,
 			"chance": 0.2,
 			"type": "Special",
 			"length": 450
 		},
 		"mgem5": {
-			"emoji": "<:mstar:1101731007918526524>",
+			"emoji": "<:mstar:1584596561621684476>",
 			"id": 83,
 			"chance": 0.1,
 			"type": "Special",
 			"length": 525
 		},
 		"lgem5": {
-			"emoji": "<a:lstar:1101731005473230880>",
+			"emoji": "<a:lstar:1584596545020502137>",
 			"id": 84,
 			"chance": 0.05,
 			"type": "Special",
 			"length": 800
 		},
 		"fgem5": {
-			"emoji": "<a:fstar:1101735557001908274>",
+			"emoji": "<a:fstar:1584596525168992258>",
 			"id": 85,
 			"chance": 0.01,
 			"type": "Special",

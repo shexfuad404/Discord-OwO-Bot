@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,9 +15,9 @@ module.exports = new CommandInterface({
 
 	args: '{amount}',
 
-	desc: "This command is now deprecated. ~~Drop some cowoncy in a channel with 'owo drop {amount}'! Users can pick it up with 'owo pickup {amount}' If you try to pick up more than what's on the floor, you'll lose that amount! Be careful!~~",
+	desc: "This command is now deprecated. ~~Drop some cowoncy in a channel with 'umu drop {amount}'! Users can pick it up with 'umu pickup {amount}' If you try to pick up more than what's on the floor, you'll lose that amount! Be careful!~~",
 
-	example: ['owo drop 3000'],
+	example: ['umu drop 3000'],
 
 	related: [],
 
@@ -67,7 +67,7 @@ async function drop(p) {
 			p.getName() +
 			'** dropped **' +
 			p.global.toFancyNum(amount) +
-			'** cowoncy!\n**<:blank:427371936482328596> |** Use `owo pickup` to pick it up! ',
+			'** cowoncy!\n**<:blank:1584595081044689029> |** Use `umu pickup` to pick it up! ',
 		8000
 	);
 	p.quest('drop');
@@ -108,7 +108,7 @@ async function pickup(p) {
 		p.send(
 			'**💰 | ' +
 				p.getName() +
-				"**, there's not enough cowoncy on the floor!\n**<:blank:427371936482328596> |** You felt nice so you dropped **" +
+				"**, there's not enough cowoncy on the floor!\n**<:blank:1584595081044689029> |** You felt nice so you dropped **" +
 				amount +
 				'** cowoncy!',
 			8000

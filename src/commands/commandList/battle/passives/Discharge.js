@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Discharge extends PassiveInterface {
 		this.name = 'Discharge';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cdischarge:572285186864185344>',
-			'<:udischarge:572285186897739777>',
-			'<:rdischarge:572285186599944204>',
-			'<:edischarge:572285187044671489>',
-			'<:mdischarge:572285187048734722>',
-			'<:ldischarge:572285187023699988>',
-			'<:fdischarge:572285187002466364>',
+			'<:cdischarge:1584596635592429578>',
+			'<:udischarge:1584597066745782395>',
+			'<:rdischarge:1584596990786936953>',
+			'<:edischarge:1584596710649499799>',
+			'<:mdischarge:1584596924097503432>',
+			'<:ldischarge:1584596852227969106>',
+			'<:fdischarge:1584596779909906524>',
 		];
 		this.statDesc = `When ${WeaponInterface.wpEmoji}WP is replenished, deal **?%** of the replenished amount to a random enemy as ${WeaponInterface.magEmoji}MAG damage`;
 		this.qualityList = [[100, 140]];

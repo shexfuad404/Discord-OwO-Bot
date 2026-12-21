@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,7 +16,7 @@ module.exports = new CommandInterface({
 
 	desc: "Generate a Drake meme! Seperate the two arguments with a '|' bar, or press 'Shift+Enter' between arguments",
 
-	example: ['owo drake Using Discord to communicate with friends | Using discord to play OwO bot'],
+	example: ['umu drake Using Discord to communicate with friends | Using discord to play UmU bot'],
 
 	related: [],
 

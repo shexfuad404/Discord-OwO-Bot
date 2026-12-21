@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -97,7 +97,7 @@ async function getPatreons(p) {
 
 	await p.send(text, null, null, { split: true });
 	await p.send(
-		'Type `owo distributecowoncy {amount}` to send monthly cowoncy to ' +
+		'Type `umu distributecowoncy {amount}` to send monthly cowoncy to ' +
 			patreons.cowoncy.length +
 			'+' +
 			result.length +

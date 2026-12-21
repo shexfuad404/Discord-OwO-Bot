@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Regret extends Collectible {
 		super();
 
 		this.key = 'regret';
-		this.emoji = '<a:regret:1288001896346419230>';
+		this.emoji = '<a:regret:1584599904632700988>';
 		this.owners = ['486604819545587723'];
 		this.pluralName = 'regret';
 		this.singleName = 'regrets';

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,11 +7,23 @@
 
 const request = require('request');
 const WeaponInterface = require('./WeaponInterface.js');
+const canvasEngine = require('../../../utils/canvasEngine.js');
 
-/* Generates a battle image by my battle image generation api */
-exports.generateImage = function (teams) {
+/* Generates a battle image using local canvas engine or external API */
+exports.generateImage = async function (teams) {
 	/* Construct json for POST request */
 	var info = generateJson(teams);
+
+	if (!process.env.GEN_API_HOST) {
+		try {
+			const buf = canvasEngine.generateBattleCard(info);
+			const saved = await canvasEngine.saveImage('battle', buf);
+			return saved.url;
+		} catch (err) {
+			return '';
+		}
+	}
+
 	info.password = process.env.GEN_PASS;
 
 	/* Returns a promise to avoid callback hell */

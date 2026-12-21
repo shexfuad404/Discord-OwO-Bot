@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,11 +12,11 @@ module.exports = new CommandInterface({
 
 	args: '{disable|enable}',
 
-	desc: "View the latest announcement! Announcements will also be displayed in your daily command! You can disable this by typing 'owo announcement disable'",
+	desc: "View the latest announcement! Announcements will also be displayed in your daily command! You can disable this by typing 'umu announcement disable'",
 
-	example: ['owo announcement', 'owo announcement enable', 'owo announcement disable'],
+	example: ['umu announcement', 'umu announcement enable', 'umu announcement disable'],
 
-	related: ['owo daily'],
+	related: ['umu daily'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

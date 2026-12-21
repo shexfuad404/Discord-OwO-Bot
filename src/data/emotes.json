@@ -104,7 +104,7 @@
 		},
 		"kiss": {
 			"name": "kiss",
-			"msg": ["? kissed ?! Cute!", "? kisses ?!! OwO", "? kisses ?'s lips~"],
+			"msg": ["? kissed ?! Cute!", "? kisses ?!! UmU", "? kisses ?'s lips~"],
 			"self": [
 				"H-how do you kiss yourself, ??",
 				"I'll kiss you instead, ? ;c",
@@ -115,7 +115,7 @@
 			"name": "lick",
 			"msg": [
 				"? licks ?! lewd~",
-				"? licks ?! OwO",
+				"? licks ?! UmU",
 				"? gives ? a lick!",
 				"? licks ?!! Yummy!!",
 				"? licks ?!! How does it taste?!"
@@ -186,7 +186,7 @@
 		},
 		"tickle": {
 			"name": "tickle",
-			"msg": ["? tickles ?! Ha!", "? tickles ?! OwO!", "? tickles ?! Hehe~!"],
+			"msg": ["? tickles ?! Ha!", "? tickles ?! UmU!", "? tickles ?! Hehe~!"],
 			"self": ["You can't tickle yourself, ?..."]
 		},
 		"kill": {

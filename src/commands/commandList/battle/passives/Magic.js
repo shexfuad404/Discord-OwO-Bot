@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class Magic extends PassiveInterface {
 		this.name = 'Magic';
 		this.basicDesc = 'Increases your Magic';
 		this.emojis = [
-			'<:cmag:535290422340222987>',
-			'<:umag:535290422969499668>',
-			'<:rmag:535290422973562920>',
-			'<:emag:535290422940139520>',
-			'<:mmag:535290422923231247>',
-			'<:lmag:535290422893871114>',
-			'<:fmag:535290422852059138>',
+			'<:cmag:1584596656077410405>',
+			'<:umag:1584597091475390586>',
+			'<:rmag:1584597020855894179>',
+			'<:emag:1584596733621698691>',
+			'<:mmag:1584596946205544540>',
+			'<:lmag:1584596878215880855>',
+			'<:fmag:1584596805558079621>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.magEmoji}MAG by **?%**`;
 		this.qualityList = [[5, 20]];

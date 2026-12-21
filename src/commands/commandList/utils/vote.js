@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -31,7 +31,7 @@ module.exports = new CommandInterface({
 
 	example: [],
 
-	related: ['owo daily', 'owo money'],
+	related: ['umu daily', 'umu money'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 
@@ -46,9 +46,9 @@ module.exports = new CommandInterface({
 		const voted = await p.dbl.hasVoted('' + p.msg.author.id);
 		if (!voted) {
 			let text = `**${p.config.emoji.check} | Your daily vote is available!**\n`;
-			text += '**<:blank:427371936482328596> |** You can vote every 12 hours!';
+			text += '**<:blank:1584595081044689029> |** You can vote every 12 hours!';
 			//text += "**⚠ |** Automatic votes are currently broken!\n";
-			//text += "**<:blank:427371936482328596> |** Please retype `owo vote` 1-10min after you vote!\n";
+			//text += "**<:blank:1584595081044689029> |** Please retype `umu vote` 1-10min after you vote!\n";
 			p.send({ content: text, components: voteComponent });
 			return;
 		}
@@ -114,9 +114,9 @@ module.exports = new CommandInterface({
 			p.logger.incr('cowoncy', bonus + patreonBonus + weekendBonus, { type: 'vote' }, p.msg);
 		} else {
 			let text = `**${p.config.emoji.check} |** Click the link to vote and gain 100+ cowoncy!\n`;
-			text += '**<:blank:427371936482328596> |** You can vote every 12 hours!\n';
+			text += '**<:blank:1584595081044689029> |** You can vote every 12 hours!\n';
 			text +=
-				'**<:blank:427371936482328596> |** Your daily vote is available in **' +
+				'**<:blank:1584595081044689029> |** Your daily vote is available in **' +
 				(12 - result[0].time) +
 				' H**\n';
 			p.send({ content: text, components: voteComponent });
@@ -127,9 +127,9 @@ module.exports = new CommandInterface({
 function patreonMsg(amount) {
 	if (!amount || amount == 0) return '';
 	return (
-		'\n**<:blank:427371936482328596> |** And **' +
+		'\n**<:blank:1584595081044689029> |** And **' +
 		amount +
-		'** cowoncy for being a <:patreon:449705754522419222> Patreon!'
+		'** cowoncy for being a <:patreon:1584596435280863323> Patreon!'
 	);
 }
 
@@ -140,13 +140,13 @@ function getRandomBox() {
 			'INSERT INTO lootbox(id,boxcount,claimcount,claim) VALUES (' +
 			this.msg.author.id +
 			",1,0,'2017-01-01') ON DUPLICATE KEY UPDATE boxcount = boxcount + 1;";
-		box.text = '**<:box:427352600476647425> |** You received a lootbox!\n';
+		box.text = '**<:box_7425:1584596420521107466> |** You received a lootbox!\n';
 	} else {
 		box.sql =
 			'INSERT INTO crate(uid,cratetype,boxcount,claimcount,claim) VALUES ((SELECT uid FROM user WHERE id = ' +
 			this.msg.author.id +
 			"),0,1,0,'2017-01-01') ON DUPLICATE KEY UPDATE boxcount = boxcount + 1;";
-		box.text = '**<:crate:523771259302182922> |** You received a weapon crate!\n';
+		box.text = '**<:crate:1584595105346752672> |** You received a weapon crate!\n';
 	}
 	return box;
 }

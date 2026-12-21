@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,17 +7,18 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 const alterCowoncy = require('../patreon/alterCowoncy.js');
+const wallet = require('../gamble/gambleWallet.js');
 
 module.exports = new CommandInterface({
 	alias: ['cowoncy', 'money', 'currency', 'cash', 'credit', 'balance'],
 
 	args: '',
 
-	desc: 'Check your cowoncy balance! You can earn more cowoncy through dailies and voting!',
+	desc: 'Check your cowoncy balance! You can earn more cowoncy through dailies, voting, and games!',
 
-	example: [],
+	example: ['umu cash', 'umu balance'],
 
-	related: ['owo give', 'owo daily', 'owo vote', 'owo my money'],
+	related: ['umu give', 'umu daily', 'umu miner', 'umu box'],
 
 	permissions: ['sendMessages'],
 
@@ -28,10 +29,8 @@ module.exports = new CommandInterface({
 	six: 500,
 
 	execute: async function () {
-		const sql = `SELECT money FROM cowoncy WHERE id = ${this.msg.author.id};`;
-		const result = await this.query(sql);
-
-		const money = result[0] ? this.global.toFancyNum(result[0].money) : '0';
+		const rawMoney = await wallet.getBalance(this, this.msg.author.id);
+		const money = this.global.toFancyNum(rawMoney);
 		let text = `${
 			this.config.emoji.cowoncy
 		} **| ${this.getName()}**, you currently have **__${money}__ cowoncy!**`;

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -17,13 +17,13 @@ module.exports = class Kamikaze extends PassiveInterface {
 		this.name = 'Kamikaze';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:ckkaze:619835003664072711>',
-			'<:ukkaze:619834825486106624>',
-			'<:rkkaze:619834825330655242>',
-			'<:ekkaze:619834825293168650>',
-			'<:mkkaze:619834825309814786>',
-			'<:lkkaze:619834825699754004>',
-			'<:fkkaze:619834825217671168>',
+			'<:ckkaze:1584596647667572737>',
+			'<:ukkaze:1584597081685758013>',
+			'<:rkkaze:1584597007341985852>',
+			'<:ekkaze:1584596723785801809>',
+			'<:mkkaze:1584596937267613787>',
+			'<:lkkaze:1584596864026673182>',
+			'<:fkkaze:1584596795948802089>',
 		];
 		this.statDesc = `When the animal dies, deal **?%** of its max ${WeaponInterface.hpEmoji}HP as ${WeaponInterface.magEmoji}MAG dmg to the attacker`;
 		this.qualityList = [[50, 75]];

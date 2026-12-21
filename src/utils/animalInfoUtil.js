@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2024 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -141,20 +141,22 @@ class AnimalJson {
 	}
 
 	getRank(rankName) {
-		rankName = this.rankNameToKey[rankName?.toLowerCase()];
+		if (!this.rankNameToKey || !this.ranks || !rankName) return undefined;
+		rankName = this.rankNameToKey[rankName.toLowerCase()];
 		return this.ranks[rankName];
 	}
 
 	getOrder() {
-		return this.order;
+		return this.order || [];
 	}
 
 	getRanks() {
-		return this.ranks;
+		return this.ranks || {};
 	}
 
 	getAnimal(animalName) {
-		animalName = this.animalNameToKey[animalName?.toLowerCase()];
+		if (!this.animalNameToKey || !this.animals || !animalName) return undefined;
+		animalName = this.animalNameToKey[animalName.toLowerCase()];
 		return this.animals[animalName];
 	}
 
@@ -163,9 +165,9 @@ class AnimalJson {
 	 *
 	 * Ex:
 	 * [...
-	 *   "gsquid": "<a:gsquid:417968419984375808>",
-	 *   "squid": "<a:gsquid:417968419984375808>",
-	 *   "<a:gsquid:417968419984375808>": "<a:gsquid:417968419984375808>",
+	 *   "gsquid": "<a:gsquid:1584600268585304170>",
+	 *   "squid": "<a:gsquid:1584600268585304170>",
+	 *   "<a:gsquid:1584600268585304170>": "<a:gsquid:1584600268585304170>",
 	 * ...]
 	 */
 	addAnimalKeyMap(animal) {

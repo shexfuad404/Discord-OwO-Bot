@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -25,9 +25,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Displays your ranking of each category!\nYou can choose you rank within the server or globally!\nYou can also shorten the command like in the example!',
 
-	example: ['owo my zoo', 'owo my cowoncy global', 'owo my p g'],
+	example: ['umu my zoo', 'umu my cowoncy global', 'umu my p g'],
 
-	related: ['owo top'],
+	related: ['umu top'],
 
 	permissions: ['sendMessages'],
 
@@ -266,9 +266,9 @@ function getPointRanking(globalRank, con, msg, p) {
 		con,
 		msg,
 		sql,
-		(globalRank ? 'Global ' : '') + 'OwO Ranking',
+		(globalRank ? 'Global ' : '') + 'UmU Ranking',
 		function (query) {
-			return '\t\tsaid owo ' + global.toFancyNum(query.count) + ' times!';
+			return '\t\tsaid umu ' + global.toFancyNum(query.count) + ' times!';
 		},
 		p
 	);
@@ -610,7 +610,7 @@ function getGuildRanking(con, msg, id, p) {
 		let below = rows[1];
 		let me = rows[2][0];
 		if (!me) {
-			p.send("You haven't said 'owo' yet!");
+			p.send("You haven't said 'umu' yet!");
 			return;
 		}
 		let guildRank = parseInt(me.rank);
@@ -630,7 +630,7 @@ function getGuildRanking(con, msg, id, p) {
 					rank +
 					'\t' +
 					name +
-					'\n\t\tcollectively said owo ' +
+					'\n\t\tcollectively said umu ' +
 					global.toFancyNum(ele.count) +
 					' times!\n';
 				rank++;
@@ -647,7 +647,7 @@ function getGuildRanking(con, msg, id, p) {
 			rank +
 			'   ' +
 			uname +
-			' >\n\t\tcollectively said owo ' +
+			' >\n\t\tcollectively said umu ' +
 			global.toFancyNum(me.count) +
 			' times!\n';
 		rank++;
@@ -665,7 +665,7 @@ function getGuildRanking(con, msg, id, p) {
 					rank +
 					'\t' +
 					name +
-					'\n\t\tcollectively said owo ' +
+					'\n\t\tcollectively said umu ' +
 					global.toFancyNum(ele.count) +
 					' times!\n';
 				rank++;
@@ -679,7 +679,7 @@ function getGuildRanking(con, msg, id, p) {
 				uname +
 				"'s Global Ranking >\n> Your guild rank is: " +
 				guildRank +
-				'\n>\t\tcollectively said owo ' +
+				'\n>\t\tcollectively said umu ' +
 				global.toFancyNum(rows[2][0].count) +
 				' times!\n\n>...\n' +
 				embed;
@@ -689,7 +689,7 @@ function getGuildRanking(con, msg, id, p) {
 				uname +
 				"'s Global Ranking >\n> Your guild rank is: " +
 				guildRank +
-				'\n>\t\tcollectively said owo ' +
+				'\n>\t\tcollectively said umu ' +
 				global.toFancyNum(rows[2][0].count) +
 				' times!\n\n' +
 				embed;
@@ -698,7 +698,7 @@ function getGuildRanking(con, msg, id, p) {
 
 		let date = new Date();
 		embed +=
-			'\n*owo counting has a 10s cooldown* | ' +
+			'\n*umu counting has a 10s cooldown* | ' +
 			date.toLocaleString('en-US', {
 				month: '2-digit',
 				day: '2-digit',

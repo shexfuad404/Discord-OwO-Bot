@@ -1,18 +1,18 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const _blank = '<:blank:427371936482328596>';
-const eggplant = '<:eggplant:417475705719226369>';
-const heart = '<:heart:417475705899712522>';
-const cherry = '<:cherry:417475705178161162>';
-const cowoncy = '<:cowoncy:417475705912426496>';
-const o = '<:o_:417475705899843604>';
-const w = '<:w_:417475705920684053>';
-const moving = '<a:slot_gif:417473893368987649>';
+const _blank = '<:blank:1584595081044689029>';
+const eggplant = '<:eggplant:1584596454272667839>';
+const heart = '<:heart_2522:1584596461709033616>';
+const cherry = '<:cherry:1584596438179119225>';
+const cowoncy = '<:cowoncy_6496:1584596445544194212>';
+const o = '<:o_:1584596466184228935>';
+const w = '<:w_:1584596476108087457>';
+const moving = '<a:slot_gif:1584596469766164571>';
 
 exports.alter = function (id, text) {
 	switch (id) {
@@ -24,13 +24,13 @@ exports.alter = function (id, text) {
 };
 
 function geist(text) {
-	let fw = '<:fw:615450761911861261>';
-	let fo = '<:fo:615450761890889738>';
-	let fheart = '<:fheart:615450761962323978>';
-	let feggplant = '<:feggplant:615450761857466368>';
-	let fcowoncy = '<:fcowoncy:615450761899409418>';
-	let fcherry = '<:fcherry:615450761748283394>';
-	let fmoving = '<a:dslot:614229928388591635>';
+	let fw = '<:fw:1584597828217348197>';
+	let fo = '<:fo:1584597747686973552>';
+	let fheart = '<:fheart:1584597679973994526>';
+	let feggplant = '<:feggplant:1584597676303974412>';
+	let fcowoncy = '<:fcowoncy:1584597672784826408>';
+	let fcherry = '<:fcherry:1584597668875866258>';
+	let fmoving = '<a:dslot:1584597553025130608>';
 	text = text
 		.replace(new RegExp(eggplant, 'g'), feggplant)
 		.replace(new RegExp(heart, 'g'), fheart)
@@ -41,14 +41,14 @@ function geist(text) {
 		.replace(new RegExp(moving, 'g'), fmoving)
 		.replace('**`___SLOTS___  `**', '**`⭐  SLOTS  ⭐`**')
 		.replace('`|         |`', '`|           |`')
-		.replace('`|         |`', '`|    OwO    |`')
+		.replace('`|         |`', '`|    UmU    |`')
 		.replace('\n<', '\n      <');
-	let line1 = text.match(/[^>]+bet <:cowoncy:416043450337853441> [0-9,]+/gi);
+	let line1 = text.match(/[^>]+bet <:cowoncy_3441:1584596423515709624> [0-9,]+/gi);
 	if (line1) {
 		text = text.replace(line1[0], '');
 		text += '\n' + line1[0].trim();
 	}
-	let line2 = text.match(/ {2}and won <:cowoncy:416043450337853441> [0-9,]+/gi);
+	let line2 = text.match(/ {2}and won <:cowoncy_3441:1584596423515709624> [0-9,]+/gi);
 	if (line2) {
 		text = text.replace(line2[0], '');
 		text += '\n' + line2[0].trim();

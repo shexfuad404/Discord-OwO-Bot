@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,11 +12,11 @@ module.exports = new CommandInterface({
 
 	args: '',
 
-	desc: 'Want to invite this bot to another server? Use this command!',
+	desc: 'Invite UmU Bot to another Discord server!',
 
 	example: [],
 
-	related: ['owo guildlink'],
+	related: ['umu guildlink'],
 
 	permissions: ['sendMessages', 'embedLinks'],
 
@@ -27,14 +27,18 @@ module.exports = new CommandInterface({
 	six: 500,
 
 	execute: async function (p) {
-		let link = p.config.invitelink;
-		let embed = {
-			title: 'OwO! Click me to invite me to your server!',
+		const link = p.config.invitelink;
+		const embed = {
+			title: 'Invite UmU Bot to your server',
+			description: `[Click here to add **UmU Bot**](${link}) and start using \`${p.config.prefix} help\`!`,
 			url: link,
 			color: p.config.embed_color,
-			thumbnail: {
-				url: 'https://cdn.discordapp.com/app-icons/408785106942164992/00d934dce5e41c9e956aca2fd3461212.png',
+			thumbnail: p.client.user?.avatarURL ? { url: p.client.user.avatarURL } : undefined,
+			footer: {
+				text: 'UmU Bot',
+				icon_url: p.client.user?.avatarURL || undefined,
 			},
+			timestamp: new Date().toISOString(),
 		};
 		p.send({ embed });
 	},

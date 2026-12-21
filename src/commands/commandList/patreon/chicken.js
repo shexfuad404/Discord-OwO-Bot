@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:chicken2:878167788617871390>';
+const emoji = '<a:chicken2:1584599307040854048>';
 const owner = '575555630312456193';
 const data = 'chicken';
 const plural = 'chickens';
@@ -70,9 +70,9 @@ async function display(p) {
 async function displayJester(p) {
 	let count = (await p.redis.hget('data_custom', 'chicken')) || 0;
 	p.send(
-		'<a:jester1:878170294462853130> **|** ꒪꒳꒪! <a:jester3:878172050336927784> The OwO-Jester has stolen in total ' +
+		'<a:jester1:1584599586067189861> **|** ꒪꒳꒪! <a:jester3:1584599593080061972> The UmU-Jester has stolen in total ' +
 			count +
-			' chickens from their OwO-Community! <a:jester4:878172050617942036>'
+			' chickens from their UmU-Community! <a:jester4:1584599596561342564>'
 	);
 }
 
@@ -91,13 +91,13 @@ async function give(p, user) {
 
 	let friendCount = await p.redis.hincrby('data_' + user.id, data, 2);
 
-	let msg = `<a:chicken1:878167788529795073> **| W!NNER, WiNNER! CH!CKEN DiNNER! **${user.username}, you have received 2 chickies! <a:chicken2:878167788617871390> Keep collecting,...`;
+	let msg = `<a:chicken1:1584599302984966165> **| W!NNER, WiNNER! CH!CKEN DiNNER! **${user.username}, you have received 2 chickies! <a:chicken2:1584599307040854048> Keep collecting,...`;
 
 	if (friendCount >= 7 && Math.random() <= 0.2) {
 		await p.redis.hincrby('data_' + user.id, data, -3);
 		await p.redis.hincrby('data_custom', 'chicken', 3);
 		msg +=
-			'\n<a:jester1:878170294462853130> **|** ꒪꒳꒪psieee!  The OwO-Jester has stolen 3 chickens out of your inventory! <a:jester2:878170294756470795>';
+			'\n<a:jester1:1584599586067189861> **|** ꒪꒳꒪psieee!  The UmU-Jester has stolen 3 chickens out of your inventory! <a:jester2:1584599589397332009>';
 	}
 
 	p.send(msg);

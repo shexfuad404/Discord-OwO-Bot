@@ -82,10 +82,24 @@ exports.distributeRewards = async function (msg) {
 	// Grab Image
 	let uuid, url, buffer;
 	try {
-		uuid = await generateImage(msg, { level, cowoncy, lootbox, weaponcrate });
-		if (!uuid || uuid == '') throw 'No uuid';
-		url = `${process.env.GEN_HOST}/levelup/${uuid}.png`;
-		buffer = await DataResolver.urlToBuffer(url);
+		if (!process.env.GEN_API_HOST) {
+			const canvasEngine = require('./canvasEngine.js');
+			buffer = canvasEngine.generateLevelUpCard({
+				user: { name: global.getName(msg.author) },
+				level,
+				rewards: [
+					{ img: 'cowoncy.png', text: '+' + global.toFancyNum(cowoncy) },
+					{ img: 'lootbox.png', text: '+' + global.toFancyNum(lootbox) },
+					{ img: 'crate.png', text: '+' + global.toFancyNum(weaponcrate) },
+				],
+			});
+			await canvasEngine.saveImage('levelup', buffer);
+		} else {
+			uuid = await generateImage(msg, { level, cowoncy, lootbox, weaponcrate });
+			if (!uuid || uuid == '') throw 'No uuid';
+			url = `${process.env.GEN_HOST}/levelup/${uuid}.png`;
+			buffer = await DataResolver.urlToBuffer(url);
+		}
 	} catch (e) {
 		return;
 	}
@@ -109,12 +123,12 @@ exports.distributeRewards = async function (msg) {
 	// Set up reply text
 	let text = levelupEmoji + ' **| ' + global.getName(msg.member || msg.author) + '** leveled up!';
 	if (level - plevel > 1)
-		text += '\n<:blank:427371936482328596> **|** Extra rewards were added for missing levels';
+		text += '\n<:blank:1584595081044689029> **|** Extra rewards were added for missing levels';
 	if (!plevel)
 		text +=
 			'\n' +
 			infoEmoji +
-			' **|** Level up messages can be disabled for the guild with `owo level disabletext`';
+			' **|** Level up messages can be disabled for the guild with `umu level disabletext`';
 
 	// distribute and send
 	await mysql.query(sql);

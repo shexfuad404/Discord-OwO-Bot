@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,9 +14,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Rename an animal from your zoo!',
 
-	example: ['owo rename dog doggy'],
+	example: ['umu rename dog doggy'],
 
-	related: ['owo zoo', 'owo battle', 'owo hunt'],
+	related: ['umu zoo', 'umu battle', 'umu hunt'],
 
 	permissions: ['sendMessages'],
 
@@ -28,7 +28,7 @@ module.exports = new CommandInterface({
 
 	execute: async function (p) {
 		if (p.args.length < 2) {
-			return p.errorMsg(', The correct command is `owo rename [animal] [name]`!');
+			return p.errorMsg(', The correct command is `umu rename [animal] [name]`!');
 		}
 
 		let animal = p.args.shift();

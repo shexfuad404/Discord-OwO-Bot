@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ module.exports = new CommandInterface({
 
 	desc: "Look at your or other people's avatar!",
 
-	example: ['owo avatar @OwO'],
+	example: ['umu avatar @UmU'],
 
 	related: [],
 
@@ -69,7 +69,7 @@ module.exports = new CommandInterface({
 		let embed = {
 			fields: [
 				{
-					name: p.getUniqueName(user) + (user.bot ? ' <:bot:489278383646048286>' : ''),
+					name: p.getUniqueName(user) + (user.bot ? ' <:bot_8286:1584600265871597609>' : ''),
 					value: '`ID: ' + user.id + '`',
 				},
 			],

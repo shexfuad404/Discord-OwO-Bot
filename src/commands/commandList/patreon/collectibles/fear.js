@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,7 +14,7 @@ class Fear extends Collectible {
 		this.key = 'fear';
 		this.alias = ['nommy'];
 		this.dataOverride = 'fear2';
-		this.emoji = '<a:fear:978025301013594162>';
+		this.emoji = '<a:fear:1584599479322025994>';
 		this.owners = ['486604819545587723'];
 		this.fullControl = true;
 		this.ownerOnly = true;
@@ -24,7 +24,7 @@ class Fear extends Collectible {
 		this.displayMsg = '?emoji? **| ?user?**, you have overcome ?count? fear?plural? ?emoji?';
 		this.brokeMsg = ', you do not have any Fears! >:c';
 		this.giveMsg =
-			'?emoji? **| ?giver?** says thank you for all the kindness <a:nommy:978025301189750814>, *nom nom*, ?receiver? has been sent one fear.';
+			'?emoji? **| ?giver?** says thank you for all the kindness <a:nommy:1584599764245418054>, *nom nom*, ?receiver? has been sent one fear.';
 
 		this.init();
 	}

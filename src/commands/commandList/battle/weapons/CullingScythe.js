@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class CullingScythe extends WeaponInterface {
 		this.name = 'Culling Scythe';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:csythe:618001307181252623>',
-			'<:usythe:618001307869118474>',
-			'<:rsythe:618001307856404505>',
-			'<:esythe:618001307562672128>',
-			'<:msythe:618001308426960896>',
-			'<:lsythe:618001308607184896>',
-			'<:fsythe:618001308196012042>',
+			'<:csythe:1584600380283687105>',
+			'<:usythe:1584601644493050017>',
+			'<:rsythe:1584601535915229387>',
+			'<:esythe:1584600466002546718>',
+			'<:msythe:1584600746928644127>',
+			'<:lsythe:1584600666247139399>',
+			'<:fsythe:1584600560420790454>',
 		];
 		this.pristineEmojis = [
-			'<:pcsythe:1132228071978709003>',
-			'<:pusythe:1132229538890391592>',
-			'<:prsythe:1132229393759088681>',
-			'<:pesythe:1132228235384594543>',
-			'<:pmsythe:1132229184987598898>',
-			'<:plsythe:1132228944624619571>',
-			'<:pfsythe:1132228543821119538>',
+			'<:pcsythe:1584600840688238733>',
+			'<:pusythe:1584601439173349436>',
+			'<:prsythe:1584601337788764210>',
+			'<:pesythe:1584600936788136161>',
+			'<:pmsythe:1584601224471126148>',
+			'<:plsythe:1584601114685481021>',
+			'<:pfsythe:1584601022150606868>',
 		];
-		this.defaultEmoji = '<:sythe:618001309622337566>';
+		this.defaultEmoji = '<:sythe:1584601560493850695>';
 		this.statDesc =
 			'Deals **?%** of your ' +
 			WeaponInterface.strEmoji +

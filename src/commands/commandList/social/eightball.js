@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -49,7 +49,7 @@ const answer = [
 const faces = [
 	'^_^',
 	'UwU',
-	'OwO',
+	'UmU',
 	':(',
 	':)',
 	';c',
@@ -83,7 +83,7 @@ module.exports = new CommandInterface({
 
 	desc: 'Ask a question and get an answer!',
 
-	example: ['owo 8b Am I cute?'],
+	example: ['umu 8b Am I cute?'],
 
 	related: [],
 

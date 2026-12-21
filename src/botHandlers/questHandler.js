@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -73,22 +73,22 @@ async function check(msg, id, username, questName, result, count, extra) {
 		variables = [result.qid, questName, uid];
 		text = '**📜 | ' + username + '**! You finished a quest and earned: ';
 		if (rewardType == 'lootbox') {
-			text += '<:box:427352600476647425>'.repeat(reward);
+			text += '<:box_7425:1584596420521107466>'.repeat(reward);
 			rewardSql =
 				"INSERT INTO lootbox (id,boxcount,claim) VALUES (?,?,'2017-01-01 10:10:10') ON DUPLICATE KEY UPDATE boxcount = boxcount + ?;";
 			rewardVar = [id, reward, reward];
 		} else if (rewardType == 'crate') {
-			text += '<:crate:523771259302182922>'.repeat(reward);
+			text += '<:crate:1584595105346752672>'.repeat(reward);
 			rewardSql =
 				"INSERT INTO crate (uid,boxcount,claim) VALUES (?,?,'2017-01-01 10:10:10') ON DUPLICATE KEY UPDATE boxcount = boxcount + ?;";
 			rewardVar = [uid, reward, reward];
 		} else if (rewardType == 'shards') {
-			text += '<:weaponshard:655902978712272917>**x' + reward + '**';
+			text += '<:weaponshard:1584595154310795446>**x' + reward + '**';
 			rewardSql =
 				'INSERT INTO shards (uid,count) VALUES (?,?) ON DUPLICATE KEY UPDATE count = count + ?;';
 			rewardVar = [uid, reward, reward];
 		} else {
-			text += global.toFancyNum(reward) + ' <:cowoncy:416043450337853441>';
+			text += global.toFancyNum(reward) + ' <:cowoncy_3441:1584596423515709624>';
 			rewardSql =
 				'INSERT INTO cowoncy (id,money) VALUES (?,?) ON DUPLICATE KEY UPDATE money = money + ?';
 			rewardVar = [id, reward, reward];

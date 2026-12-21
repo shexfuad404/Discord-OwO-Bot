@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -37,7 +37,7 @@ function compute(expression) {
 	return limitedEvaluate(expression);
 }
 
-// Not a child process if registering app commands, it will fail
-if (!process.env.REGITER_COMMANDS) {
+// Not a child process if registering app commands or loaded directly by requireDir
+if (!process.env.REGITER_COMMANDS && typeof process.send === 'function') {
 	workerpool.worker({ compute: compute });
 }

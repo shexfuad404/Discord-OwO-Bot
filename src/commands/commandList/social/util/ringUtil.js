@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ const sold = '💰';
 exports.buy = async function (p, id) {
 	let ring = rings[id];
 	if (!ring) {
-		p.errorMsg(', that item does not exist! Please choose one from `owo shop`!', 3000);
+		p.errorMsg(', that item does not exist! Please choose one from `umu shop`!', 3000);
 		return;
 	}
 

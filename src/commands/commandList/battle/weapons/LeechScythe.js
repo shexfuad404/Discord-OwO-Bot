@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class LeechingScythe extends WeaponInterface {
 		this.name = 'Leeching Scythe';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:clsyth:1107927029787131985>',
-			'<:ulsyth:1107927041761882192>',
-			'<:rlsyth:1107927039769591828>',
-			'<:elsyth:1107927031150301204>',
-			'<:mlsyth:1107927038574202930>',
-			'<:llsyth:1107927034308612097>',
-			'<:flsyth:1107927033222279268>',
+			'<:clsyth:1584600344380440626>',
+			'<:ulsyth:1584601611328557056>',
+			'<:rlsyth:1584601501484064881>',
+			'<:elsyth:1584600436491559083>',
+			'<:mlsyth:1584600719401689242>',
+			'<:llsyth:1584600631296000000>',
+			'<:flsyth:1584600525498884287>',
 		];
 		this.pristineEmojis = [
-			'<:pclsyth:1132227949060427867>',
-			'<:pulsyth:1132229459370586222>',
-			'<:prlsyth:1132229246912315413>',
-			'<:pelsyth:1132228199548456990>',
-			'<:pmlsyth:1132229029756407818>',
-			'<:pllsyth:1132228605439647885>',
-			'<:pflsyth:1132228357728239717>',
+			'<:pclsyth:1584600806102012127>',
+			'<:pulsyth:1584601401282134179>',
+			'<:prlsyth:1584601277441118308>',
+			'<:pelsyth:1584600897554612404>',
+			'<:pmlsyth:1584601173103480872>',
+			'<:pllsyth:1584601073392558150>',
+			'<:pflsyth:1584600985505103872>',
 		];
-		this.defaultEmoji = '<:lsyth:1107927037190090804>';
+		this.defaultEmoji = '<:lsyth:1584600662778314813>';
 		this.statDesc = `Deal **?%** of your ${WeaponInterface.strEmoji}STR to a random enemy and apply **Leech** for 3 turns. If the **Leech** debuff is already on the target, deal **+?%** more damage.`;
 		this.availablePassives = 'all';
 		this.passiveCount = 1;

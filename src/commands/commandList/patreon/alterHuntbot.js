@@ -1,19 +1,19 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const blank = '<:blank:427371936482328596>';
+const blank = '<:blank:1584595081044689029>';
 
 const efficiency = '⏱ ';
 const duration = '⏳ ';
-const cowoncy = '<:cowoncy:416043450337853441>';
+const cowoncy = '<:cowoncy_3441:1584596423515709624>';
 const gain = '🔧 ';
 const experience = '⚔ ';
 const radar = '📡';
-const essence = '<a:essence:451638978299428875>';
+const essence = '<a:essence_8875:1584596427869524142>';
 
 exports.alter = function (id, text, type) {
 	switch (id) {
@@ -47,8 +47,8 @@ exports.alter = function (id, text, type) {
 };
 
 function lexus(text, type) {
-	let lunawave = '<a:lunawave:556733830224936971>';
-	let lunajump = '<a:lunajump:556733828480106496>';
+	let lunawave = '<a:lunawave:1584598059344461966>';
+	let lunajump = '<a:lunajump:1584598053367717960>';
 	switch (type) {
 		case 'hb':
 			text.color = 15704149;
@@ -108,9 +108,9 @@ function shippig(text, type) {
 		case 'hb':
 			text.color = 6315775;
 			text.fields[0].name =
-				'<:pandabag:566537378303311872> `Hi! I am Roo! I will kidnap animals for you!`';
+				'<:pandabag:1584598573159555082> `Hi! I am Roo! I will kidnap animals for you!`';
 			if (text.fields.length >= 9) {
-				text.fields[8].name = '<a:roonyoom:566536940846055444> Roo is still kidnapping!';
+				text.fields[8].name = '<a:roonyoom:1584598699172958408> Roo is still kidnapping!';
 				text.fields[8].value = text.fields[8].value
 					.replace('BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN', 'Roo will be back in')
 					.replace('DONE', 'done')
@@ -120,7 +120,7 @@ function shippig(text, type) {
 			return text;
 		case 'progress':
 			text = text
-				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:roonyoom:566536940846055444>')
+				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:roonyoom:1584598699172958408>')
 				.replace(
 					'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
 					'Roo is still kidnapping and will be back in'
@@ -130,11 +130,11 @@ function shippig(text, type) {
 				.replace('ANIMALS CAPTURED', 'animals captured!');
 			return text;
 		case 'password':
-			text = text.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:pandabag:566537378303311872>');
+			text = text.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:pandabag:1584598573159555082>');
 			return text;
 		case 'spent':
 			text = text
-				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:roosellout:566537379670786048>')
+				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:roosellout:1584598709080035402>')
 				.replace('`BEEP BOOP. `', '')
 				.replace('YOU SPENT', 'you payed roo')
 				.replace('I WILL BE BACK IN', 'and will be back in')
@@ -145,7 +145,7 @@ function shippig(text, type) {
 			return text;
 		case 'returned':
 			text = text
-				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:pandabag:566537378303311872>')
+				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:pandabag:1584598573159555082>')
 				.replace('BEEP BOOP. I AM BACK WITH', 'Roo kidnapped')
 				.replace('ANIMALS', 'animals')
 				.replace('ESSENCE, AND', 'essence, and')
@@ -157,9 +157,9 @@ function shippig(text, type) {
 }
 
 function spotifybot(text, type) {
-	let spotify = '<a:spotify:577027003656437766>';
-	let _swipeup = '<a:swipeup:577026648646483969>';
-	let nowplaying = '<a:nowplaying:577026647434330132>';
+	let spotify = '<a:spotify:1584598857633894573>';
+	let _swipeup = '<a:swipeup:1584598913325998080>';
+	let nowplaying = '<a:nowplaying:1584598136234573854>';
 	switch (type) {
 		case 'hb':
 			text.color = 1947988;
@@ -204,7 +204,7 @@ function spotifybot(text, type) {
 				.replace(/<a?:[a-z]bot:[0-9]+>/gi, spotify)
 				.replace(
 					'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
-					'Oops! Looks like the SPOTIFY Playlist is incomplete.`\n<:blank:427371936482328596> **|** `NEW SONGS ADDED IN'
+					'Oops! Looks like the SPOTIFY Playlist is incomplete.`\n<:blank:1584595081044689029> **|** `NEW SONGS ADDED IN'
 				)
 				.replace('ANIMALS CAPTURED', 'SONGS ADDED!');
 			return text;
@@ -230,14 +230,14 @@ function spotifybot(text, type) {
 }
 
 function elsa(text, type) {
-	let shiryu1 = '<:shiryu:608487137058226186>';
-	let shiryu2 = '<a:shiryuuu:608487444836253696>';
-	let trait1 = '<:trait1:665092925058842624>';
-	let trait2 = '<a:trait2:665092925084139530>';
-	let trait3 = '<:trait3:665092925960486924>';
-	let trait4 = '<:trait4:665092925989978122>';
-	let trait5 = '<:trait5:665092925935452170>';
-	let trait6 = '<:trait6:665092925922738196>';
+	let shiryu1 = '<:shiryu:1584598784619315283>';
+	let shiryu2 = '<a:shiryuuu:1584598787979083900>';
+	let trait1 = '<:trait1:1584598958301388860>';
+	let trait2 = '<a:trait2:1584598961593913456>';
+	let trait3 = '<:trait3:1584598965351878736>';
+	let trait4 = '<:trait4:1584598969424810004>';
+	let trait5 = '<:trait5:1584598972864143380>';
+	let trait6 = '<:trait6:1584598978635497482>';
 	switch (type) {
 		case 'hb':
 			text.fields[1].name = text.fields[1].name
@@ -254,7 +254,7 @@ function elsa(text, type) {
 
 			text.fields[3].name = text.fields[3].name
 				.replace('Cost', 'Tournament Funds')
-				.replace('<:cowoncy:416043450337853441>', trait3);
+				.replace('<:cowoncy_3441:1584596423515709624>', trait3);
 			text.fields[3].value = '*How much is my mistress willing to spare?*\n' + text.fields[3].value;
 
 			text.fields[4].name = text.fields[4].name
@@ -273,7 +273,7 @@ function elsa(text, type) {
 
 			text.fields[7].name = text.fields[7].name
 				.replace('Animal Essence', 'The Cosmos Within You')
-				.replace('<a:essence:451638978299428875>', trait6);
+				.replace('<a:essence_8875:1584596427869524142>', trait6);
 			text.fields[7].value = text.fields[7].value
 				.replace('animals', 'knights')
 				.replace('essence', 'cosmos power')
@@ -332,7 +332,7 @@ function elsa(text, type) {
 }
 
 function dalu(text, type) {
-	let foxbot = '<:foxbot:653394747880374272>';
+	let foxbot = '<:foxbot:1584597753101820035>';
 	switch (type) {
 		case 'hb':
 			text.fields[0].name =
@@ -342,31 +342,31 @@ function dalu(text, type) {
 			text.color = 63996;
 			text.fields[1].name = text.fields[1].name.replace(
 				'⏱ Efficiency',
-				'<a:foxefficiency:653394748333096960> Found Enemies'
+				'<a:foxefficiency:1584597770159919175> Found Enemies'
 			);
 			text.fields[2].name = text.fields[2].name.replace(
 				'⏳ Duration',
-				'<a:foxduration:653394748501131293> Hunt Time'
+				'<a:foxduration:1584597766754140250> Hunt Time'
 			);
 			text.fields[3].name = text.fields[3].name.replace(
-				'<:cowoncy:416043450337853441> Cost',
-				'<a:foxcost:653394748446343168> Endurance'
+				'<:cowoncy_3441:1584596423515709624> Cost',
+				'<a:foxcost:1584597763163684915> Endurance'
 			);
 			text.fields[4].name = text.fields[4].name.replace(
 				'🔧 Gain',
-				'<a:foxgain:653394748836675594> Hunting Friends'
+				'<a:foxgain:1584597777290108968> Hunting Friends'
 			);
 			text.fields[5].name = text.fields[5].name.replace(
 				'⚔ Experience',
-				'<a:foxxp:653394749604233286> Combat exp'
+				'<a:foxxp:1584597800304517263> Combat exp'
 			);
 			text.fields[6].name = text.fields[6].name.replace(
 				'📡 Radar',
-				'<a:foxchance:724442785478082591> Rare Fox chance'
+				'<a:foxchance:1584597759309385788> Rare Fox chance'
 			);
 			text.fields[7].name = text.fields[7].name.replace(
-				'<a:essence:451638978299428875> Animal Essence',
-				'<a:foxessence:653394748777824259> Fox Helpers'
+				'<a:essence_8875:1584596427869524142> Animal Essence',
+				'<a:foxessence:1584597773704237258> Fox Helpers'
 			);
 			if (text.fields.length >= 9) {
 				text.fields[8].name = foxbot + ' KitsuneBot will be back soon!';
@@ -411,9 +411,9 @@ function dalu(text, type) {
 }
 
 function rikudou(text, type) {
-	let emoji1 = '<:emoji1:655689103014363157>';
-	let emoji2 = '<:emoji2:655689103316353034>';
-	let emoji3 = '<:emoji3:655689103555166208>';
+	let emoji1 = '<:emoji1_3157:1584597607945216172>';
+	let emoji2 = '<:emoji2_3034:1584597615209750588>';
+	let emoji3 = '<:emoji3_6208:1584597622369423534>';
 	switch (type) {
 		case 'hb':
 			text.fields[0].name = emoji1 + ' `Rikudou, are you ready to go on another mission?`';
@@ -480,7 +480,7 @@ function rikudou(text, type) {
 }
 
 function kuma(text, type) {
-	const bear = '<:kuma:674153774088060957>';
+	const bear = '<:kuma:1584597976536449144>';
 	switch (type) {
 		case 'hb':
 			text.author.name = text.author.name.replace("'s HuntBot", "'s Cookie Collector");
@@ -534,14 +534,14 @@ function kuma(text, type) {
 }
 
 function spotifybot2(text, type) {
-	const rainbow = '<a:rainbowbird:704924006545096824>';
-	const bongo = '<a:bongobird:704924005827608596>';
-	const woah = '<:birdwoah:704924006507085864>';
-	const wave = '<a:birdwave:704924007509655552>';
-	const roll = '<a:birdroll:704924006364741794>';
-	const pat = '<a:birdpat:704924006830309436>';
-	const jump = '<a:birdjump:704924007161397280>';
-	const _angry = '<:birdangry:704924005546590268>';
+	const rainbow = '<a:rainbowbird:1584598666939736074>';
+	const bongo = '<a:bongobird:1584597342437507125>';
+	const woah = '<:birdwoah:1584597324611588209>';
+	const wave = '<a:birdwave:1584597316092960950>';
+	const roll = '<a:birdroll:1584597312393580727>';
+	const pat = '<a:birdpat:1584597308971163669>';
+	const jump = '<a:birdjump:1584597305263399063>';
+	const _angry = '<:birdangry:1584597300183830679>';
 	switch (type) {
 		case 'hb':
 			text.author.name = 'OH NOO!! It looks like Ross has ran out of friend to play with!!';
@@ -558,7 +558,7 @@ function spotifybot2(text, type) {
 				'\n',
 				'\n*Maybe he needs more time to catch them?!*\n'
 			);
-			text.fields[3].name = text.fields[3].name.replace('<:cowoncy:416043450337853441>', roll);
+			text.fields[3].name = text.fields[3].name.replace('<:cowoncy_3441:1584596423515709624>', roll);
 			text.fields[3].value = text.fields[3].value.replace(
 				'\n',
 				'\n*Oh my.. Does he need more money?*\n'
@@ -620,14 +620,14 @@ function spotifybot2(text, type) {
 
 /* eslint-disable-next-line */
 function kirito(text, type) {
-	const bot = '<a:bot:737118875585478767>';
-	const efficiency = '<:eff:737118875757445180>';
-	const duration = '<:dur:737118875879211128>';
-	const cost = '<:cost:737118875530821652>';
-	const gain = '<:gain:737118875618902078>';
-	const exp = '<:exp:737118875623096373>';
-	const radar = '<:radar:737118875703050310>';
-	const essence = '<:ess:737118875400929374>';
+	const bot = '<a:bot_8767:1584597346065584280>';
+	const efficiency = '<:eff:1584597582221672772>';
+	const duration = '<:dur:1584597560432271521>';
+	const cost = '<:cost_1652:1584597447093526708>';
+	const gain = '<:gain_2078:1584597852792033310>';
+	const exp = '<:exp_6373:1584597640895668475>';
+	const radar = '<:radar_0310:1584598660014932119>';
+	const essence = '<:ess:1584597633870074026>';
 	switch (type) {
 		case 'hb':
 			text.author.name = 'Daaarling! I will hunt down Klaxosaurs for you with my Franxx!';
@@ -648,7 +648,7 @@ function kirito(text, type) {
 			text.fields[2].value =
 				'*How long would you like to send me out for?*\n' + text.fields[2].value;
 			text.fields[3].name = text.fields[3].name.replace(
-				'<:cowoncy:416043450337853441> Cost',
+				'<:cowoncy_3441:1584596423515709624> Cost',
 				cost + ' Hunting Funds'
 			);
 			text.fields[3].value =
@@ -663,7 +663,7 @@ function kirito(text, type) {
 			text.fields[6].value =
 				'*Shall I eliminate VIRM today? They seem pretty tough..*\n' + text.fields[6].value;
 			text.fields[7].name = text.fields[7].name.replace(
-				'<a:essence:451638978299428875> Animal Essence',
+				'<a:essence_8875:1584596427869524142> Animal Essence',
 				essence + ' Franxx Points'
 			);
 			if (text.fields.length >= 9) {
@@ -719,34 +719,34 @@ function xmelanie(text, type) {
 		case 'hb':
 			text.color = 4584447;
 			text.fields[0].name =
-				'<:mickey:747723512768102453> Day of Disney <a:castle:747723513758220339>';
+				'<:mickey:1584598086699847742> Day of Disney <a:castle:1584597406358573056>';
 			text.fields[1].name = text.fields[1].name.replace(
 				'⏱ Efficiency',
-				'<a:bb8:747725839222964294> Fastpass <a:groot:747725839340273674>'
+				'<a:bb8:1584597293288661115> Fastpass <a:groot:1584597875059589282>'
 			);
 			text.fields[2].name = text.fields[2].name.replace(
 				'⏳ Duration',
-				'<a:castle:747723513758220339> Park hours <:thumbsup:747725838459338833>'
+				'<a:castle:1584597406358573056> Park hours <:thumbsup:1584598938865111261>'
 			);
 			text.fields[3].name = text.fields[3].name.replace(
-				'<:cowoncy:416043450337853441> Cost',
-				'<:disneydollars:747725838417526807> Disney Dollars <:disneydollars:747725838417526807>'
+				'<:cowoncy_3441:1584596423515709624> Cost',
+				'<:disneydollars:1584597530983796958> Disney Dollars <:disneydollars:1584597530983796958>'
 			);
 			text.fields[4].name = text.fields[4].name.replace(
 				'🔧 Gain',
-				'<:elpdrum:747725838924906576> Memories <a:once_upon_a_dream:747725839021506670>'
+				'<:elpdrum:1584597589200867444> Memories <a:once_upon_a_dream:1584598550375833752>'
 			);
 			text.fields[5].name = text.fields[5].name.replace(
 				'⚔ Experience',
-				'<a:blancheneige:747725839025700884> Where dreams come true <a:d_marie:747725839403188234>'
+				'<a:blancheneige:1584597328038461470> Where dreams come true <a:d_marie:1584597513711919264>'
 			);
 			text.fields[6].name = text.fields[6].name.replace(
 				'📡 Radar',
-				'<a:cute_sparks:747725838077788328> Pixy Dust <a:cute_sparks:747725838077788328>'
+				'<a:cute_sparks:1584597510142566524> Pixy Dust <a:cute_sparks:1584597510142566524>'
 			);
 			text.fields[7].name = text.fields[7].name.replace(
-				'<a:essence:451638978299428875> Animal Essence',
-				'<a:fairy_god_mother:747725839440805888> Magic of Disney <a:bippity_boppity_boo:747725838564458516>'
+				'<a:essence_8875:1584596427869524142> Animal Essence',
+				'<a:fairy_god_mother:1584597665176490157> Magic of Disney <a:bippity_boppity_boo:1584597296933371914>'
 			);
 			return text;
 		default:
@@ -759,43 +759,43 @@ function arichy(text, type) {
 		case 'hb':
 			text.author.name = "Arichy’s Wizard's Sanctum";
 			text.fields[0].name =
-				'<a:1_:839769859193831434> Welcome to our Sanctuary of Magic. I’m Ari, the Archmage of this Kingdom.';
+				'<a:1_:1584597151101624370> Welcome to our Sanctuary of Magic. I’m Ari, the Archmage of this Kingdom.';
 			text.fields[0].value =
 				'There are some tips which will help you feel like home.' +
 				'\nIn our Kingdom we have Well of Power - you can use it for increasing your power and meet more allies.' +
-				'\nTo upgrade one of traits, use the spell `owo upgrade {trait}`.' +
-				'\nTo obtain more power, use `owo sacrifice {animal} {count}`.' +
+				'\nTo upgrade one of traits, use the spell `umu upgrade {trait}`.' +
+				'\nTo obtain more power, use `umu sacrifice {animal} {count}`.' +
 				"\nDon't worry, it will not harm any of our friends - you can visit them anytime in their Villages.";
 			text.fields[1].name = text.fields[1].name.replace(
 				'⏱ Efficiency',
-				'<:7_:839769858958032936> Thermal Void'
+				'<:7_:1584597212409892965> Thermal Void'
 			);
 			text.fields[2].name = text.fields[2].name.replace(
 				'⏳ Duration',
-				'<:6_:839769859130785822> Time Warp'
+				'<:6_:1584597204914540584> Time Warp'
 			);
 			text.fields[3].name = text.fields[3].name.replace(
-				'<:cowoncy:416043450337853441> Cost',
-				'<:5_:839769858987261972> Mana'
+				'<:cowoncy_3441:1584596423515709624> Cost',
+				'<:5_:1584597197549346917> Mana'
 			);
 			text.fields[4].name = text.fields[4].name.replace(
 				'🔧 Gain',
-				'<:4_:839769858841640981> Arcane Power'
+				'<:4_:1584597190796517427> Arcane Power'
 			);
 			text.fields[5].name = text.fields[5].name.replace(
 				'⚔ Experience',
-				'<:3_:839769858975334400> Intellect'
+				'<:3_:1584597183263674428> Intellect'
 			);
 			text.fields[6].name = text.fields[6].name.replace(
 				'📡 Radar',
-				'<:2_:839769858932736020> Supernova'
+				'<:2_:1584597174082207744> Supernova'
 			);
 			text.fields[7].name = text.fields[7].name.replace(
-				'<a:essence:451638978299428875> Animal Essence',
-				'<a:1_:839769859193831434> Well of Power'
+				'<a:essence_8875:1584596427869524142> Animal Essence',
+				'<a:1_:1584597151101624370> Well of Power'
 			);
 			if (text.fields.length >= 9) {
-				text.fields[8].name = '<a:11_:839770046867439669> The Archmage is currently on a mission!';
+				text.fields[8].name = '<a:11_:1584597161436385412> The Archmage is currently on a mission!';
 				text.fields[8].value = text.fields[8].value
 					.replace(
 						'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
@@ -810,7 +810,7 @@ function arichy(text, type) {
 			return text;
 		case 'progress':
 			text = text
-				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:11_:839770046867439669>')
+				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<a:11_:1584597161436385412>')
 				.replace(
 					'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
 					'If you have something urgent, please leave a message. I will be back in'
@@ -824,31 +824,31 @@ function arichy(text, type) {
 }
 
 function capz(text, type) {
-	const emoji1 = '<:emoji1:1016115443473338418>';
-	const emoji2 = '<:emoji2:1016115444811321354>';
-	const emoji3 = '<:emoji3:1016115442189860935>';
+	const emoji1 = '<:emoji1_8418:1584597611493724170>';
+	const emoji2 = '<:emoji2_1354:1584597618783293544>';
+	const emoji3 = '<:emoji3_0935:1584597626538430766>';
 	switch (type) {
 		case 'hb':
 			text.color = 10850303;
 			text.title =
-				'<:hb:993769506184900659> `Howdy! I am ready to search for pets to make new friends!`';
+				'<:hb:1584597899025842216> `Howdy! I am ready to search for pets to make new friends!`';
 			text.fields[1].name = text.fields[1].name.replace(
 				efficiency,
-				'<:efficiency:993769502095454229> '
+				'<:efficiency:1584597585602289664> '
 			);
 			text.fields[2].name = text.fields[2].name.replace(
 				duration,
-				'<:duration:993769501122379827> '
+				'<:duration:1584597564110667829> '
 			);
-			text.fields[3].name = text.fields[3].name.replace(cowoncy, '<:cost:993769499973140552>');
-			text.fields[4].name = text.fields[4].name.replace(gain, '<:gain:993769505169870870> ');
-			text.fields[5].name = text.fields[5].name.replace(experience, '<:exp:993769504360378413> ');
-			text.fields[6].name = text.fields[6].name.replace(radar, '<:radar:1016113320127901746>');
+			text.fields[3].name = text.fields[3].name.replace(cowoncy, '<:cost_0552:1584597450608607343>');
+			text.fields[4].name = text.fields[4].name.replace(gain, '<:gain_0870:1584597856742940832> ');
+			text.fields[5].name = text.fields[5].name.replace(experience, '<:exp_8413:1584597645714792508> ');
+			text.fields[6].name = text.fields[6].name.replace(radar, '<:radar_1746:1584598663471173662>');
 			text.fields[7].name = text.fields[7].name
-				.replace(essence, '<:essence:993769503349542922>')
+				.replace(essence, '<:essence_2922:1584597637263261877>')
 				.replace('Animal', 'Empowered');
 			if (text.fields.length >= 9) {
-				text.fields[8].name = '<:searching:993769508693090315> I am still searching for pets!';
+				text.fields[8].name = '<:searching:1584598757029187684> I am still searching for pets!';
 				text.fields[8].value = text.fields[8].value
 					.replace(
 						'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
@@ -863,7 +863,7 @@ function capz(text, type) {
 			return text;
 		case 'progress':
 			text = text
-				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:searching:993769508693090315>')
+				.replace(/<a?:[a-z]bot:[0-9]+>/gi, '<:searching:1584598757029187684>')
 				.replace(
 					'BEEP BOOP. I AM STILL HUNTING. I WILL BE BACK IN',
 					'Capz, I am still searching for pets! I will return in'

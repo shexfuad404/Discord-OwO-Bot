@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -14,24 +14,24 @@ module.exports = class ResurrectionStaff extends WeaponInterface {
 		this.name = 'Resurrection Staff';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:crstaff:618001309265690654>',
-			'<:urstaff:618001309513023518>',
-			'<:rrstaff:618001309307633685>',
-			'<:erstaff:618001309085466665>',
-			'<:mrstaff:618001309362290691>',
-			'<:lrstaff:618001309756555275>',
-			'<:frstaff:618001309307633665>',
+			'<:crstaff:1584600358997463040>',
+			'<:urstaff:1584601626826768384>',
+			'<:rrstaff:1584601515727790170>',
+			'<:erstaff:1584600449527578756>',
+			'<:mrstaff:1584600733699940492>',
+			'<:lrstaff:1584600644818444291>',
+			'<:frstaff:1584600542666035250>',
 		];
 		this.pristineEmojis = [
-			'<:pcrstaff:1132227954521423913>',
-			'<:purstaff:1132229531500019873>',
-			'<:prrstaff:1132229385487921154>',
-			'<:perstaff:1132228203621134417>',
-			'<:pmrstaff:1132229033850048522>',
-			'<:plrstaff:1132228935422328933>',
-			'<:pfrstaff:1132228363159883786>',
+			'<:pcrstaff:1584600822036037764>',
+			'<:purstaff:1584601419829485709>',
+			'<:prrstaff:1584601303928279293>',
+			'<:perstaff:1584600918026879088>',
+			'<:pmrstaff:1584601190354653339>',
+			'<:plrstaff:1584601089012146338>',
+			'<:pfrstaff:1584601002357563542>',
 		];
-		this.defaultEmoji = '<:rstaff:618001309483925504>';
+		this.defaultEmoji = '<:rstaff:1584601532916039854>';
 		this.statDesc =
 			'Revive a dead ally and heal them for **?%** of your ' + WeaponInterface.magEmoji + 'MAG';
 		this.availablePassives = 'all';

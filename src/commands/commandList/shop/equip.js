@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -21,9 +21,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Use items from your inventory!',
 
-	example: ['owo equip 50', 'owo equip 57 71 78', 'owo equip 101'],
+	example: ['umu equip 50', 'umu equip 57 71 78', 'umu equip 101'],
 
-	related: ['owo inv', 'owo weapon'],
+	related: ['umu inv', 'umu weapon'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

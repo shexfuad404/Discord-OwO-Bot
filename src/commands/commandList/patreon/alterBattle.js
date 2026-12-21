@@ -1,11 +1,11 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const _blank = '<:blank:427371936482328596>';
+const _blank = '<:blank:1584595081044689029>';
 const battleUtil = require('../battle/util/battleUtil.js');
 
 exports.alter = async function (p, user, text, battleEvent) {
@@ -242,8 +242,8 @@ function alradio(text) {
 }
 
 function valentine(text, opt) {
-	const _star = '<a:star:759725222042927124>';
-	const _sadcat = '<a:sadcat:759725223423115266>';
+	const _star = '<a:star_7124:1584598863711576216>';
+	const _sadcat = '<a:sadcat:1584598749907390477>';
 	text.author.name = text.author.name.replace(
 		' goes into battle!',
 		"'s Sailors arrive to defend Planet Earth!"

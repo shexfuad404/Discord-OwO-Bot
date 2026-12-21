@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,13 +16,13 @@ module.exports = class Strength extends PassiveInterface {
 		this.name = 'Strength';
 		this.basicDesc = 'Increases your Strength';
 		this.emojis = [
-			'<:catt:535290412143738880>',
-			'<:uatt:535290420822016010>',
-			'<:ratt:535290420255522855>',
-			'<:eatt:535290419722977280>',
-			'<:matt:535290420150665216>',
-			'<:latt:535290420029030400>',
-			'<:fatt:535290419903463436>',
+			'<:catt:1584596628508246077>',
+			'<:uatt:1584597060898791506>',
+			'<:ratt:1584596984684355674>',
+			'<:eatt:1584596704488063140>',
+			'<:matt:1584596918330331136>',
+			'<:latt:1584596845664145470>',
+			'<:fatt:1584596773643755683>',
 		];
 		this.statDesc = `Increases your ${WeaponInterface.strEmoji}STR by **?%**`;
 		this.qualityList = [[5, 20]];

@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Unicorn extends Collectible {
 		super();
 
 		this.key = 'unicorn';
-		this.emoji = '<a:unicorn:1056445018598027305>';
+		this.emoji = '<a:unicorn:1584600156383346749>';
 		this.owners = ['384202884553768961', '778204442411008021'];
 		this.fullControl = true;
 		this.ownerOnly = true;

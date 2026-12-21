@@ -1,12 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 const alterUtils = require('../../../utils/alterUtils.js');
 
-const blank = '<:blank:427371936482328596>';
+const blank = '<:blank:1584595081044689029>';
 
 exports.alter = async function (p, id, text, info) {
 	const result = await checkDb(p, info);
@@ -152,9 +152,9 @@ function lexx(p, info) {
 }
 
 function rhine(p, info) {
-	const smile = '<a:smile:1078625522839457924>';
-	const blossom = '<a:rhn_cherrytree:1124358034848743555>';
-	const thanks = '<a:thank:1078625521778298901>';
+	const smile = '<a:smile:1584598798838267974>';
+	const blossom = '<a:rhn_cherrytree:1584598694572073002>';
+	const thanks = '<a:thank:1584598935115403406>';
 	let embed;
 	if (info.receiver) {
 		embed = {
@@ -202,8 +202,8 @@ function jayyy(p, info) {
 				url: 'https://cdn.discordapp.com/attachments/921261347688308766/1103640755291037767/20230430_213350.gif',
 			},
 			description:
-				`<:heart:1120280184684294164> **| ${info.to.username}** receives **${info.amount} Blossoms** <:flower:1120280186051625020> from **${info.from.username}**! <:heart2:1120280187389620275><:heart2:1120280187389620275>` +
-				`\n<:heart3:1120280182595538954> **| ${info.to.username}** hopes these **Blossoms** bring serenity in you!!<a:bud:1120280188899557476><a:bud:1120280188899557476>`,
+				`<:heart_4164:1584597902733475871> **| ${info.to.username}** receives **${info.amount} Blossoms** <:flower:1584597712165277820> from **${info.from.username}**! <:heart2:1584597922845298828><:heart2:1584597922845298828>` +
+				`\n<:heart3:1584597926574039161> **| ${info.to.username}** hopes these **Blossoms** bring serenity in you!!<a:bud:1584597356026925158><a:bud:1584597356026925158>`,
 		};
 		return { embed };
 	} else {
@@ -213,19 +213,19 @@ function jayyy(p, info) {
 				url: 'https://cdn.discordapp.com/attachments/921261347688308766/1103640366109950002/20230504_160739_1.gif',
 			},
 			description:
-				`<:heart:1120280184684294164> **| ${info.from.username}** shares **${info.amount} Blossoms** <:flower:1120280186051625020> with **${info.to.username}**! <:heart2:1120280187389620275><:heart2:1120280187389620275>` +
-				`\n<:heart3:1120280182595538954> **| ${info.from.username}** hopes these **Blossoms** bring serenity in you!!<a:bud:1120280188899557476><a:bud:1120280188899557476>`,
+				`<:heart_4164:1584597902733475871> **| ${info.from.username}** shares **${info.amount} Blossoms** <:flower:1584597712165277820> with **${info.to.username}**! <:heart2:1584597922845298828><:heart2:1584597922845298828>` +
+				`\n<:heart3:1584597926574039161> **| ${info.from.username}** hopes these **Blossoms** bring serenity in you!!<a:bud:1584597356026925158><a:bud:1584597356026925158>`,
 		};
 		return { embed };
 	}
 }
 
 function leila(p, info) {
-	const star1 = '<:star1:1079721491148587028>';
-	const star2 = '<:star2:1079721494520811520>';
-	const star3 = '<:star3:1079721493564510278>';
-	const sparkle1 = '<a:sparkle:1079721492587229204>';
-	const sparkle2 = '<a:sparkle2:1079721490108387358>';
+	const star1 = '<:star1:1584598879431827496>';
+	const star2 = '<:star2:1584598884821246082>';
+	const star3 = '<:star3:1584598888247984261>';
+	const sparkle1 = '<a:sparkle_9204:1584598823119093953>';
+	const sparkle2 = '<a:sparkle2_7358:1584598843662540941>';
 
 	if (info.receiver) {
 		const msg =

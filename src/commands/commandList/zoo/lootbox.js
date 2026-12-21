@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,12 +7,12 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const blank = '<:blank:427371936482328596>';
-const _box = '<:box:427352600476647425>';
-const boxShake = '<a:boxshake:427004983460888588>';
-const boxOpen = '<a:boxopen:427019823747301377>';
-const fboxShake = '<a:fboxshake:725570543834759230>';
-const fboxOpen = '<a:fboxopen:725570544615030865>';
+const blank = '<:blank:1584595081044689029>';
+const _box = '<:box_7425:1584596420521107466>';
+const boxShake = '<a:boxshake:1584601667536429126>';
+const boxOpen = '<a:boxopen:1584601662792663043>';
+const fboxShake = '<a:fboxshake:1584601687698706442>';
+const fboxOpen = '<a:fboxopen:1584601683873243307>';
 const lootboxUtil = require('./lootboxUtil.js');
 const maxBoxes = 100;
 
@@ -21,11 +21,11 @@ module.exports = new CommandInterface({
 
 	args: '{count}|fabled',
 
-	desc: "Opens a lootbox! Check how many you have in 'owo inv'!\nYou can get some more by hunting for animals. You can get a maximum of 3 lootboxes per day.\nYou can use the items by using 'owo use {id}'",
+	desc: "Opens a lootbox! Check how many you have in 'umu inv'!\nYou can get some more by hunting for animals. You can get a maximum of 3 lootboxes per day.\nYou can use the items by using 'umu use {id}'",
 
-	example: ['owo lb', 'owo lb 10', 'owo lb fabled'],
+	example: ['umu lb', 'umu lb 10', 'umu lb fabled'],
 
-	related: ['owo inv', 'owo hunt'],
+	related: ['umu inv', 'umu hunt'],
 
 	permissions: ['sendMessages'],
 

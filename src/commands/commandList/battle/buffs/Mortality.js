@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ module.exports = class Mortality extends BuffInterface {
 		this.id = 9;
 		this.name = 'Mortality';
 		this.debuff = true;
-		this.emoji = '<:mortality:619458869730476042>';
+		this.emoji = '<:mortality:1584596407732670615>';
 		this.statDesc = 'Decreases all healing for this animal by **?%**';
 		this.qualityList = [[45, 75]];
 	}

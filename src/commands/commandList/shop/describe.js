@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -20,9 +20,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Describe an item from the shop!',
 
-	example: ['owo describe 2'],
+	example: ['umu describe 2'],
 
-	related: ['owo shop', 'owo inv', 'owo equip'],
+	related: ['umu shop', 'umu inv', 'umu equip'],
 
 	permissions: ['sendMessages', 'embedLinks', 'attachFiles'],
 

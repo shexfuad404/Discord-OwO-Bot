@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const emoji = '<a:magic:975267257477394432>';
+const emoji = '<a:magic:1584599695999635588>';
 const owners = ['145541256779530240'];
 const data = 'magic';
 const ownerOnly = false;
@@ -16,7 +16,7 @@ const giveAmount = 2;
 const desc = 'Give some Black Magic to a friend!';
 const displayMsg = `, you currently have ?count? ${emoji} Black Magic`;
 const brokeMsg = ', you do not have any Black Magic to give! >:c';
-const giveMsg = `, you have been given 2 <a:sparkle1:975266751312965643> <a:sparkle2:975266751573020694> ${emoji} <a:sparkle1:975266751312965643> <a:sparkle2:975266751573020694> it fizzles and sparkles in your hand, these originated from the Black Magic Gang owo clan, trade these with other users to further spread the black magic upon these lands, GO! GO! BEFORE THEY CATCH YOU!`;
+const giveMsg = `, you have been given 2 <a:sparkle1_5643:1584600040180162722> <a:sparkle2_0694:1584600043661557760> ${emoji} <a:sparkle1_5643:1584600040180162722> <a:sparkle2_0694:1584600043661557760> it fizzles and sparkles in your hand, these originated from the Black Magic Gang umu clan, trade these with other users to further spread the black magic upon these lands, GO! GO! BEFORE THEY CATCH YOU!`;
 
 let ownersString = `?${owners[owners.length - 1]}?`;
 if (owners.slice(0, -1).length) {

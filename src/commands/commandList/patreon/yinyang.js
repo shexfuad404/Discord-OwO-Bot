@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -7,7 +7,7 @@
 
 const CommandInterface = require('../../CommandInterface.js');
 
-const yinyangEmoji = '<a:yinyang:678514299219476490>';
+const yinyangEmoji = '<a:yinyang:1584600203024007260>';
 const ramenEmoji = '🍜';
 const owner = '549876586720133120';
 

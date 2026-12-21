@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -34,7 +34,7 @@ module.exports = class BattleEvent {
 			levelOverride
 		);
 		if (!this.player) {
-			this.p.errorMsg(', Create a team with the command `owo team add {animal}`');
+			this.p.errorMsg(', Create a team with the command `umu team add {animal}`');
 			return;
 		}
 		if (!enemy) {

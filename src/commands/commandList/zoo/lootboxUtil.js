@@ -1,12 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 
-const box = '<:box:427352600476647425>';
-const fbox = '<a:flootbox:725570544065445919>';
+const box = '<:box_7425:1584596420521107466>';
+const fbox = '<a:flootbox:1584595125181485147>';
 const tempGem = require('../../../data/gems.json');
 const ranks = {
 	c: 'Common',
@@ -105,7 +105,7 @@ exports.desc = function (p, id) {
 	let embed;
 	if (id == 49) {
 		const text =
-			"**ID:** 49\nOpens a Fabled lootbox! All gems are fabled tier! Check how many you have in 'owo inv'!\nYou currently cannot get these lootboxes in the game.\nUse `owo inv` to check your inventory\nUse 'owo use {id}` to use the item!";
+			"**ID:** 49\nOpens a Fabled lootbox! All gems are fabled tier! Check how many you have in 'umu inv'!\nYou currently cannot get these lootboxes in the game.\nUse `umu inv` to check your inventory\nUse 'umu use {id}` to use the item!";
 		embed = {
 			color: p.config.embed_color,
 			fields: [
@@ -117,7 +117,7 @@ exports.desc = function (p, id) {
 		};
 	} else {
 		const text =
-			"**ID:** 50\nOpens a lootbox! Check how many you have in 'owo inv'!\nYou can get some more by hunting for animals. You can get a maximum of 3 lootboxes per day.\nUse `owo inv` to check your inventory\nUse 'owo use {id}` to use the item!";
+			"**ID:** 50\nOpens a lootbox! Check how many you have in 'umu inv'!\nYou can get some more by hunting for animals. You can get a maximum of 3 lootboxes per day.\nUse `umu inv` to check your inventory\nUse 'umu use {id}` to use the item!";
 		embed = {
 			color: p.config.embed_color,
 			fields: [

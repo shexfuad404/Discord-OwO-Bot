@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -16,9 +16,9 @@ module.exports = new CommandInterface({
 
 	desc: 'Disable a command in the current channel. You can list multiple commands to disable multiple at once. You can also disable a whole group.',
 
-	example: ['owo disable hunt battle zoo', 'owo disable gambling', 'owo disable all'],
+	example: ['umu disable hunt battle zoo', 'umu disable gambling', 'umu disable all'],
 
-	related: ['owo enable'],
+	related: ['umu enable'],
 
 	permissions: ['sendMessages'],
 

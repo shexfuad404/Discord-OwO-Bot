@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Larry extends Collectible {
 		super();
 
 		this.key = 'larry';
-		this.emoji = '<:larry:1098851505525751959>';
+		this.emoji = '<:larry:1584599627469168702>';
 		this.owners = ['384202884553768961'];
 		this.fullControl = true;
 		this.ownerOnly = false;

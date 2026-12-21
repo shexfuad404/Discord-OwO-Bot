@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,9 +15,9 @@ module.exports = new CommandInterface({
 
 	args: '[server|disabletext|enabletext]',
 
-	desc: "Display your Level! Increase your level by talking on Discord!\nYou can gain a maximum of 3000xp per day with a bonus of 500 for the first message of the day! SPAMMING MESSAGES WILL NOT COUNT.\nYou will get rewards for leveling up. If you missed a level up reward, you can type this command to claim it. You can disable level up messages for the guild by using 'owo level disabletext'.",
+	desc: "Display your Level! Increase your level by talking on Discord!\nYou can gain a maximum of 3000xp per day with a bonus of 500 for the first message of the day! SPAMMING MESSAGES WILL NOT COUNT.\nYou will get rewards for leveling up. If you missed a level up reward, you can type this command to claim it. You can disable level up messages for the guild by using 'umu level disabletext'.",
 
-	example: ['owo level', 'owo level server', 'owo level disabletext'],
+	example: ['umu level', 'umu level server', 'umu level disabletext'],
 
 	related: [],
 
@@ -96,15 +96,18 @@ module.exports = new CommandInterface({
 					opt.guild = true;
 				}
 			}
-			let uuid = await levelUtil.display(p, p.msg.author, opt);
-
-			if (!uuid) {
-				p.errorMsg(', I could not generate the image...', 3000);
-				return;
+			let data;
+			if (!process.env.GEN_API_HOST) {
+				data = await levelUtil.renderBuffer(p, p.msg.author, opt);
+			} else {
+				let uuid = await levelUtil.display(p, p.msg.author, opt);
+				if (!uuid) {
+					p.errorMsg(', I could not generate the image...', 3000);
+					return;
+				}
+				let url = `${process.env.GEN_HOST}/level/${uuid}.png`;
+				data = await p.DataResolver.urlToBuffer(url);
 			}
-
-			let url = `${process.env.GEN_HOST}/level/${uuid}.png`;
-			let data = await p.DataResolver.urlToBuffer(url);
 			await p.send('', null, { file: data, name: 'level.png' });
 			if (!opt.guild && this.msg.channel?.guild) await levelRewards.distributeRewards(p.msg);
 			/*

@@ -1,12 +1,12 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2020 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
  */
 const alterUtils = require('../../../utils/alterUtils.js');
 
-const blank = '<:blank:427371936482328596>';
+const blank = '<:blank:1584595081044689029>';
 const huntEmoji = '🌱';
 exports.alter = async function (p, id, text, info) {
 	const result = await checkDb(p, id, text, info);
@@ -124,12 +124,12 @@ function geist(text) {
 	text = text.replace('🌱', '🍀');
 	text = text
 		.replace(
-			'spent 5 <:cowoncy:416043450337853441> and caught a **',
-			'has searched far and wide\n**<:blank:427371936482328596> |** and found an **incredible '
+			'spent 5 <:cowoncy_3441:1584596423515709624> and caught a **',
+			'has searched far and wide\n**<:blank:1584595081044689029> |** and found an **incredible '
 		)
 		.replace(
-			'spent 5 <:cowoncy:416043450337853441> and caught an **',
-			'has searched far and wide\n**<:blank:427371936482328596> |** and found an **incredible '
+			'spent 5 <:cowoncy_3441:1584596423515709624> and caught an **',
+			'has searched far and wide\n**<:blank:1584595081044689029> |** and found an **incredible '
 		);
 	var topText = '';
 	var bottomText = '';
@@ -146,7 +146,7 @@ function geist(text) {
 function light(text) {
 	text = text.replace(
 		'You found:',
-		'Lighti cuddled and befriended many animals and found:\n<:blank:427371936482328596> **|**'
+		'Lighti cuddled and befriended many animals and found:\n<:blank:1584595081044689029> **|**'
 	);
 	var embed = {
 		description: text,
@@ -160,16 +160,16 @@ function light(text) {
 
 function shippig(text) {
 	text = text
-		.replace(huntEmoji, '<:pandabag:566537378303311872>')
+		.replace(huntEmoji, '<:pandabag:1584598573159555082>')
 		.replace('hunt is empowered', 'Roo is empowered')
-		.replace('You found: ', 'I broke into a zoo and kidnapped:\n**<:blank:427371936482328596> |** ')
+		.replace('You found: ', 'I broke into a zoo and kidnapped:\n**<:blank:1584595081044689029> |** ')
 		.replace(
-			'spent 5 <:cowoncy:416043450337853441> and caught an ',
-			'I broke into a zoo and kidnapped an\n**<:blank:427371936482328596> |** '
+			'spent 5 <:cowoncy_3441:1584596423515709624> and caught an ',
+			'I broke into a zoo and kidnapped an\n**<:blank:1584595081044689029> |** '
 		)
 		.replace(
-			'spent 5 <:cowoncy:416043450337853441> and caught a ',
-			'I broke into a zoo and kidnapped a\n**<:blank:427371936482328596> |** '
+			'spent 5 <:cowoncy_3441:1584596423515709624> and caught a ',
+			'I broke into a zoo and kidnapped a\n**<:blank:1584595081044689029> |** '
 		);
 	let embed = {
 		description: text,
@@ -182,9 +182,9 @@ function shippig(text) {
 }
 
 function spotifybot(text) {
-	let spotify = '<a:spotify:577027003656437766>';
-	let swipeup = '<a:swipeup:577026648646483969>';
-	let nowplaying = '<a:nowplaying:577026647434330132>';
+	let spotify = '<a:spotify:1584598857633894573>';
+	let swipeup = '<a:swipeup:1584598913325998080>';
+	let nowplaying = '<a:nowplaying:1584598136234573854>';
 	let img =
 		'https://cdn.discordapp.com/attachments/547465561919979551/628087450815823912/image0.gif';
 	if (text.indexOf('empowered by') >= 0) {
@@ -193,8 +193,8 @@ function spotifybot(text) {
 			' Hey **Spotify** *Make a New Playlist!*\n' +
 			text
 				.replace(', hunt is empowered by', "'s Playlist is Sponsored by")
-				.replace(huntEmoji, '<:blank:427371936482328596>')
-				.replace('**<:blank:427371936482328596> |** You found', nowplaying + ' **|** You added')
+				.replace(huntEmoji, '<:blank:1584595081044689029>')
+				.replace('**<:blank:1584595081044689029> |** You found', nowplaying + ' **|** You added')
 				.replace('xp**!', 'xp**! *Shuffle Play* ' + swipeup);
 	} else {
 		text =
@@ -216,8 +216,8 @@ function spotifybot(text) {
 }
 
 function oliverLaVey(text) {
-	let dna = '<:dna:587991032562581535>';
-	let tube = '<:testtube:587991032788942868>';
+	let dna = '<:dna:1584597538055659713>';
+	let tube = '<:testtube:1584598930791071746>';
 	let needle = '💉';
 	if (text.indexOf('empowered by') >= 0) {
 		text =
@@ -241,11 +241,11 @@ function oliverLaVey(text) {
 }
 
 function nou(text) {
-	let rainbow = '<a:rainbowcat:587998090045423637>';
-	let scree = '<a:SCREE:587998074807255056>';
-	let whitecomet = '<a:whitecomet:587998076032254002>';
-	let ark = '<:ark:587998073368608772>';
-	let ark2 = '<:ark2:587998074304200744>';
+	let rainbow = '<a:rainbowcat:1584598670215745556>';
+	let scree = '<a:SCREE:1584598753619222588>';
+	let whitecomet = '<a:whitecomet:1584599028845248562>';
+	let ark = '<:ark:1584597247910486076>';
+	let ark2 = '<:ark2:1584597251420856360>';
 	let earth = '🌎';
 	if (text.indexOf('empowered by') >= 0) {
 		text =
@@ -271,7 +271,7 @@ function nou(text) {
 				)
 				.replace('` !', '` ! ' + scree)
 				.replace(
-					'**<:blank:427371936482328596> |** You found:',
+					'**<:blank:1584595081044689029> |** You found:',
 					ark2 + ' **|** Planet Captured, No U found '
 				)
 				.replace('\n<:blank', ' In the Planet! ' + rainbow + '\n<:blank');
@@ -294,14 +294,14 @@ function nou(text) {
 			text
 				.replace(huntEmoji, ark2)
 				.replace('| ', '|** Planet Captured, **')
-				.replace('spent 5 <:cowoncy:416043450337853441> and caught', 'found')
+				.replace('spent 5 <:cowoncy_3441:1584596423515709624> and caught', 'found')
 				.replace('!\n<:blank', ' In the Planet! ' + rainbow + '\n<:blank');
 	}
 	return text;
 }
 
 function crown(text) {
-	let crown = '<a:crown:599030694953353216>';
+	let crown = '<a:crown_3216:1584597479029084253>';
 	if (text.indexOf('empowered by') >= 0) {
 		text = text
 			.replace(', hunt is empowered by', "'s Elite Force marches into the forest with")
@@ -312,8 +312,8 @@ function crown(text) {
 		text = text
 			.replace(huntEmoji, crown)
 			.replace(
-				'spent 5 <:cowoncy:416043450337853441> and caught a',
-				"'s Elite Force marches into the forest\n**<:blank:427371936482328596> |** and after 1 week they found a"
+				'spent 5 <:cowoncy_3441:1584596423515709624> and caught a',
+				"'s Elite Force marches into the forest\n**<:blank:1584595081044689029> |** and after 1 week they found a"
 			);
 	}
 	let embed = {
@@ -327,8 +327,8 @@ function crown(text) {
 }
 
 function louis(text) {
-	let roorun = '<a:roorun:605562843416363018>';
-	let roosleep = '<:roosleep:605562842107740203>';
+	let roorun = '<a:roorun:1584598703589695568>';
+	let roosleep = '<:roosleep:1584598712947056740>';
 	if (text.indexOf('empowered by') >= 0) {
 		text =
 			roorun +
@@ -352,8 +352,8 @@ function louis(text) {
 }
 
 function michelle(text, info) {
-	let meowth = '<a:meowth:605676882788089867>';
-	let persian = '<a:persian:605676882599477249>';
+	let meowth = '<a:meowth:1584598083294199818>';
+	let persian = '<a:persian:1584598613512949861>';
 
 	if (info.gemText) {
 		text = `${meowth} **| Meowth** is empowered by ${info.gemText}!\n${blank} **|** It returned with: ${info.animalEmojis}\n${blank} **|** and evolved into a **Persian** ${persian}`;
@@ -373,7 +373,7 @@ function elsa(text) {
 	if (text.indexOf('empowered by') >= 0) {
 		text = text.replace(', hunt is empowered by', "'s Knights gather recruits! Using");
 	} else {
-		text = text.replace(' spent 5 <:cowoncy:416043450337853441> and caught', "'s Knights found");
+		text = text.replace(' spent 5 <:cowoncy_3441:1584596423515709624> and caught', "'s Knights found");
 	}
 	let embed = {
 		description: text,
@@ -394,20 +394,20 @@ function pheonix(text) {
 	} else {
 		text = text
 			.replace(
-				'spent 5 <:cowoncy:416043450337853441> and caught a **',
-				'has searched far and wide all over the galaxy\n**<:blank:427371936482328596> |** and found an **amazing'
+				'spent 5 <:cowoncy_3441:1584596423515709624> and caught a **',
+				'has searched far and wide all over the galaxy\n**<:blank:1584595081044689029> |** and found an **amazing'
 			)
 			.replace(
-				'spent 5 <:cowoncy:416043450337853441> and caught an **',
-				'has searched far and wide\n**<:blank:427371936482328596> |** and found an **incredible '
+				'spent 5 <:cowoncy_3441:1584596423515709624> and caught an **',
+				'has searched far and wide\n**<:blank:1584595081044689029> |** and found an **incredible '
 			);
 	}
 	return text;
 }
 
 function dalu(text) {
-	let _foxhappy = '<:foxhappy:641916900544217088>';
-	let _foxlove = '<:foxlove:641916900212867073>';
+	let _foxhappy = '<:foxhappy:1584597781044011150>';
+	let _foxlove = '<:foxlove:1584597787805229176>';
 	if (text.indexOf('empowered by') >= 0) {
 		text = text
 			.replace(', hunt is empowered by', ' is searching for food and uses ')
@@ -425,7 +425,7 @@ function dalu(text) {
 }
 
 function blacky(text) {
-	text = text.replace(huntEmoji, '<a:running:653370372997120010>');
+	text = text.replace(huntEmoji, '<a:running:1584598731834138745>');
 	if (text.indexOf('empowered by') >= 0) {
 		text = text
 			.replace(', hunt is empowered by', "'s umbreon is empowered by\n" + blank + ' **|**')
@@ -433,11 +433,11 @@ function blacky(text) {
 	} else {
 		text = text
 			.replace(
-				' spent 5 <:cowoncy:416043450337853441> and caught a **',
+				' spent 5 <:cowoncy_3441:1584596423515709624> and caught a **',
 				', your umbreon went out for a walk\n' + blank + ' **|** and came back with an **amazing '
 			)
 			.replace(
-				' spent 5 <:cowoncy:416043450337853441> and caught an **',
+				' spent 5 <:cowoncy_3441:1584596423515709624> and caught an **',
 				', your umbreon went out for a walk\n' + blank + ' **|** and came back with an **amazing '
 			);
 	}
@@ -452,12 +452,12 @@ function blacky(text) {
 }
 
 function papershark(text) {
-	const _shark1 = '<:shark1:663939570311888908>';
-	const shark2 = '<a:shark2:663939570588450846>';
-	const shark3 = '<a:shark3:663939571322454016>';
-	const shark4 = '<a:shark4:663939571423117333>';
-	const shark5 = '<:shark5:663939570827657250>';
-	const shark6 = '<:shark6:663939570664210449>';
+	const _shark1 = '<:shark1:1584598760451870873>';
+	const shark2 = '<a:shark2:1584598764176285808>';
+	const shark3 = '<a:shark3:1584598767607353354>';
+	const shark4 = '<a:shark4:1584598771214327900>';
+	const shark5 = '<:shark5:1584598775387914421>';
+	const shark6 = '<:shark6:1584598781394161755>';
 	if (text.indexOf('empowered by') >= 0) {
 		text =
 			'> ' +
@@ -468,7 +468,7 @@ function papershark(text) {
 					`${shark2} Shark is lonely ${shark2}\n> ${shark3} Shark is empowered`
 				)
 				.replace(
-					'**<:blank:427371936482328596> |** You found:',
+					'**<:blank:1584595081044689029> |** You found:',
 					'> ' + shark4 + ' Shark made friends with'
 				)
 				.replace(blank + ' **|** ', '> ') +
@@ -494,7 +494,7 @@ function papershark(text) {
 }
 
 function kuma(text) {
-	const ck = '<:ck:674153651056410624>';
+	const ck = '<:ck:1584597439573131400>';
 	if (text.indexOf('empowered by') >= 0) {
 		text = text
 			.replace(', hunt is empowered by', ' sends out the Cookie minions using')
@@ -503,7 +503,7 @@ function kuma(text) {
 	} else {
 		text = text
 			.replace(
-				' spent 5 <:cowoncy:416043450337853441> and caught',
+				' spent 5 <:cowoncy_3441:1584596423515709624> and caught',
 				"'s Cookie minions came back with"
 			)
 			.replace(huntEmoji, ck);
@@ -551,7 +551,7 @@ function alradio(text, info) {
 }
 
 function kirito(text, info) {
-	const emoji = '<a:bot:737118875585478767>';
+	const emoji = '<a:bot_8767:1584597346065584280>';
 	if (info.gemText) {
 		text = `${emoji} **| Zero Two** empowers her hunts by ${info.gemText}\n${blank} **| Zero Two** caught: ${info.animalEmojis}`;
 	} else {
@@ -565,16 +565,16 @@ function kirito(text, info) {
 }
 
 function kitsune(text, info) {
-	const emoji = '<:kitsune:737160182655615097>';
+	const emoji = '<:kitsune:1584597960765866117>';
 	if (info.gemText) {
 		text = `${emoji} **| ${
 			info.author.username
-		}** plays a pledged game with OwO, the lord of games using: ${info.gemText.replace(
+		}** plays a pledged game with UmU, the lord of games using: ${info.gemText.replace(
 			/`/gi,
 			'**'
 		)} **ASCHENTE**!\n${blank} **|** Victoriously returns with: ${info.animalEmojis}`;
 	} else {
-		text = `${emoji} **| ${info.author.username}** plays a pledged game with OwO, the lord of games. **ASCHENTE**!\n${blank} **|** Victoriously returns with a(n) ${info.animal[0][0]} ${info.animalEmojis}`;
+		text = `${emoji} **| ${info.author.username}** plays a pledged game with UmU, the lord of games. **ASCHENTE**!\n${blank} **|** Victoriously returns with a(n) ${info.animal[0][0]} ${info.animalEmojis}`;
 	}
 	if (info.petText) {
 		text += `\n${blank} **|** ${info.petText} gained **${info.animalXp}xp**!`;
@@ -605,10 +605,10 @@ function tiggy(text, info) {
 }
 
 function valentine(text, info) {
-	const moon = '<a:moon:759722114201812993>';
-	const cat = '<a:cat:759722302786764852>';
-	const butterfly = '<:butterfly:759722177766621224>';
-	const wand = '<a:wand:759724096954564630>';
+	const moon = '<a:moon_2993:1584598101258404021>';
+	const cat = '<a:cat:1584597411970555924>';
+	const butterfly = '<:butterfly_1224:1584597359373848576>';
+	const wand = '<a:wand:1584599021387915334>';
 
 	if (info.gemText) {
 		text = `${moon} **| ${info.author.username}**  arrives at 火星, blessed by ${info.gemText}\n${butterfly} **|** you returned with: ${info.animalEmojis}`;
@@ -632,10 +632,10 @@ function valentine(text, info) {
 }
 
 function u_1s1k(text, info) {
-	const zen = '<:zen:770081925490016257>';
-	const zen2 = '<:zen2:770081925401673760>';
-	const crystal = '<a:crystal:770081927012155413>';
-	const _money = '<a:money:770081926236340235>';
+	const zen = '<:zen:1584599105437433947>';
+	const zen2 = '<:zen2:1584599108868509797>';
+	const crystal = '<a:crystal_5413:1584597489879879731>';
+	const _money = '<a:money:1584598094329159760>';
 
 	if (info.gemText) {
 		text = `${zen} **| ${info.author.username}**, ${crystal} Zeno ${crystal} has searched the universe far and wide with ${info.gemText}\n${zen2} **|** and came back with: ${info.animalEmojis}`;
@@ -658,8 +658,8 @@ function u_1s1k(text, info) {
 }
 
 function ashley(text, info) {
-	const catpunch = '<a:catpunch:770114194774425630>';
-	const qbert = '<:qbert:774557756376088586>';
+	const catpunch = '<a:catpunch:1584597429381111899>';
+	const qbert = '<:qbert:1584598633825968210>';
 
 	if (info.gemText) {
 		text = `${catpunch} **| ${info.author.username}**, wants to wreck it!!! Harnessing power from ${info.gemText} ${qbert}\n${blank} **|** You helped these animals to safety first! ${info.animalEmojis}`;
@@ -710,7 +710,7 @@ function arichy(text, info) {
 }
 
 function potsun(text, info) {
-	const vollyball = '<a:vollyball:811866936857722890>';
+	const vollyball = '<a:vollyball:1584599012395319408>';
 
 	if (info.gemText) {
 		text = `${vollyball} **| ${info.author.username}**, drop it like it's **hot hot** ${info.gemText}\n`;
@@ -736,10 +736,10 @@ function potsun(text, info) {
 }
 
 function sky(text, info) {
-	const moon = '<a:moon:812206696930869248>';
-	const butterfly = '<:butterfly:812206696587329557>';
-	const sparkle = '<a:sparkle:812206697182920734>';
-	const rose = '<a:rose:812206697166012426>';
+	const moon = '<a:moon_9248:1584598104588685545>';
+	const butterfly = '<:butterfly_9557:1584597363052253235>';
+	const sparkle = '<a:sparkle_0734:1584598827090841730>';
+	const rose = '<a:rose_2426:1584598716420067431>';
 	let thumbnail;
 
 	if (info.gemText) {
@@ -772,12 +772,12 @@ function sky(text, info) {
 }
 
 function direwolf(text, info) {
-	const bluefire1 = '<a:bluefire1:812938075167916032>';
-	const bluefire2 = '<a:bluefire2:812938075209859102>';
-	const yellowfire = '<a:yellowfire:812938075281948693>';
-	const redfire = '<a:redfire:812938075361378315>';
-	const rainbowfire = '<a:rainbowfire:812938075696136232>';
-	const sparkle = '<a:sparkle:812938075255603210>';
+	const bluefire1 = '<a:bluefire1:1584597335541809212>';
+	const bluefire2 = '<a:bluefire2:1584597338670891153>';
+	const yellowfire = '<a:yellowfire:1584599096818409542>';
+	const redfire = '<a:redfire:1584598689853345982>';
+	const rainbowfire = '<a:rainbowfire:1584598675592581292>';
+	const sparkle = '<a:sparkle_3210:1584598831784267839>';
 	let thumbnail, color;
 
 	if (info.gemText) {
@@ -815,12 +815,12 @@ function direwolf(text, info) {
 }
 
 function notJames(text, info) {
-	const moon = '<a:moon:819081050520813568>';
-	const peach = '<:peach:819081050369949736>';
-	const spark3 = '<a:spark3:843740415449890868>';
-	const spark6 = '<a:spark6:843740442662404096>';
-	const star8 = '<a:star8:843740415341625385>';
-	const star7 = '<a:star7:843740442394099754>';
+	const moon = '<a:moon_3568:1584598115137097879>';
+	const peach = '<:peach:1584598579970842706>';
+	const spark3 = '<a:spark3:1584598806224175164>';
+	const spark6 = '<a:spark6:1584598809554583582>';
+	const star8 = '<a:star8:1584598895445418105>';
+	const star7 = '<a:star7:1584598891892834305>';
 
 	if (info.gemText) {
 		text =
@@ -859,7 +859,7 @@ function notJames(text, info) {
 }
 
 function lexx(text, info) {
-	const lexx = '<a:pepegold:819452921144934400>';
+	const lexx = '<a:pepegold:1584598608886370366>';
 	const clover = '☘️';
 
 	if (info.gemText) {
@@ -916,7 +916,7 @@ function koala(text, info) {
 		}
 	}
 	if (info.lootboxText) {
-		text += `\n<:box:427352600476647425> **| Lootbox**!!! [**${
+		text += `\n<:box_7425:1584596420521107466> **| Lootbox**!!! [**${
 			info.lootboxText.match(/\[\d+\//gi)[0].match(/\d+/gi)[0]
 		}**]`;
 	}
@@ -941,12 +941,12 @@ function koala(text, info) {
 function gojo(text, info) {
 	let url, color;
 
-	const flamePurple = '<a:flamePurple:832525958732447804>';
-	const flameBlue = '<a:flameBlue:832525958731923526>';
-	const flameRed = '<a:flameRed:832525958837043210>';
-	const flameBlack = '<a:flameBlack:832525958635454484>';
-	const sparkle1 = '<a:sparkle1:832525958749093889>';
-	const sparkle2 = '<a:sparkle2:832525958748831804>';
+	const flamePurple = '<a:flamePurple:1584597703642448067>';
+	const flameBlue = '<a:flameBlue:1584597700232355930>';
+	const flameRed = '<a:flameRed:1584597706985308223>';
+	const flameBlack = '<a:flameBlack:1584597696591699988>';
+	const sparkle1 = '<a:sparkle1_3889:1584598840147841248>';
+	const sparkle2 = '<a:sparkle2_1804:1584598846833692693>';
 
 	if (info.gemText) {
 		text = `${flameBlue} **|** Gojo Satoru goes to hunt curses and uses Cursed Amplification Technique: Blue and Cursed Reversal Technique: Red\n`;
@@ -983,7 +983,7 @@ function gojo(text, info) {
 }
 
 function vanor(text, info) {
-	const emoji = '<a:harleyquinn:832531027900628992>';
+	const emoji = '<a:harleyquinn:1584597895460557012>';
 
 	if (info.gemText) {
 		text = `${emoji} **|** Here Ya Go **Puddin'!** ${info.gemText}\n`;

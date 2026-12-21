@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -13,7 +13,7 @@ const yesEmoji = '✅';
 const noEmoji = '❎';
 const retryEmoji = '🔄';
 const rerollPrice = 100;
-const shardEmoji = '<:weaponshard:655902978712272917>';
+const shardEmoji = '<:weaponshard:1584595154310795446>';
 
 exports.reroll = async function (p) {
 	// Parse argments
@@ -66,7 +66,7 @@ function parseArgs(p) {
 		uwid = p.args[1];
 	} else {
 		p.errorMsg(
-			', invalid syntax! Please use the format: `owo w rr {weaponID} [passive|stat]`!',
+			', invalid syntax! Please use the format: `umu w rr {weaponID} [passive|stat]`!',
 			5000
 		);
 		return;
@@ -76,7 +76,7 @@ function parseArgs(p) {
 	uwid = weaponUtil.expandUWID(uwid);
 	if (!uwid) {
 		p.errorMsg(
-			', invalid syntax! Please use the format: `owo w rr {weaponID} [passive|stat]`!',
+			', invalid syntax! Please use the format: `umu w rr {weaponID} [passive|stat]`!',
 			5000
 		);
 		return;
@@ -90,7 +90,7 @@ async function getWeapon(p, uwid) {
 	/* If no weapon */
 	if (!weapon) {
 		p.errorMsg(
-			', I could not find a weapon with that unique weapon id! Please use `owo weapon` for the weapon ID!',
+			', I could not find a weapon with that unique weapon id! Please use `umu weapon` for the weapon ID!',
 			4000
 		);
 		return;
@@ -258,7 +258,7 @@ function parseDescription(title, weapon) {
 	if (weapon.hasTakedownTracker) {
 		desc += `**Kills:** \`${global.toFancyNum(weapon.kills)}\`\n`;
 	}
-	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:531620120976687114>`;
+	desc += `**WP Cost:** ${Math.ceil(weapon.manaCost)} <:wp:1584595954449907834>`;
 	desc += `\n**Description:** ${weapon.desc}\n`;
 	if (weapon.buffList.length > 0) {
 		desc += '\n';

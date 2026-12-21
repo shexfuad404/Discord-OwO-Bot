@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2021 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -221,7 +221,7 @@ exports.handleDiscordUpdate = async function (entitlement) {
 	await this.query(sql);
 
 	if (!renewal) {
-		let txt = `${this.config.emoji.owo.woah} **|** Thank you for supporting OwO Bot! Your account should have access to supporter benefits.`;
+		let txt = `${this.config.emoji.umu.woah} **|** Thank you for supporting UmU Bot! Your account should have access to supporter benefits.`;
 		txt += `\n${this.config.emoji.blank} **|** If you have any questions, please stop by our support server: ${this.config.guildlink}`;
 		this.sender.msgUser(userId, txt);
 	}
@@ -233,8 +233,8 @@ exports.handleDiscordDelete = async function (entitlement) {
 	const sql = `DELETE FROM patreon_discord WHERE uid = ${uid};`;
 	const result = await this.query(sql);
 	if (result.affectedRows > 0) {
-		let txt = `${this.config.emoji.owo.cry} **|** It looks like your Discord payment failed.`;
-		txt += `\n${this.config.emoji.blank} **|** You will no longer receive OwO Bot supporter benefits.`;
+		let txt = `${this.config.emoji.umu.cry} **|** It looks like your Discord payment failed.`;
+		txt += `\n${this.config.emoji.blank} **|** You will no longer receive UmU Bot supporter benefits.`;
 		txt += `\n${this.config.emoji.blank} **|** If you have any questions, please stop by our support server: ${this.config.guildlink}`;
 		this.sender.msgUser(userId, txt);
 	}

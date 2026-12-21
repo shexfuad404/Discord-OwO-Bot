@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -15,13 +15,13 @@ module.exports = class Energize extends PassiveInterface {
 		this.name = 'Energize';
 		this.basicDesc = '';
 		this.emojis = [
-			'<:cwgen:621558018357854208>',
-			'<:uwgen:621558018177368075>',
-			'<:rwgen:621558018529689600>',
-			'<:ewgen:621558018365980712>',
-			'<:mwgen:621558018500329482>',
-			'<:lwgen:621558018017853441>',
-			'<:fwgen:621558018424700948>',
+			'<:cwgen:1584596695273177118>',
+			'<:uwgen:1584597131111567461>',
+			'<:rwgen:1584597049838538813>',
+			'<:ewgen:1584596764206309559>',
+			'<:mwgen:1584596975301693460>',
+			'<:lwgen:1584596907395911690>',
+			'<:fwgen:1584596836784808066>',
 		];
 		this.statDesc = `Replenish **?** ${WeaponInterface.wpEmoji}WP after every turn`;
 		this.qualityList = [[20, 40]];

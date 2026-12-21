@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -23,7 +23,7 @@ module.exports = new CommandInterface({
 
 	args: '[feed]',
 
-	desc: 'OwO Alastor to show your Alastor! Feed Alastor every day to increase your streak! When Alastor gets upset, offer him a crown to appease him and continue your streak! This command was created by ?229299825072537601?',
+	desc: 'UmU Alastor to show your Alastor! Feed Alastor every day to increase your streak! When Alastor gets upset, offer him a crown to appease him and continue your streak! This command was created by ?229299825072537601?',
 
 	example: [],
 

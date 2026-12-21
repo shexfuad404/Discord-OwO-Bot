@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2022 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Dhole extends Collectible {
 		super();
 
 		this.key = 'dhole';
-		this.emoji = '<:dhole:1056445015074811904>';
+		this.emoji = '<:dhole:1584599419821629581>';
 		this.owners = ['384202884553768961'];
 		this.fullControl = true;
 		this.ownerOnly = true;

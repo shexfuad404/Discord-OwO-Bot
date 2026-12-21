@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2023 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -12,7 +12,7 @@ class Moe extends Collectible {
 		super();
 
 		this.key = 'moe';
-		this.emoji = '<:moe:1098851501293707306>';
+		this.emoji = '<:moe:1584599725242589284>';
 		this.owners = ['384202884553768961'];
 		this.fullControl = true;
 		this.ownerOnly = false;

@@ -9,7 +9,7 @@
 			"emoji": "💌",
 			"openEmoji": "💌",
 			"chance": 0.05,
-			"foundText": "?emoji? **|** OwO! You found a **love letter**! <3",
+			"foundText": "?emoji? **|** UmU! You found a **love letter**! <3",
 			"description": "Happy Valentines Day! This item was given out on Feb 2023. Open the letter to receive some special stuff!",
 			"rewards": [
 				{
@@ -72,11 +72,11 @@
 		"item": {
 			"id": "anniversary_present",
 			"name": "Anniversary Present",
-			"emoji": "<:present:1082490947952201808>",
-			"openEmoji": "<:present:1082490947952201808>",
+			"emoji": "<:present:1584596614880825545>",
+			"openEmoji": "<:present:1584596614880825545>",
 			"chance": 0.05,
-			"foundText": "?emoji? **|** OwO! You found a **Anniversary Present**! 🎉",
-			"description": "It's OwO's anniversary! This item was given out on March 2023. Open the present to receive some special stuff!",
+			"foundText": "?emoji? **|** UmU! You found a **Anniversary Present**! 🎉",
+			"description": "It's UmU's anniversary! This item was given out on March 2023. Open the present to receive some special stuff!",
 			"rewards": [
 				{
 					"type": "wallpaper",
@@ -128,11 +128,11 @@
 		"item": {
 			"id": "fake_lootbox",
 			"name": "Fake Lootbox",
-			"emoji": "<:fakelb:1091643848146559008>",
-			"openEmoji": "<:fakelb:1091643848146559008>",
+			"emoji": "<:fakelb:1584596607108776019>",
+			"openEmoji": "<:fakelb:1584596607108776019>",
 			"chance": 0.05,
 			"foundText": "?emoji? **|** You found a **Lootbox**...?",
-			"description": "Opens a lootbox! Check how many you have in 'owo inv'!\nApril Fools! This item was given out in April 2023.",
+			"description": "Opens a lootbox! Check how many you have in 'umu inv'!\nApril Fools! This item was given out in April 2023.",
 			"rewards": [
 				{
 					"type": "cowoncy",
@@ -170,11 +170,11 @@
 		"item": {
 			"id": "3m_present",
 			"name": "3M Present",
-			"emoji": "<:3m_present:1103218140323794954>",
-			"openEmoji": "<:3m_present:1103218140323794954>",
+			"emoji": "<:3m_present:1584596597034188821>",
+			"openEmoji": "<:3m_present:1584596597034188821>",
 			"chance": 0.05,
-			"foundText": "?emoji? **|** OwO! You found a **3M Present**! 🎉",
-			"description": "OwO Bot hit 3 million users, it's time to celebrate! This item was given out on May 2023. Open the present to receive some special stuff!",
+			"foundText": "?emoji? **|** UmU! You found a **3M Present**! 🎉",
+			"description": "UmU Bot hit 3 million users, it's time to celebrate! This item was given out on May 2023. Open the present to receive some special stuff!",
 			"rewards": [
 				{
 					"type": "gem",
@@ -251,8 +251,8 @@
 		"item": {
 			"id": "pride_hive",
 			"name": "Pride Hive",
-			"emoji": "<:pridehive:1113710060590346270>",
-			"openEmoji": "<:pridehive:1113710060590346270>",
+			"emoji": "<:pridehive:1584596618307440670>",
+			"openEmoji": "<:pridehive:1584596618307440670>",
 			"chance": 0.05,
 			"foundText": "?emoji? **|** You hear a bustling bee hive overhead brimming with activity!",
 			"description": "You hear a bustling bee hive overhead brimming with activity! This item was given out on June 2023 for Pride Month! Open them to greet a bee!",
@@ -343,12 +343,12 @@
 	"summer_basket": {
 		"start": 1688454000000,
 		"end": 1689231600000,
-		"emoji": "<:basket:1125580957571891230>",
+		"emoji": "<:basket:1584596603656736879>",
 		"item": {
 			"id": "summer_basket",
 			"name": "Summer Basket",
-			"emoji": "<:basket:1125580957571891230>",
-			"openEmoji": "<:basket:1125580957571891230>",
+			"emoji": "<:basket:1584596603656736879>",
+			"openEmoji": "<:basket:1584596603656736879>",
 			"chance": 0.05,
 			"foundText": "?emoji? **|** Come on, we are going for a picnic! Can you carry the basket?",
 			"description": "Summer is here! Take this basket full of goodies on your picnic! This item was given out on July 2023 for Summer!",
@@ -484,7 +484,7 @@
 				"type": "cookie",
 				"count": 1,
 				"chance": 1,
-				"text": "OwO, what's this? A cup of tea for me? Have a **?emoji? ?plural?** with it!",
+				"text": "UmU, what's this? A cup of tea for me? Have a **?emoji? ?plural?** with it!",
 				"textEmoji": "🫖"
 			},
 			{
@@ -499,7 +499,7 @@
 				"id": "2024april_fools",
 				"count": 1,
 				"chance": 3,
-				"text": "OwO What's this? The most powerful ?emoji? worm came to join your team!",
+				"text": "UmU What's this? The most powerful ?emoji? worm came to join your team!",
 				"textEmoji": "😂"
 			},
 			{
@@ -507,7 +507,7 @@
 				"id": 22,
 				"count": 1,
 				"chance": 3,
-				"text": "OwO? Hopefully luck is in your favor. Your received **?text?**",
+				"text": "UmU? Hopefully luck is in your favor. Your received **?text?**",
 				"textEmoji": "😂"
 			}
 		]
@@ -547,7 +547,7 @@
 				"min": 1,
 				"max": 3,
 				"chance": 3,
-				"text": "OwO signed you up to adopt a rhino! You received **?count? ?emoji? Weapon ?plural?** as a thank you!",
+				"text": "UmU signed you up to adopt a rhino! You received **?count? ?emoji? Weapon ?plural?** as a thank you!",
 				"textEmoji": "🦏"
 			},
 			{
@@ -561,14 +561,14 @@
 				"type": "cookie",
 				"count": 1,
 				"chance": 1,
-				"text": "OwO? Is that a mother's love? Strengthened by the might of love, you discovered **?emoji? ?plural?**!",
+				"text": "UmU? Is that a mother's love? Strengthened by the might of love, you discovered **?emoji? ?plural?**!",
 				"textEmoji": "💙"
 			},
 			{
 				"type": "sgem",
 				"count": 1,
 				"chance": 3,
-				"text": "OwO? what are these petals falling on us!? Oh spring is here! You tried picking up the petal but found **?emoji? ?rank? ?type? Gem** instead!",
+				"text": "UmU? what are these petals falling on us!? Oh spring is here! You tried picking up the petal but found **?emoji? ?rank? ?type? Gem** instead!",
 				"textEmoji": "🌸"
 			},
 			{
@@ -576,7 +576,7 @@
 				"id": 18,
 				"count": 1,
 				"chance": 3,
-				"text": "You and OwO plant a tree together. What’s this under the leaves? There’s a **?text?**! ",
+				"text": "You and UmU plant a tree together. What’s this under the leaves? There’s a **?text?**! ",
 				"textEmoji": "🦧"
 			}
 		]
@@ -592,7 +592,7 @@
 				"min": 1000,
 				"max": 5000,
 				"chance": 3,
-				"text": "OWO! Sharky thinks you are friend and gave you **?count? ?emoji? Cowoncies**!",
+				"text": "UMU! Sharky thinks you are friend and gave you **?count? ?emoji? Cowoncies**!",
 				"textEmoji": "🦈"
 			},
 			{
@@ -623,7 +623,7 @@
 				"type": "flb",
 				"count": 1,
 				"chance": 1,
-				"text": "Do you know Boba can be done not only with milk but also soymilk? You have gotten **?count? ?emoji? Fabled ?plural?** for your OWO treat!",
+				"text": "Do you know Boba can be done not only with milk but also soymilk? You have gotten **?count? ?emoji? Fabled ?plural?** for your UMU treat!",
 				"textEmoji": "🧋"
 			},
 			{
@@ -637,8 +637,8 @@
 				"type": "sgem",
 				"count": 1,
 				"chance": 3,
-				"text": "OwO what's this! A rainbow peeking out of the clouds!? W-wait it just dropped a **?emoji? ?rank? ?type? Gem**!",
-				"textEmoji": "<:hrainbow:1254595698113118270>"
+				"text": "UmU what's this! A rainbow peeking out of the clouds!? W-wait it just dropped a **?emoji? ?rank? ?type? Gem**!",
+				"textEmoji": "<:hrainbow:1584596610334068892>"
 			}
 		]
 	},
@@ -715,7 +715,7 @@
 				"id": "2024july_owo",
 				"count": 1,
 				"chance": 3,
-				"text": "OwO, look at the beautiful fireworks! ?emoji? came to join and watch with you <3",
+				"text": "UmU, look at the beautiful fireworks! ?emoji? came to join and watch with you <3",
 				"textEmoji": "🎆"
 			}
 		]
@@ -764,7 +764,7 @@
 				"min": 1,
 				"max": 3,
 				"chance": 3,
-				"text": "Strawberry cakie~ OWO likey! Do you? OwO shares **?count? ?emoji? ?plural?** with you!",
+				"text": "Strawberry cakie~ UMU likey! Do you? UmU shares **?count? ?emoji? ?plural?** with you!",
 				"textEmoji": "🍰"
 			},
 			{
@@ -904,7 +904,7 @@
 				"min": 1000,
 				"max": 5000,
 				"chance": 3,
-				"text": "OwO! Look at the art you just made! Here you go, **?count? ?emoji? Cowoncies** for your hard work!",
+				"text": "UmU! Look at the art you just made! Here you go, **?count? ?emoji? Cowoncies** for your hard work!",
 				"textEmoji": "🖼️ "
 			},
 			{
@@ -1013,14 +1013,14 @@
 				"type": "flb",
 				"count": 1,
 				"chance": 1,
-				"text": "OwO was walking down the street and found **?count? ?emoji? Fabled ?plural?** among the skeletons to give you! Yay!",
+				"text": "UmU was walking down the street and found **?count? ?emoji? Fabled ?plural?** among the skeletons to give you! Yay!",
 				"textEmoji": ":candle:"
 			},
 			{
 				"type": "cookie",
 				"count": 1,
 				"chance": 1,
-				"text": "Among the food, cakes and sweets, OwO found something else. Wait! What is this? You got a **?emoji? ?plural?**!",
+				"text": "Among the food, cakes and sweets, UmU found something else. Wait! What is this? You got a **?emoji? ?plural?**!",
 				"textEmoji": ":cake:"
 			},
 			{

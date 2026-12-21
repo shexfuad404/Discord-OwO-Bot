@@ -1,5 +1,5 @@
 /*
- * OwO Bot for Discord
+ * UmU Bot for Discord
  * Copyright (C) 2019 Christopher Thai
  * This software is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
  * For more information, see README.md and LICENSE
@@ -29,16 +29,16 @@ module.exports = class RingPage extends PageClass {
 				emoji: ring.emoji,
 				name: ring.name,
 				price,
-				priceEmoji: '<:cowoncy:416043450337853441>',
+				priceEmoji: '<:cowoncy_3441:1584596423515709624>',
 			});
 		}
 
 		embed.description =
-			'Purchase a ring to propose to someone!\nAll rings are the same. Different tiers are available to show off your love!\n- **`owo buy {id}`** to buy an item\n- **`owo sell {id}`** to sell an item for 75% of its original price\n- **`owo marry @user {id}`** to use the ring\n' +
+			'Purchase a ring to propose to someone!\nAll rings are the same. Different tiers are available to show off your love!\n- **`umu buy {id}`** to buy an item\n- **`umu sell {id}`** to sell an item for 75% of its original price\n- **`umu marry @user {id}`** to use the ring\n' +
 			'═'.repeat(this.charLen + 2) +
 			'\n' +
 			result;
-		embed.author.name = 'OwO Shop: Rings';
+		embed.author.name = 'UmU Shop: Rings';
 
 		return embed;
 	}
